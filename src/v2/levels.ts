@@ -2,7 +2,7 @@
 
 export type Level = { id: string; title: string; from?: number; to?: number; coming?: boolean };
 
-/** Số bài toàn cục: HSK 1 = 1–19, HSK 2 = 20–34, HSK 3 = 35–54, HSK 4 = 55–74, HSK 5 = 75–110, HSK 6 = 111–203, HSK 7–9 phần 1 = 204–243, phần 2 = 244–283. Phần còn lại: Sắp có. */
+/** Số bài toàn cục: HSK 1 = 1–19, HSK 2 = 20–34, HSK 3 = 35–54, HSK 4 = 55–74, HSK 5 = 75–110, HSK 6 = 111–203, HSK 7–9 phần 1 = 204–243, phần 2 = 244–283, phần 3 = 284–323. Phần còn lại: Sắp có. */
 export const LEVELS: Level[] = [
   { id: "hsk1", title: "HSK 1", from: 1, to: 19 },
   { id: "hsk2", title: "HSK 2", from: 20, to: 34 },
@@ -12,6 +12,7 @@ export const LEVELS: Level[] = [
   { id: "hsk6", title: "HSK 6", from: 111, to: 203 },
   { id: "hsk7", title: "HSK 7–9 · Phần 1", from: 204, to: 243 },
   { id: "hsk8", title: "HSK 7–9 · Phần 2", from: 244, to: 283 },
+  { id: "hsk9", title: "HSK 7–9 · Phần 3", from: 284, to: 323 },
   { id: "hsk79rest", title: "HSK 7–9 · phần còn lại", coming: true },
 ];
 

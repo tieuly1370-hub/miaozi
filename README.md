@@ -3,6 +3,12 @@
 PWA luyện viết chữ Hán theo bài HSK 1–6 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
 
+## 2.11.0 — HSK 7–9 phần 3
+
+- Thêm **HSK 7–9 · Phần 3**: 40 bài (id 284–323), 1000 từ mới và 120 câu ví dụ, tiếp theo danh sách đã lọc của phần 2 (bắt đầu từ 荧光).
+- Dữ liệu ở `public/data/hsk9.json`, chỉ tải khi mở cấp/bài này.
+- Trang chính: phần 1, 2 và 3 mở được; phần còn lại hiện «Sắp có».
+
 ## 2.10.0 — HSK 7–9 phần 2
 
 - Thêm **HSK 7–9 · Phần 2**: 40 bài (id 244–283), 1000 từ mới và 120 câu ví dụ, tiếp theo danh sách đã lọc của phần 1 (bắt đầu từ 招牌).

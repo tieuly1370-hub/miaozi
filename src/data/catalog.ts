@@ -1833,7 +1833,327 @@ export const LESSON_META: LessonMeta[] =
   "titleZh": "第40组 · 噪声 – 往返",
   "titleVi": "Nhóm 40 · 噪声 – 往返",
   "wordCount": 25
+ },
+ {
+  "id": 284,
+  "level": 9,
+  "levelLesson": 1,
+  "titleZh": "第1组 · 荧光 – 帝国主义",
+  "titleVi": "Nhóm 1 · 荧光 – 帝国主义",
+  "wordCount": 25
+ },
+ {
+  "id": 285,
+  "level": 9,
+  "levelLesson": 2,
+  "titleZh": "第2组 · 地段 – 纵容",
+  "titleVi": "Nhóm 2 · 地段 – 纵容",
+  "wordCount": 25
+ },
+ {
+  "id": 286,
+  "level": 9,
+  "levelLesson": 3,
+  "titleZh": "第3组 · 分化 – 落下",
+  "titleVi": "Nhóm 3 · 分化 – 落下",
+  "wordCount": 25
+ },
+ {
+  "id": 287,
+  "level": 9,
+  "levelLesson": 4,
+  "titleZh": "第4组 · 比起 – 呼声",
+  "titleVi": "Nhóm 4 · 比起 – 呼声",
+  "wordCount": 25
+ },
+ {
+  "id": 288,
+  "level": 9,
+  "levelLesson": 5,
+  "titleZh": "第5组 · 焊 – 输血",
+  "titleVi": "Nhóm 5 · 焊 – 输血",
+  "wordCount": 25
+ },
+ {
+  "id": 289,
+  "level": 9,
+  "levelLesson": 6,
+  "titleZh": "第6组 · 悼念 – 肩负",
+  "titleVi": "Nhóm 6 · 悼念 – 肩负",
+  "wordCount": 25
+ },
+ {
+  "id": 290,
+  "level": 9,
+  "levelLesson": 7,
+  "titleZh": "第7组 · 纪念碑 – 朦胧",
+  "titleVi": "Nhóm 7 · 纪念碑 – 朦胧",
+  "wordCount": 25
+ },
+ {
+  "id": 291,
+  "level": 9,
+  "levelLesson": 8,
+  "titleZh": "第8组 · 买不起 – 光环",
+  "titleVi": "Nhóm 8 · 买不起 – 光环",
+  "wordCount": 25
+ },
+ {
+  "id": 292,
+  "level": 9,
+  "levelLesson": 9,
+  "titleZh": "第9组 · 没劲 – 遗址",
+  "titleVi": "Nhóm 9 · 没劲 – 遗址",
+  "wordCount": 25
+ },
+ {
+  "id": 293,
+  "level": 9,
+  "levelLesson": 10,
+  "titleZh": "第10组 · 藏匿 – 荒",
+  "titleVi": "Nhóm 10 · 藏匿 – 荒",
+  "wordCount": 25
+ },
+ {
+  "id": 294,
+  "level": 9,
+  "levelLesson": 11,
+  "titleZh": "第11组 · 瞅 – 价位",
+  "titleVi": "Nhóm 11 · 瞅 – 价位",
+  "wordCount": 25
+ },
+ {
+  "id": 295,
+  "level": 9,
+  "levelLesson": 12,
+  "titleZh": "第12组 · 汇聚 – 刑法",
+  "titleVi": "Nhóm 12 · 汇聚 – 刑法",
+  "wordCount": 25
+ },
+ {
+  "id": 296,
+  "level": 9,
+  "levelLesson": 13,
+  "titleZh": "第13组 · 口子 – 定金",
+  "titleVi": "Nhóm 13 · 口子 – 定金",
+  "wordCount": 25
+ },
+ {
+  "id": 297,
+  "level": 9,
+  "levelLesson": 14,
+  "titleZh": "第14组 · 提防 – 必不可少",
+  "titleVi": "Nhóm 14 · 提防 – 必不可少",
+  "wordCount": 25
+ },
+ {
+  "id": 298,
+  "level": 9,
+  "levelLesson": 15,
+  "titleZh": "第15组 · 新式 – 勤劳",
+  "titleVi": "Nhóm 15 · 新式 – 勤劳",
+  "wordCount": 25
+ },
+ {
+  "id": 299,
+  "level": 9,
+  "levelLesson": 16,
+  "titleZh": "第16组 · 松弛 – 知识分子",
+  "titleVi": "Nhóm 16 · 松弛 – 知识分子",
+  "wordCount": 25
+ },
+ {
+  "id": 300,
+  "level": 9,
+  "levelLesson": 17,
+  "titleZh": "第17组 · 念书 – 或多或少",
+  "titleVi": "Nhóm 17 · 念书 – 或多或少",
+  "wordCount": 25
+ },
+ {
+  "id": 301,
+  "level": 9,
+  "levelLesson": 18,
+  "titleZh": "第18组 · 捶 – 银幕",
+  "titleVi": "Nhóm 18 · 捶 – 银幕",
+  "wordCount": 25
+ },
+ {
+  "id": 302,
+  "level": 9,
+  "levelLesson": 19,
+  "titleZh": "第19组 · 无所事事 – 汹涌",
+  "titleVi": "Nhóm 19 · 无所事事 – 汹涌",
+  "wordCount": 25
+ },
+ {
+  "id": 303,
+  "level": 9,
+  "levelLesson": 20,
+  "titleZh": "第20组 · 稀罕 – 血脉",
+  "titleVi": "Nhóm 20 · 稀罕 – 血脉",
+  "wordCount": 25
+ },
+ {
+  "id": 304,
+  "level": 9,
+  "levelLesson": 21,
+  "titleZh": "第21组 · 名著 – 口罩",
+  "titleVi": "Nhóm 21 · 名著 – 口罩",
+  "wordCount": 25
+ },
+ {
+  "id": 305,
+  "level": 9,
+  "levelLesson": 22,
+  "titleZh": "第22组 · 抵消 – 专制",
+  "titleVi": "Nhóm 22 · 抵消 – 专制",
+  "wordCount": 25
+ },
+ {
+  "id": 306,
+  "level": 9,
+  "levelLesson": 23,
+  "titleZh": "第23组 · 放肆 – 霸占",
+  "titleVi": "Nhóm 23 · 放肆 – 霸占",
+  "wordCount": 25
+ },
+ {
+  "id": 307,
+  "level": 9,
+  "levelLesson": 24,
+  "titleZh": "第24组 · 呼救 – 措手不及",
+  "titleVi": "Nhóm 24 · 呼救 – 措手不及",
+  "wordCount": 25
+ },
+ {
+  "id": 308,
+  "level": 9,
+  "levelLesson": 25,
+  "titleZh": "第25组 · 拓宽 – 并购",
+  "titleVi": "Nhóm 25 · 拓宽 – 并购",
+  "wordCount": 25
+ },
+ {
+  "id": 309,
+  "level": 9,
+  "levelLesson": 26,
+  "titleZh": "第26组 · 抵触 – 动工",
+  "titleVi": "Nhóm 26 · 抵触 – 动工",
+  "wordCount": 25
+ },
+ {
+  "id": 310,
+  "level": 9,
+  "levelLesson": 27,
+  "titleZh": "第27组 · 遛 – 凉爽",
+  "titleVi": "Nhóm 27 · 遛 – 凉爽",
+  "wordCount": 25
+ },
+ {
+  "id": 311,
+  "level": 9,
+  "levelLesson": 28,
+  "titleZh": "第28组 · 庆贺 – 祸害",
+  "titleVi": "Nhóm 28 · 庆贺 – 祸害",
+  "wordCount": 25
+ },
+ {
+  "id": 312,
+  "level": 9,
+  "levelLesson": 29,
+  "titleZh": "第29组 · 后盾 – 解围",
+  "titleVi": "Nhóm 29 · 后盾 – 解围",
+  "wordCount": 25
+ },
+ {
+  "id": 313,
+  "level": 9,
+  "levelLesson": 30,
+  "titleZh": "第30组 · 倒卖 – 泄密",
+  "titleVi": "Nhóm 30 · 倒卖 – 泄密",
+  "wordCount": 25
+ },
+ {
+  "id": 314,
+  "level": 9,
+  "levelLesson": 31,
+  "titleZh": "第31组 · 高调 – 脱口而出",
+  "titleVi": "Nhóm 31 · 高调 – 脱口而出",
+  "wordCount": 25
+ },
+ {
+  "id": 315,
+  "level": 9,
+  "levelLesson": 32,
+  "titleZh": "第32组 · 遗物 – 一心一意",
+  "titleVi": "Nhóm 32 · 遗物 – 一心一意",
+  "wordCount": 25
+ },
+ {
+  "id": 316,
+  "level": 9,
+  "levelLesson": 33,
+  "titleZh": "第33组 · 机舱 – 哀求",
+  "titleVi": "Nhóm 33 · 机舱 – 哀求",
+  "wordCount": 25
+ },
+ {
+  "id": 317,
+  "level": 9,
+  "levelLesson": 34,
+  "titleZh": "第34组 · 目瞪口呆 – 吉普",
+  "titleVi": "Nhóm 34 · 目瞪口呆 – 吉普",
+  "wordCount": 25
+ },
+ {
+  "id": 318,
+  "level": 9,
+  "levelLesson": 35,
+  "titleZh": "第35组 · 一经 – 职业病",
+  "titleVi": "Nhóm 35 · 一经 – 职业病",
+  "wordCount": 25
+ },
+ {
+  "id": 319,
+  "level": 9,
+  "levelLesson": 36,
+  "titleZh": "第36组 · 特邀 – 稠",
+  "titleVi": "Nhóm 36 · 特邀 – 稠",
+  "wordCount": 25
+ },
+ {
+  "id": 320,
+  "level": 9,
+  "levelLesson": 37,
+  "titleZh": "第37组 · 旺季 – 座谈",
+  "titleVi": "Nhóm 37 · 旺季 – 座谈",
+  "wordCount": 25
+ },
+ {
+  "id": 321,
+  "level": 9,
+  "levelLesson": 38,
+  "titleZh": "第38组 · 境遇 – 焦躁",
+  "titleVi": "Nhóm 38 · 境遇 – 焦躁",
+  "wordCount": 25
+ },
+ {
+  "id": 322,
+  "level": 9,
+  "levelLesson": 39,
+  "titleZh": "第39组 · 枢纽 – 浓郁",
+  "titleVi": "Nhóm 39 · 枢纽 – 浓郁",
+  "wordCount": 25
+ },
+ {
+  "id": 323,
+  "level": 9,
+  "levelLesson": 40,
+  "titleZh": "第40组 · 论述 – 配送",
+  "titleVi": "Nhóm 40 · 论述 – 配送",
+  "wordCount": 25
  }
 ];
-export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json", 7: "./data/hsk7.json", 8: "./data/hsk8.json" };
+export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json", 7: "./data/hsk7.json", 8: "./data/hsk8.json", 9: "./data/hsk9.json" };
 export const CATALOG_MAX_ID = Math.max(54, ...LESSON_META.map((l) => l.id));
