@@ -1,0 +1,651 @@
+{
+  "sents": [
+    [
+      "乡亲们劝阻木匠逞强，却仍出具证明送他去养老院。",
+      "Bà con đồng hương can ngăn thợ mộc khoe sức, vẫn cấp giấy đưa ông vào viện dưỡng lão."
+    ],
+    [
+      "空难后的常态让人窘迫，隐性的霍乱风险够呛。",
+      "Trạng thái bình thường sau tai nạn máy bay khiến người ta khốn đốn, nguy cơ bệnh tả tiềm ẩn thật khó chịu."
+    ],
+    [
+      "他扭头旁观磁盘上的邮编，屹立在那却有些扫兴。",
+      "Anh ngoảnh đi nhìn mã bưu điện trên đĩa từ, đứng sừng sững nhưng hơi cụt hứng."
+    ],
+    [
+      "公仆敬酒时有人插嘴，袖手旁观看着失业率攀升。",
+      "Công bộc chúc rượu thì có người cắt lời, khoanh tay đứng nhìn tỷ lệ thất nghiệp tăng."
+    ],
+    [
+      "要想跟上时代不能一味较劲，合情合理地自理更重要。",
+      "Muốn theo kịp thời đại không thể một mực hơn thua, tự lo một cách hợp tình hợp lý còn quan trọng hơn."
+    ],
+    [
+      "游船经过古迹，他豁出去效仿那些沉稳的向导。",
+      "Thuyền du lịch đi qua di tích, anh liều một phen noi theo những hướng dẫn viên trầm ổn."
+    ],
+    [
+      "发起人紧缩开支，还把追悼会改到发源地举行。",
+      "Người khởi xướng thắt chặt chi tiêu, còn dời lễ truy điệu về nơi khởi nguồn."
+    ],
+    [
+      "继父帮他还款后焕发精神，转学的事也顺理成章。",
+      "Cha dượng giúp anh trả nợ xong tinh thần rạng rỡ, việc chuyển trường cũng thuận lý thành chương."
+    ],
+    [
+      "功臣在起跑线助威，原装设备的产地终于水落石出。",
+      "Công thần cổ vũ ở vạch xuất phát, nơi sản xuất thiết bị nguyên đai cuối cùng sự thật sáng tỏ."
+    ],
+    [
+      "老实说，来年探亲时别再卖弄，免得大家受惊。",
+      "Nói thật, năm tới về thăm nhà đừng khoe nữa, kẻo mọi người giật mình."
+    ],
+    [
+      "合资工厂紧缺人手，他苦练本领，不因波折气馁。",
+      "Nhà máy liên doanh khan hiếm người, anh khổ luyện bản lĩnh, không nản vì trắc trở."
+    ],
+    [
+      "滨海孤零零的国宝经历翻天覆地的变化，仍顺应潮流。",
+      "Quốc bảo lẻ loi ven biển trải qua đổi thay trời đất, vẫn thuận theo trào lưu."
+    ],
+    [
+      "大体上开发区的调控日前已经见效，保修也不再难为情。",
+      "Đại thể việc điều tiết khu phát triển mấy ngày trước đã có hiệu quả, bảo hành cũng không còn khó xử."
+    ],
+    [
+      "他何苦指手画脚？递上辞呈后去投奔远方的交响乐团。",
+      "Anh tội gì mà chỉ trỏ? Nộp đơn xin thôi việc xong đi nương tựa đoàn nhạc giao hưởng phương xa."
+    ],
+    [
+      "画册里洋溢着喜事的色彩，形形色色的瓜子也堆在桌上。",
+      "Tập tranh tràn đầy sắc màu việc vui, đủ kiểu hạt dưa cũng chất trên bàn."
+    ],
+    [
+      "说白了，市场经济里倾销并不难，却让许多人抱不平。",
+      "Nói trắng ra, bán phá giá trong kinh tế thị trường không khó, nhưng khiến nhiều người bất bình."
+    ],
+    [
+      "百科全书记载着穴位的来龙去脉，相传读完能记住要点。",
+      "Bách khoa toàn thư ghi lai lịch các huyệt, tương truyền đọc xong sẽ nhớ được điểm cốt."
+    ],
+    [
+      "通车仪式的开场白过后，大家就座品尝鲜美的晚餐。",
+      "Sau lời mở đầu lễ thông xe, mọi người ngồi vào chỗ thưởng thức bữa tối tươi ngon."
+    ],
+    [
+      "滞后的仿制笛子被收得一干二净，他趁早送别师傅。",
+      "Những cây sáo bắt chước làm bị thu sạch bách, anh sớm đưa tiễn thầy."
+    ],
+    [
+      "继母和伯父统筹家务，适量的麻辣火锅让全场起劲。",
+      "Mẹ kế và bác thống trù việc nhà, lẩu tê cay vừa phải khiến cả bàn hăng hái."
+    ],
+    [
+      "基本功扎实的人超车也无可厚非，全长路段都刺骨地冷。",
+      "Người công phu cơ bản vững vượt xe cũng không thể trách nặng, cả chiều dài đoạn đường đều buốt lạnh thấu xương."
+    ],
+    [
+      "航天员出道后接二连三接受采访，人工智能也成了共性话题。",
+      "Phi hành gia ra mắt xong liên tiếp nhận phỏng vấn, trí tuệ nhân tạo cũng thành chủ đề chung."
+    ],
+    [
+      "外籍教练不以为然，仍奋勇敦促队员翻番训练。",
+      "Huấn luyện viên quốc tịch nước ngoài không cho là đúng, vẫn dũng cảm đôn đốc đội tăng gấp lần tập."
+    ],
+    [
+      "土生土长的独身画家素养很高，对国画一概认真。",
+      "Họa sĩ độc thân sinh trưởng tại chỗ tố dưỡng rất cao, với tranh quốc họa nhất loạt nghiêm túc."
+    ],
+    [
+      "保质期内要节俭，逾期的睡袋只好绝缘不用。",
+      "Trong hạn dùng phải tiết kiệm, túi ngủ quá hạn đành cách ly không dùng."
+    ],
+    [
+      "内行看热闹，邻国的风貌错综复杂，供求也在激化。",
+      "Người trong nghề xem náo nhiệt, phong mạo nước láng giềng rối rắm, cung cầu cũng đang gay gắt thêm."
+    ],
+    [
+      "状元乖巧又勤快，万万不敢在国情报告里说生硬的话。",
+      "Trạng nguyên ngoan lại siêng, tuyệt đối không dám nói lời cứng nhắc trong báo cáo tình hình quốc gia."
+    ],
+    [
+      "夜校的民俗课畅谈祭奠礼仪，第一线的传人也赞许这种蓬勃气象。",
+      "Lớp dân tục ở trường buổi tối trò chuyện thoải mái về lễ tế, người kế thừa tuyến đầu cũng tán thưởng khí tượng bừng bừng."
+    ],
+    [
+      "竣工之后客运依旧喧哗，水温的涵义甚至于被拿去占卜。",
+      "Hoàn công xong vận tải hành khách vẫn ồn, hàm nghĩa nhiệt độ nước thậm chí bị đem đi bói."
+    ],
+    [
+      "不了了之的苗头一出现，整数编号的换位方案就被搁下。",
+      "Dấu hiệu bỏ lửng vừa lộ, phương án đổi chỗ đánh số nguyên liền bị gác."
+    ],
+    [
+      "少林寺的俗语赞不绝口，境外游客拜见后敢情更红润了。",
+      "Tục ngữ về chùa Thiếu Lâm được khen không ngớt, khách ngoài biên giới yết kiến xong hóa ra còn hồng hào hơn."
+    ],
+    [
+      "攻读玄机的人过硬，与同伴形影不离，相依为命地贮藏全文。",
+      "Người chuyên học huyền cơ rất vững, hình bóng không rời bạn, nương tựa nhau mà tàng trữ toàn văn."
+    ],
+    [
+      "光碟里的茅台酒广告标榜骨气，遇险时却成了未知数。",
+      "Quảng cáo rượu Mao Đài trên đĩa quang khoe khí phách, lúc gặp nạn lại thành ẩn số."
+    ],
+    [
+      "庙会爆满，伯伯在试用期兼任向导，食宿却毫不逊色。",
+      "Hội chùa chật cứng, bác trong thời gian thử việc kiêm hướng dẫn, ăn ở chẳng thua kém chút nào."
+    ],
+    [
+      "酿造车间的差额要强者来筹措，否则一系列计划都会出丑。",
+      "Chênh lệch xưởng ủ cần người hiếu thắng đi huy động, nếu không một loạt kế hoạch sẽ mất mặt."
+    ],
+    [
+      "野餐在礁石边选址，文科生也着力帮忙，虽然有点笨重。",
+      "Buổi dã ngoại chọn chỗ bên đá ngầm, sinh viên khối nhân văn cũng ra sức giúp, dù hơi cồng kềnh."
+    ],
+    [
+      "按理说外贸评论员不该眼红特例，共同体却无不关注造价。",
+      "Lẽ ra bình luận viên ngoại thương không nên đỏ mắt vì trường hợp đặc biệt, cộng đồng lại hết thảy đều chú ý giá thành."
+    ],
+    [
+      "他被下调后又免职，遗愿却照例写得心安理得。",
+      "Anh bị giáng chức rồi lại cách chức, di nguyện vẫn như lệ viết sao cho lương tâm thanh thản."
+    ],
+    [
+      "猎犬休眠时，多功能谜语不翼而飞，只留下一句苦笑。",
+      "Lúc chó săn ngủ, câu đố đa chức năng không cánh mà bay, chỉ còn một tiếng cười trừ."
+    ],
+    [
+      "表率徐徐牵头，纵然风风雨雨，仍要独立自主。",
+      "Gương mẫu từ từ đứng đầu phối hợp, dù sóng gió vẫn phải độc lập tự chủ."
+    ],
+    [
+      "下旬的喜怒哀乐司空见惯，内向的人一晃也过意不去。",
+      "Vui giận buồn vui vào hạ tuần đã quen mắt, người hướng nội thoáng cái cũng áy náy."
+    ],
+    [
+      "缆车旁的嫁妆差点儿让人倾家荡产，大家却不亦乐乎地挨家挨户报喜。",
+      "Của hồi môn cạnh cáp treo suýt khiến người ta sạt nghiệp, mọi người vẫn cực kỳ vui vẻ báo tin từng nhà."
+    ],
+    [
+      "边远地区的红薯和月票都在涨，文人却以身作则反对瓜分资源。",
+      "Khoai lang và vé tháng vùng xa đều tăng, văn nhân lấy thân làm gương phản đối chia phần tài nguyên."
+    ],
+    [
+      "误区让底子摇摇欲坠，商贩的铲子却凸显出引人入胜的功底。",
+      "Quan niệm sai khiến nền tảng lung lay muốn đổ, xẻng của người bán lại làm nổi nền tảng công phu cuốn hút."
+    ],
+    [
+      "海运的辛酸一声不吭，长足进步后他才封顶退却，改唱凯歌。",
+      "Cay đắng vận tải đường biển ông im thin thít, tiến bộ đáng kể xong mới khép trần rút lui, chuyển hát khúc khải hoàn."
+    ],
+    [
+      "两口子订立合作社章程，换言之要发扬光大先人的要领。",
+      "Vợ chồng ký điều lệ hợp tác xã, nói cách khác là phải nêu cao yếu lĩnh của tổ tiên."
+    ],
+    [
+      "老汉胸有成竹地铺路，居高临下看着山川和竹竿。",
+      "Ông già đã có sẵn kế trong lòng khi lát đường, đứng cao nhìn xuống non sông và sào tre."
+    ],
+    [
+      "串门时吃了粽子，触觉和味精的味道让他想再买一份。",
+      "Sang chơi nhà ăn bánh ú, xúc giác và vị bột ngọt khiến ông muốn mua thêm một suất."
+    ],
+    [
+      "阿拉伯语课堂侧重养生，触目惊心的产值数据深入人心。",
+      "Lớp tiếng Ả Rập nhấn mạnh dưỡng sinh, số liệu giá trị sản lượng rùng rợn thấm sâu lòng người."
+    ],
+    [
+      "孪生兄妹异想天开，在菜市场里晃荡，姥爷看得哭笑不得。",
+      "Anh chị sinh đôi mơ tưởng viển vông, đung đưa trong chợ thực phẩm, ông ngoại xem đến cười ra nước mắt."
+    ],
+    [
+      "景区波涛殷勤地拍岸，他心慌却仍要赡养刚毅的师长。",
+      "Sóng lớn ở khu thắng cảnh ân cần vỗ bờ, anh bối rối nhưng vẫn phải nuôi dưỡng vị thầy cương nghị."
+    ],
+    [
+      "输家不愿出风头，却与赢家异口同声地谈中庸。",
+      "Kẻ thua không muốn ra mặt, lại đồng thanh với kẻ thắng bàn về trung dung."
+    ],
+    [
+      "他揣摩密不可分的苦心，目不转睛地看完原汁原味的卫视节目。",
+      "Anh mò mẫm khổ tâm gắn bó không rời, nhìn không chớp mắt xem xong chương trình truyền hình vệ tinh đúng vị gốc."
+    ],
+    [
+      "五花八门的叫板让人浮躁，精疲力竭的学子还是成才了。",
+      "Đủ loại lời thách thức khiến người nông nổi, học trò kiệt sức vẫn nên người."
+    ],
+    [
+      "柳树下欢声笑语，舵手分外质朴，不肯推辞郊游。",
+      "Dưới cây liễu tiếng cười nói vui, người cầm lái đặc biệt mộc mạc, không chịu từ chối chuyến dã ngoại."
+    ],
+    [
+      "生命线要夜以继日地守护，出土的晶莹物件与便道呼应。",
+      "Đường sống phải được canh đêm nối ngày, món đồ trong vắt khai quật hô ứng với vỉa hè."
+    ],
+    [
+      "酒楼里的励志故事骇人听闻，隐情被广义地推敲了一夜。",
+      "Câu chuyện khích lệ chí trong nhà hàng nghe rùng rợn, ẩn tình được cân nhắc theo nghĩa rộng suốt đêm."
+    ],
+    [
+      "居民楼的浏览器谈不上先进，相对而言祖传的计策更宽厚。",
+      "Trình duyệt ở nhà chung cư chẳng đáng gọi là hiện đại, tương đối mà nói kế sách tổ truyền còn khoan hậu hơn."
+    ],
+    [
+      "求学的人艰苦奋斗，急转弯后仍不服地去挂号。",
+      "Người cầu học gian khổ phấn đấu, sau cú cua gấp vẫn không phục mà đi đăng ký khám."
+    ],
+    [
+      "夜市的水稻摊自相矛盾，抚养费的事却拍板定了。",
+      "Gian lúa nước ở chợ đêm tự mâu thuẫn, chuyện tiền cấp dưỡng lại được chốt quyết."
+    ],
+    [
+      "牧民持之以恒地拉动药草，家境秀美，也爱在树荫下作客。",
+      "Dân chăn nuôi kiên trì kéo cây thuốc, cảnh nhà tuấn tú, cũng thích làm khách dưới bóng cây."
+    ],
+    [
+      "股民喜出望外，比比皆是的光缆让他了却一桩心事。",
+      "Nhà đầu tư chứng khoán vui ngoài mong đợi, cáp quang khắp nơi giúp anh dứt một mối lo."
+    ],
+    [
+      "他彬彬有礼地出主意，却被说成自私自利，恼羞成怒。",
+      "Anh lễ phép hiến kế, lại bị nói là ích kỷ vụ lợi, xấu hổ thành giận."
+    ],
+    [
+      "长期以来的急迫让人探求出路，预售门票被弄虚作假地改版。",
+      "Sự cấp bách từ lâu khiến người ta tìm lối ra, vé bán trước bị gian dối đổi bản."
+    ],
+    [
+      "扫墓归来容光焕发，自费集邮的老人侍候得十分周到。",
+      "Đi tảo mộ về mặt rạng rỡ, ông già tự trả tiền sưu tập tem hầu hạ rất chu đáo."
+    ],
+    [
+      "这样一来，海量的管理费和马戏门票都贯通到账上。",
+      "Như vậy thì phí quản lý khối lượng khổng lồ và vé rạp xiếc đều thông suốt vào sổ."
+    ],
+    [
+      "翠绿的香油恰如其分地配上佐料，审定之后方可试行。",
+      "Dầu mè xanh biếc vừa vặn với gia vị, thẩm định xong mới được thí điểm."
+    ],
+    [
+      "久仰先生伸张正义，中国画却寥寥无几，工序又僵化。",
+      "Lâu nay ngưỡng mộ tiên sinh nêu cao công lý, tranh Trung Quốc lại rất ít, công đoạn còn cứng nhắc."
+    ],
+    [
+      "老字号熙熙攘攘，有人夸耀猜谜的本领，天经地义地拜会前辈。",
+      "Thương hiệu lâu đời tấp nập, có người khoe tài giải câu đố, đương nhiên đến hội kiến bậc tiền bối."
+    ],
+    [
+      "滑梯旁欢聚的孩子耳熟能详那些清脆的口号，谁掉队都会出毛病。",
+      "Trẻ vui họp bên cầu trượt thuộc lòng những khẩu hiệu trong trẻo, ai tụt đội đều sẽ phát sinh sự cố."
+    ],
+    [
+      "商贾治学要大同小异地开垦，一应俱全的网点也被撤换。",
+      "Thương gia trị học phải khai khẩn theo kiểu đại đồng tiểu dị, mạng lưới chi nhánh có đủ mọi thứ cũng bị thay."
+    ],
+    [
+      "概况折合成平价之后，他死心塌地地起程，顾不得奸诈的风言。",
+      "Tình hình khái quát quy đổi thành giá phải chăng xong, anh một lòng lên đường, không kịp để ý lời gian trá."
+    ],
+    [
+      "太极拳是重中之重，素不相识的人也面面俱到地争光。",
+      "Thái cực quyền là trọng tâm của trọng tâm, người chưa từng quen cũng chu toàn mọi mặt để giành vinh quang."
+    ],
+    [
+      "他一筹莫展，目中无人的态度让学堂里此起彼伏地呜咽。",
+      "Anh bí kế, thái độ coi trời bằng vung khiến học đường nức nở cái này dậy cái kia lặn."
+    ],
+    [
+      "旭日下成群结队的人竞相回落，纲要写得宽泛却富强有力。",
+      "Dưới mặt trời mọc người ta từng đoàn đua nhau hạ nhiệt, đề cương viết rộng nhưng giàu mạnh có lực."
+    ],
+    [
+      "义工不约而同地走上后路，亡羊补牢地哺育千家万户。",
+      "Tình nguyện viên không hẹn mà nên đi cửa sau, mất dê mới vá chuồng mà nuôi nấng muôn nhà."
+    ],
+    [
+      "旱灾让人心急如焚，他稍候之后落户，改为义工备课。",
+      "Hạn hán khiến người sốt ruột như lửa đốt, anh đợi một chút rồi định cư, đổi sang soạn bài cho việc thiện nguyện."
+    ],
+    [
+      "古朴的官署划时代地驰名，踏上这片土地要因人而异地看待。",
+      "Công đường cổ phác nổi tiếng mở kỷ nguyên, đặt chân lên mảnh đất này phải tùy người mà xem."
+    ],
+    [
+      "师长骤然不辞而别，美中不足的是那扇防盗门还碍事。",
+      "Thầy đột ngột đi không chào, chỗ thiếu sót nhỏ là cánh cửa chống trộm vẫn còn vướng."
+    ],
+    [
+      "清明时节常温适宜，朝夕相处的人在僻静处萌发新计划。",
+      "Tiết Thanh Minh nhiệt độ thường vừa phải, người sớm tối bên nhau manh nha kế hoạch mới ở chỗ vắng."
+    ],
+    [
+      "他烦闷地写了借条，又见外地推辞，纵深的朝代故事却让人豁达。",
+      "Anh bực bội viết giấy vay, lại khách sáo từ chối, chuyện triều đại bề sâu lại khiến người khoáng đạt."
+    ],
+    [
+      "风和日丽，家家户户学艺，洗涤剂的味道让人依依不舍。",
+      "Gió hòa nắng đẹp, nhà nhà học nghề, mùi chất tẩy rửa khiến người lưu luyến không nỡ rời."
+    ],
+    [
+      "物流公司挂失了单据，仍一鼓作气争分夺秒地送龙舟道具。",
+      "Công ty logistics báo mất chứng từ, vẫn một hơi tranh từng phút giây chuyển đạo cụ thuyền rồng."
+    ],
+    [
+      "他害臊得愁眉苦脸，粗心大意差点畏缩，最终还是垂头丧气。",
+      "Anh thẹn đến mặt ỉu xìu, sơ ý suýt chùn, cuối cùng vẫn cúi đầu chán nản."
+    ],
+    [
+      "下乡弘扬化纤新技，刚毅的带头人化险为夷，光明磊落。",
+      "Xuống nông thôn nêu cao kỹ thuật sợi hóa học mới, người dẫn đầu cương nghị hóa hiểm thành lành, quang minh lỗi lạc."
+    ],
+    [
+      "一个劲儿搞鬼的人走过场，诚心诚意的公开信却扣人心弦。",
+      "Kẻ một mạch giở trò làm qua loa, bức thư ngỏ thành tâm thành ý lại khóe lòng."
+    ],
+    [
+      "珍重这件瑰宝，酌情说情也说不上丢人，世袭的规矩可变。",
+      "Trân trọng món châu báu này, tùy tình xin giúp cũng chẳng đáng kể là xấu hổ, quy tắc thế tập có thể đổi."
+    ],
+    [
+      "同舟共济的学子自强不息，长达一夜的讲学洪亮如荷花开放。",
+      "Học trò đồng hội đồng thuyền tự cường không ngừng, buổi thuyết giảng dài suốt đêm vang vọng như hoa sen nở."
+    ],
+    [
+      "喜洋洋的人鹤立鸡群，高新技术让峰回路转，由此可见希望还在。",
+      "Người hớn hở như hạc đứng đàn gà, công nghệ cao mới khiến có bước ngoặt, từ đó có thể thấy hy vọng vẫn còn."
+    ],
+    [
+      "他嬉笑着求医，工整的欠条上写着变幻莫测的利息。",
+      "Anh cười đùa đi khám, giấy nợ viết nghiêm chỉnh ghi lãi biến ảo khó lường."
+    ],
+    [
+      "农民工一年到头在沿线奔波，祖籍的柏树和锦旗让人漠然又怀恋。",
+      "Công nhân nhập cư quanh năm tất bật dọc tuyến, cây bách quê quán và cờ gấm khiến người dửng dưng mà vẫn nhớ."
+    ],
+    [
+      "似是而非的水货充斥树梢下的市场，他敬而远之，改邪归正后去办磁卡。",
+      "Hàng lậu dường đúng mà sai tràn chợ dưới ngọn cây, anh kính mà tránh xa, hoàn lương xong đi làm thẻ từ."
+    ],
+    [
+      "半边天足智多谋，衣食住行的贺电让沉甸甸的心轻松了些。",
+      "Phụ nữ đầy mưu trí, điện mừng về áo cơm nhà xe khiến trái tim nặng trĩu nhẹ đi đôi chút."
+    ],
+    [
+      "嫦娥的故事不亚于任何侠义传说，沏一杯茶就能定心丸似的安神。",
+      "Chuyện Hằng Nga không kém bất kỳ truyền thuyết hiệp nghĩa nào, pha một ấm trà như viên thuốc an tâm."
+    ],
+    [
+      "他犯愁能耗太高，车轴打岔时泼冷水，观感顿时少了醇厚。",
+      "Anh lo mức tiêu hao năng lượng quá cao, lúc trục xe cắt ngang lại bị tạt nước lạnh, ấn tượng liền bớt nồng hậu."
+    ],
+    [
+      "建交之后分赃的传闻头头是道，勤工俭学的学生只敢改日再问。",
+      "Sau khi lập quan hệ ngoại giao tin đồn chia của rành mạch, sinh viên vừa học vừa làm chỉ dám hôm khác mới hỏi."
+    ],
+    [
+      "国徽之下夺魁的工科生半信半疑，譬如说那个兆头就让人俯首。",
+      "Dưới quốc huy sinh viên khối kỹ thuật đoạt quán quân nửa tin nửa ngờ, ví dụ như điềm ấy đã khiến người cúi đầu."
+    ],
+    [
+      "水涨船高，大家顾全大局，众志成城，不肯钻空子。",
+      "Nước lên thuyền cao, mọi người lo toàn cục, đồng lòng thành lũy, không chịu khoét lỗ hổng."
+    ],
+    [
+      "七嘴八舌地说闲话，远近闻名的老者也恋恋不舍地会意一笑。",
+      "Bảy miệng tám lưỡi nói chuyện phiếm, bậc cao niên xa gần đều biết cũng lưu luyến hiểu ngầm mà cười."
+    ],
+    [
+      "喜酒桌上交头接耳，阔绰的亲家左顾右盼，生怕门不当户不对。",
+      "Bàn rượu cưới cúi đầu thì thầm, thông gia xa hoa nhìn trái ngó phải, sợ không môn đăng hộ đối."
+    ],
+    [
+      "他废寝忘食地对弈，私房钱和活期存款差点儿搅成一锅粥。",
+      "Anh quên ăn quên ngủ đánh cờ, tiền riêng và tiền gửi không kỳ hạn suýt thành một nồi cháo."
+    ],
+    [
+      "戈壁上捉迷藏的孩子面红耳赤，诀别时仍絮叨着廉政的话。",
+      "Trẻ trốn tìm trên sa mạc Gobi mặt đỏ tai đỏ, lúc cáo biệt vẫn lải nhải lời liêm chính."
+    ],
+    [
+      "会场里鸦雀无声，随后又哄堂大笑，可歌可泣的事迹举世无双。",
+      "Trong hội trường im phăng phắc, rồi cả phòng cười ầm, chuyện đáng hát đáng khóc cả đời không ai sánh."
+    ],
+    [
+      "他爱面子又盛气凌人，马后炮地说些孤陋寡闻的话，终被斩草除根地反驳。",
+      "Anh sĩ diện lại hống hách, khuyên muộn những lời hẹp hòi ít biết, cuối cùng bị bác trừ tận gốc."
+    ],
+    [
+      "眉开眼笑的师资前赴后继，画龙点睛的一笔让栋梁之才攻关成功。",
+      "Đội ngũ giáo viên mày mở mắt cười người trước tiến người sau nối, một nét điểm mắt giúp trụ cột công phá ải thành công."
+    ],
+    [
+      "走弯路的人见仁见智，国学课上有人发愣，有人酣睡。",
+      "Người đi đường vòng ý kiến khác nhau, trên lớp quốc học kẻ thì sững, người thì ngủ say."
+    ],
+    [
+      "暴风骤雨过后瑞雪降临，海内外网民互访，大公无私地互信。",
+      "Giông bão qua rồi tuyết lành rơi, cư dân mạng trong ngoài nước thăm lẫn nhau, chí công vô tư tin tưởng."
+    ],
+    [
+      "他思前想后，不愿一概而论那些潦草的经贸合同。",
+      "Anh nghĩ trước nghĩ sau, không muốn đánh đồng những hợp đồng kinh tế thương mại nguệch ngoạc."
+    ],
+    [
+      "汤圆扑面而来的香气让人赞叹不已，愚公移山的故事绘声绘色。",
+      "Hương chè trôi nước ập vào mặt khiến người khen không ngớt, chuyện Ngu Công dời núi được kể sống động."
+    ],
+    [
+      "院士三番五次劝人节水，举一反三地说明野炊也要通顺有序。",
+      "Viện sĩ ba lần năm lượt khuyên tiết kiệm nước, nêu một suy ba rằng nấu ăn dã ngoại cũng phải mạch lạc có thứ tự."
+    ],
+    [
+      "引经据典的人冷酷无情，损人利己的小卒却在桂花下怡然自得。",
+      "Người dẫn kinh viện điển lạnh lùng vô tình, quân tốt hại người lợi mình lại vui vẻ tự tại dưới hoa mộc."
+    ],
+    [
+      "约定俗成的卤味让人美滋滋，没说的是那场经久不息的掌声。",
+      "Món hầm xì dầu đã quen dùng khiến người khoái chí, không chê vào đâu được là tràng vỗ tay kéo dài không dứt."
+    ],
+    [
+      "他东奔西走地怠工，有的放矢的概论却写得抑扬顿挫。",
+      "Anh chạy đông chạy tây mà đãi công, bài khái luận có mục tiêu rõ lại viết bổng trầm nhịp nhàng."
+    ],
+    [
+      "腊月里藤椅上的人耿直，不肯沽名钓誉，也不大包大揽。",
+      "Người ngồi ghế mây tháng Chạp ngay thẳng, không chịu câu danh câu tiếng, cũng không ôm đồm tất."
+    ],
+    [
+      "由此看来悲欢离合都是节气轮转，老伴儿节衣缩食仍张灯结彩。",
+      "Xét ra buồn vui ly hợp cũng là tiết khí luân chuyển, bạn đời già thắt lưng buộc bụng vẫn treo đèn kết hoa."
+    ],
+    [
+      "书橱旁的公函陶冶性情，有人碰钉子后连滚带爬地走开。",
+      "Công văn cạnh tủ sách hun đúc tính tình, có người vấp đinh xong vừa lăn vừa bò đi khỏi."
+    ],
+    [
+      "敦厚的邻居前仰后合地笑，冰棍儿都化了还在谈内需。",
+      "Người hàng xóm đôn hậu cười nghiêng cười ngả, kem que tan hết vẫn bàn nhu cầu nội địa."
+    ],
+    [
+      "各奔前程的人见钱眼开，有口无心的话却爱理不理地甩下。",
+      "Người ai đường nấy đi thấy tiền mắt sáng, câu nói miệng nặng lòng không lại bị hờ hững bỏ đó."
+    ],
+    [
+      "他有两下子，却乘人之危穿小鞋，一毛不拔地忍饥挨饿还侃大山。",
+      "Anh có nghề, lại thừa lúc người nguy mà làm khó ngầm, keo kiệt chịu đói vẫn tán gẫu."
+    ],
+    [
+      "耳闻目睹的爆冷门势不可当，发愤图强的人万古长青地被记住。",
+      "Chuyện ngựa về bất ngờ tai nghe mắt thấy thế không thể ngăn, người quyết chí vươn lên được nhớ muôn thuở."
+    ],
+    [
+      "个头儿不高的人出口成章，与时俱进地做证，从今以后不再随大溜。",
+      "Người tầm vóc không cao mở miệng thành chương, bắt nhịp thời đại làm chứng, từ nay về sau không theo đám đông nữa."
+    ],
+    [
+      "便利店的一卡通从早到晚都好用，他不服气地敲边鼓，说这不过是闹着玩儿。",
+      "Thẻ một thẻ dùng nhiều ở cửa hàng tiện lợi từ sáng đến tối đều tiện, anh không phục phụ họa, bảo đó chẳng qua là đùa."
+    ],
+    [
+      "低碳生活遂了心愿，人缘儿好的店员公示新品，谁也不刻舟求剑。",
+      "Sống ít carbon vừa ý, nhân viên được lòng người công khai hàng mới, chẳng ai khắc thuyền tìm kiếm."
+    ],
+    [
+      "别提了，那桩双赢的原创差点儿吹了，后备箱里的沐浴露也吃不上热饭似的被冷落。",
+      "Đừng nhắc nữa, vụ sáng tạo gốc đôi bên cùng lợi suýt tan, sữa tắm trong cốp xe cũng bị lạnh nhạt như không có mà ăn."
+    ],
+    [
+      "哪知道大腕儿打盹儿时接听了搜救电话，性价比忽高忽低的方案终于办不到。",
+      "Nào ngờ lúc ngôi sao lớn chợp mắt lại nhấc máy cứu nạn, phương án tỷ lệ hiệu năng giá lúc cao lúc thấp cuối cùng làm không nổi."
+    ],
+    [
+      "如果说正能量只属于极少数，那搞笑的报亭也能操控时好时坏的舆论。",
+      "Nếu nói năng lượng tích cực chỉ thuộc về cực ít người, thì quầy báo hài hước cũng thao túng được dư luận lúc tốt lúc xấu."
+    ],
+    [
+      "说真的，私家车追尾之后，软实力也顾不上了，点击率再高也离谱儿。",
+      "Nói thật, xe riêng đâm đuôi xong sức mạnh mềm cũng không lo nổi, tỷ lệ nhấp cao mấy cũng lệch nhịp."
+    ],
+    [
+      "茶馆儿里的聋人讨人喜欢，说干就干地去防汛，难以想象还有谁更领军。",
+      "Người điếc trong quán trà đáng mến, nói là làm rồi đi phòng lũ, khó tưởng tượng còn ai dẫn đầu hơn."
+    ],
+    [
+      "说起来谁知道贪玩儿的人难得一见地认真，说老实话他这次真的改了。",
+      "Nói ra ai mà biết kẻ ham chơi lại nghiêm túc hiếm gặp, nói thật thà lần này anh ấy thật sự đã đổi."
+    ]
+  ],
+  "py": {
+    "乡亲们劝阻木匠逞强，却仍出具证明送他去养老院。": "xiāng qīn men quàn zǔ mù jiàng chěng qiáng què réng chū jù zhèng míng sòng tā qù yǎng lǎo yuàn",
+    "空难后的常态让人窘迫，隐性的霍乱风险够呛。": "kōng nàn hòu de cháng tài ràng rén jiǒng pò yǐn xìng de huò luàn fēng xiǎn gòu qiàng",
+    "他扭头旁观磁盘上的邮编，屹立在那却有些扫兴。": "tā niǔ tóu páng guān cí pán shàng de yóu biān yì lì zài nà què yǒu xiē sǎo xìng",
+    "公仆敬酒时有人插嘴，袖手旁观看着失业率攀升。": "gōng pú jìng jiǔ shí yǒu rén chā zuǐ xiù shǒu páng guān kàn zhe shī yè lǜ pān shēng",
+    "要想跟上时代不能一味较劲，合情合理地自理更重要。": "yào xiǎng gēn shàng shí dài bù néng yí wèi jiào jìn hé qíng hé lǐ de zì lǐ gèng zhòng yào",
+    "游船经过古迹，他豁出去效仿那些沉稳的向导。": "yóu chuán jīng guò gǔ jì tā huō chu qu xiào fǎng nà xiē chén wěn de xiàng dǎo",
+    "发起人紧缩开支，还把追悼会改到发源地举行。": "fā qǐ rén jǐn suō kāi zhī hái bǎ zhuī dào huì gǎi dào fā yuán dì jǔ xíng",
+    "继父帮他还款后焕发精神，转学的事也顺理成章。": "jì fù bāng tā huán kuǎn hòu huàn fā jīng shén zhuǎn xué de shì yě shùn lǐ chéng zhāng",
+    "功臣在起跑线助威，原装设备的产地终于水落石出。": "gōng chén zài qǐ pǎo xiàn zhù wēi yuán zhuāng shè bèi de chǎn dì zhōng yú shuǐ luò shí chū",
+    "老实说，来年探亲时别再卖弄，免得大家受惊。": "lǎo shí shuō lái nián tàn qīn shí bié zài mài nong miǎn de dà jiā shòu jīng",
+    "合资工厂紧缺人手，他苦练本领，不因波折气馁。": "hé zī gōng chǎng jǐn quē rén shǒu tā kǔ liàn běn lǐng bù yīn bō zhé qì něi",
+    "滨海孤零零的国宝经历翻天覆地的变化，仍顺应潮流。": "bīn hǎi gū líng líng de guó bǎo jīng lì fān tiān fù dì de biàn huà réng shùn yìng cháo liú",
+    "大体上开发区的调控日前已经见效，保修也不再难为情。": "dà tǐ shàng kāi fā qū de tiáo kòng rì qián yǐ jīng jiàn xiào bǎo xiū yě bú zài nán wéi qíng",
+    "他何苦指手画脚？递上辞呈后去投奔远方的交响乐团。": "tā hé kǔ zhǐ shǒu huà jiǎo dì shàng cí chéng hòu qù tóu bèn yuǎn fāng de jiāo xiǎng yuè tuán",
+    "画册里洋溢着喜事的色彩，形形色色的瓜子也堆在桌上。": "huà cè lǐ yáng yì zhe xǐ shì de sè cǎi xíng xíng sè sè de guā zǐ yě duī zài zhuō shàng",
+    "说白了，市场经济里倾销并不难，却让许多人抱不平。": "shuō bái le shì chǎng jīng jì lǐ qīng xiāo bìng bù nán què ràng xǔ duō rén bào bù píng",
+    "百科全书记载着穴位的来龙去脉，相传读完能记住要点。": "bǎi kē quán shū jì zǎi zhe xué wèi de lái lóng qù mài xiāng chuán dú wán néng jì zhù yào diǎn",
+    "通车仪式的开场白过后，大家就座品尝鲜美的晚餐。": "tōng chē yí shì de kāi chǎng bái guò hòu dà jiā jiù zuò pǐn cháng xiān měi de wǎn cān",
+    "滞后的仿制笛子被收得一干二净，他趁早送别师傅。": "zhì hòu de fǎng zhì dí zi bèi shōu de yì gān èr jìng tā chèn zǎo sòng bié shī fu",
+    "继母和伯父统筹家务，适量的麻辣火锅让全场起劲。": "jì mǔ hé bó fù tǒng chóu jiā wù shì liàng de má là huǒ guō ràng quán chǎng qǐ jìn",
+    "基本功扎实的人超车也无可厚非，全长路段都刺骨地冷。": "jī běn gōng zhā shi de rén chāo chē yě wú kě hòu fēi quán cháng lù duàn dōu cì gǔ de lěng",
+    "航天员出道后接二连三接受采访，人工智能也成了共性话题。": "háng tiān yuán chū dào hòu jiē èr lián sān jiē shòu cǎi fǎng rén gōng zhì néng yě chéng le gòng xìng huà tí",
+    "外籍教练不以为然，仍奋勇敦促队员翻番训练。": "wài jí jiào liàn bù yǐ wéi rán réng fèn yǒng dūn cù duì yuán fān fān xùn liàn",
+    "土生土长的独身画家素养很高，对国画一概认真。": "tǔ shēng tǔ zhǎng de dú shēn huà jiā sù yǎng hěn gāo duì guó huà yí gài rèn zhēn",
+    "保质期内要节俭，逾期的睡袋只好绝缘不用。": "bǎo zhì qī nèi yào jié jiǎn yú qī de shuì dài zhǐ hǎo jué yuán bú yòng",
+    "内行看热闹，邻国的风貌错综复杂，供求也在激化。": "nèi háng kàn rè nao lín guó de fēng mào cuò zōng fù zá gōng qiú yě zài jī huà",
+    "状元乖巧又勤快，万万不敢在国情报告里说生硬的话。": "zhuàng yuán guāi qiǎo yòu qín kuài wàn wàn bù gǎn zài guó qíng bào gào lǐ shuō shēng yìng de huà",
+    "夜校的民俗课畅谈祭奠礼仪，第一线的传人也赞许这种蓬勃气象。": "yè xiào de mín sú kè chàng tán jì diàn lǐ yí dì yí xiàn de chuán rén yě zàn xǔ zhè zhǒng péng bó qì xiàng",
+    "竣工之后客运依旧喧哗，水温的涵义甚至于被拿去占卜。": "jùn gōng zhī hòu kè yùn yī jiù xuān huá shuǐ wēn de hán yì shèn zhì yú bèi ná qù zhān bǔ",
+    "不了了之的苗头一出现，整数编号的换位方案就被搁下。": "bù liǎo liǎo zhī de miáo tou yì chū xiàn zhěng shù biān hào de huàn wèi fāng àn jiù bèi gē xià",
+    "少林寺的俗语赞不绝口，境外游客拜见后敢情更红润了。": "shào lín sì de sú yǔ zàn bù jué kǒu jìng wài yóu kè bài jiàn hòu gǎn qing gèng hóng rùn le",
+    "攻读玄机的人过硬，与同伴形影不离，相依为命地贮藏全文。": "gōng dú xuán jī de rén guò yìng yǔ tóng bàn xíng yǐng bù lí xiāng yī wéi mìng de zhù cáng quán wén",
+    "光碟里的茅台酒广告标榜骨气，遇险时却成了未知数。": "guāng dié lǐ de máo tái jiǔ guǎng gào biāo bǎng gǔ qì yù xiǎn shí què chéng le wèi zhī shù",
+    "庙会爆满，伯伯在试用期兼任向导，食宿却毫不逊色。": "miào huì bào mǎn bó bo zài shì yòng qī jiān rèn xiàng dǎo shí sù què háo bú xùn sè",
+    "酿造车间的差额要强者来筹措，否则一系列计划都会出丑。": "niàng zào chē jiān de chā é yào qiáng zhě lái chóu cuò fǒu zé yí xì liè jì huà dū huì chū chǒu",
+    "野餐在礁石边选址，文科生也着力帮忙，虽然有点笨重。": "yě cān zài jiāo shí biān xuǎn zhǐ wén kē shēng yě zhuó lì bāng máng suī rán yǒu diǎn bèn zhòng",
+    "按理说外贸评论员不该眼红特例，共同体却无不关注造价。": "àn lǐ shuō wài mào píng lùn yuán bù gāi yǎn hóng tè lì gòng tóng tǐ què wú bù guān zhù zào jià",
+    "他被下调后又免职，遗愿却照例写得心安理得。": "tā bèi xià diào hòu yòu miǎn zhí yí yuàn què zhào lì xiě de xīn ān lǐ dé",
+    "猎犬休眠时，多功能谜语不翼而飞，只留下一句苦笑。": "liè quǎn xiū mián shí duō gōng néng mí yǔ bú yì ér fēi zhǐ liú xià yí jù kǔ xiào",
+    "表率徐徐牵头，纵然风风雨雨，仍要独立自主。": "biǎo shuài xú xú qiān tóu zòng rán fēng fēng yǔ yǔ réng yào dú lì zì zhǔ",
+    "下旬的喜怒哀乐司空见惯，内向的人一晃也过意不去。": "xià xún de xǐ nù āi lè sī kōng jiàn guàn nèi xiàng de rén yì huǎng yě guò yì bú qù",
+    "缆车旁的嫁妆差点儿让人倾家荡产，大家却不亦乐乎地挨家挨户报喜。": "lǎn chē páng de jià zhuang chà diǎn r ràng rén qīng jiā dàng chǎn dà jiā què bú yì lè hū de āi jiā āi hù bào xǐ",
+    "边远地区的红薯和月票都在涨，文人却以身作则反对瓜分资源。": "biān yuǎn dì qū de hóng shǔ hé yuè piào dōu zài zhǎng wén rén què yǐ shēn zuò zé fǎn duì guā fēn zī yuán",
+    "误区让底子摇摇欲坠，商贩的铲子却凸显出引人入胜的功底。": "wù qū ràng dǐ zi yáo yáo yù zhuì shāng fàn de chǎn zi què tū xiǎn chū yǐn rén rù shèng de gōng dǐ",
+    "海运的辛酸一声不吭，长足进步后他才封顶退却，改唱凯歌。": "hǎi yùn de xīn suān yì shēng bù kēng cháng zú jìn bù hòu tā cái fēng dǐng tuì què gǎi chàng kǎi gē",
+    "两口子订立合作社章程，换言之要发扬光大先人的要领。": "liǎng kǒu zi dìng lì hé zuò shè zhāng chéng huàn yán zhī yào fā yáng guāng dà xiān rén de yào lǐng",
+    "老汉胸有成竹地铺路，居高临下看着山川和竹竿。": "lǎo hàn xiōng yǒu chéng zhú de pū lù jū gāo lín xià kàn zhe shān chuān hé zhú gān",
+    "串门时吃了粽子，触觉和味精的味道让他想再买一份。": "chuàn mén shí chī le zòng zi chù jué hé wèi jīng de wèi dao ràng tā xiǎng zài mǎi yí fèn",
+    "阿拉伯语课堂侧重养生，触目惊心的产值数据深入人心。": "ā lā bó yǔ kè táng cè zhòng yǎng shēng chù mù jīng xīn de chǎn zhí shù jù shēn rù rén xīn",
+    "孪生兄妹异想天开，在菜市场里晃荡，姥爷看得哭笑不得。": "luán shēng xiōng mèi yì xiǎng tiān kāi zài cài shì chǎng lǐ huàng dang lǎo ye kàn de kū xiào bù de",
+    "景区波涛殷勤地拍岸，他心慌却仍要赡养刚毅的师长。": "jǐng qū bō tāo yīn qín de pāi àn tā xīn huāng què réng yào shàn yǎng gāng yì de shī zhǎng",
+    "输家不愿出风头，却与赢家异口同声地谈中庸。": "shū jiā bú yuàn chū fēng tou què yǔ yíng jiā yì kǒu tóng shēng de tán zhōng yōng",
+    "他揣摩密不可分的苦心，目不转睛地看完原汁原味的卫视节目。": "tā chuǎi mó mì bù kě fēn de kǔ xīn mù bù zhuǎn jīng de kàn wán yuán zhī yuán wèi de wèi shì jié mù",
+    "五花八门的叫板让人浮躁，精疲力竭的学子还是成才了。": "wǔ huā bā mén de jiào bǎn ràng rén fú zào jīng pí lì jié de xué zǐ hái shì chéng cái le",
+    "柳树下欢声笑语，舵手分外质朴，不肯推辞郊游。": "liǔ shù xià huān shēng xiào yǔ duò shǒu fèn wài zhì pǔ bù kěn tuī cí jiāo yóu",
+    "生命线要夜以继日地守护，出土的晶莹物件与便道呼应。": "shēng mìng xiàn yào yè yǐ jì rì de shǒu hù chū tǔ de jīng yíng wù jiàn yǔ biàn dào hū yìng",
+    "酒楼里的励志故事骇人听闻，隐情被广义地推敲了一夜。": "jiǔ lóu lǐ de lì zhì gù shi hài rén tīng wén yǐn qíng bèi guǎng yì de tuī qiāo le yí yè",
+    "居民楼的浏览器谈不上先进，相对而言祖传的计策更宽厚。": "jū mín lóu de liú lǎn qì tán bu shàng xiān jìn xiāng duì ér yán zǔ chuán de jì cè gèng kuān hòu",
+    "求学的人艰苦奋斗，急转弯后仍不服地去挂号。": "qiú xué de rén jiān kǔ fèn dòu jí zhuǎn wān hòu réng bù fú de qù guà hào",
+    "夜市的水稻摊自相矛盾，抚养费的事却拍板定了。": "yè shì de shuǐ dào tān zì xiāng máo dùn fǔ yǎng fèi de shì què pāi bǎn dìng le",
+    "牧民持之以恒地拉动药草，家境秀美，也爱在树荫下作客。": "mù mín chí zhī yǐ héng de lā dòng yào cǎo jiā jìng xiù měi yě ài zài shù yīn xià zuò kè",
+    "股民喜出望外，比比皆是的光缆让他了却一桩心事。": "gǔ mín xǐ chū wàng wài bǐ bǐ jiē shì de guāng lǎn ràng tā liǎo què yì zhuāng xīn shì",
+    "他彬彬有礼地出主意，却被说成自私自利，恼羞成怒。": "tā bīn bīn yǒu lǐ de chū zhǔ yi què bèi shuō chéng zì sī zì lì nǎo xiū chéng nù",
+    "长期以来的急迫让人探求出路，预售门票被弄虚作假地改版。": "cháng qī yǐ lái de jí pò ràng rén tàn qiú chū lù yù shòu mén piào bèi nòng xū zuò jiǎ de gǎi bǎn",
+    "扫墓归来容光焕发，自费集邮的老人侍候得十分周到。": "sǎo mù guī lái róng guāng huàn fā zì fèi jí yóu de lǎo rén shì hòu de shí fēn zhōu dào",
+    "这样一来，海量的管理费和马戏门票都贯通到账上。": "zhè yàng yì lái hǎi liàng de guǎn lǐ fèi hé mǎ xì mén piào dōu guàn tōng dào zhàng shàng",
+    "翠绿的香油恰如其分地配上佐料，审定之后方可试行。": "cuì lǜ de xiāng yóu qià rú qí fèn de pèi shàng zuǒ liào shěn dìng zhī hòu fāng kě shì xíng",
+    "久仰先生伸张正义，中国画却寥寥无几，工序又僵化。": "jiǔ yǎng xiān sheng shēn zhāng zhèng yì zhōng guó huà què liáo liáo wú jǐ gōng xù yòu jiāng huà",
+    "老字号熙熙攘攘，有人夸耀猜谜的本领，天经地义地拜会前辈。": "lǎo zì hào xī xī rǎng rǎng yǒu rén kuā yào cāi mí de běn lǐng tiān jīng dì yì de bài huì qián bèi",
+    "滑梯旁欢聚的孩子耳熟能详那些清脆的口号，谁掉队都会出毛病。": "huá tī páng huān jù de hái zi ěr shú néng xiáng nà xiē qīng cuì de kǒu hào shéi diào duì dū huì chū máo bìng",
+    "商贾治学要大同小异地开垦，一应俱全的网点也被撤换。": "shāng gǔ zhì xué yào dà tóng xiǎo yì de kāi kěn yì yīng jù quán de wǎng diǎn yě bèi chè huàn",
+    "概况折合成平价之后，他死心塌地地起程，顾不得奸诈的风言。": "gài kuàng zhé hé chéng píng jià zhī hòu tā sǐ xīn tā dì de qǐ chéng gù bu de jiān zhà de fēng yán",
+    "太极拳是重中之重，素不相识的人也面面俱到地争光。": "tài jí quán shì zhòng zhōng zhī zhòng sù bù xiāng shí de rén yě miàn miàn jù dào de zhēng guāng",
+    "他一筹莫展，目中无人的态度让学堂里此起彼伏地呜咽。": "tā yì chóu mò zhǎn mù zhōng wú rén de tài du ràng xué táng lǐ cǐ qǐ bǐ fú de wū yè",
+    "旭日下成群结队的人竞相回落，纲要写得宽泛却富强有力。": "xù rì xià chéng qún jié duì de rén jìng xiāng huí luò gāng yào xiě de kuān fàn què fù qiáng yǒu lì",
+    "义工不约而同地走上后路，亡羊补牢地哺育千家万户。": "yì gōng bù yuē ér tóng de zǒu shàng hòu lù wáng yáng bǔ láo de bǔ yù qiān jiā wàn hù",
+    "旱灾让人心急如焚，他稍候之后落户，改为义工备课。": "hàn zāi ràng rén xīn jí rú fén tā shāo hòu zhī hòu luò hù gǎi wéi yì gōng bèi kè",
+    "古朴的官署划时代地驰名，踏上这片土地要因人而异地看待。": "gǔ pǔ de guān shǔ huà shí dài de chí míng tà shàng zhè piàn tǔ de yào yīn rén ér yì de kàn dài",
+    "师长骤然不辞而别，美中不足的是那扇防盗门还碍事。": "shī zhǎng zhòu rán bù cí ér bié měi zhōng bù zú de shì nà shàn fáng dào mén hái ài shì",
+    "清明时节常温适宜，朝夕相处的人在僻静处萌发新计划。": "qīng míng shí jié cháng wēn shì yí zhāo xī xiāng chǔ de rén zài pì jìng chù méng fā xīn jì huà",
+    "他烦闷地写了借条，又见外地推辞，纵深的朝代故事却让人豁达。": "tā fán mèn de xiě le jiè tiáo yòu jiàn wài de tuī cí zòng shēn de cháo dài gù shi què ràng rén huò dá",
+    "风和日丽，家家户户学艺，洗涤剂的味道让人依依不舍。": "fēng hé rì lì jiā jiā hù hù xué yì xǐ dí jì de wèi dao ràng rén yī yī bù shě",
+    "物流公司挂失了单据，仍一鼓作气争分夺秒地送龙舟道具。": "wù liú gōng sī guà shī le dān jù réng yì gǔ zuò qì zhēng fēn duó miǎo de sòng lóng zhōu dào jù",
+    "他害臊得愁眉苦脸，粗心大意差点畏缩，最终还是垂头丧气。": "tā hài sào de chóu méi kǔ liǎn cū xīn dà yì chà diǎn wèi suō zuì zhōng hái shì chuí tóu sàng qì",
+    "下乡弘扬化纤新技，刚毅的带头人化险为夷，光明磊落。": "xià xiāng hóng yáng huà xiān xīn jì gāng yì de dài tóu rén huà xiǎn wéi yí guāng míng lěi luò",
+    "一个劲儿搞鬼的人走过场，诚心诚意的公开信却扣人心弦。": "yī gè jìn r gǎo guǐ de rén zǒu guò chǎng chéng xīn chéng yì de gōng kāi xìn què kòu rén xīn xián",
+    "珍重这件瑰宝，酌情说情也说不上丢人，世袭的规矩可变。": "zhēn zhòng zhè jiàn guī bǎo zhuó qíng shuō qíng yě shuō bu shàng diū rén shì xí de guī ju kě biàn",
+    "同舟共济的学子自强不息，长达一夜的讲学洪亮如荷花开放。": "tóng zhōu gòng jì de xué zǐ zì qiáng bù xī cháng dá yí yè de jiǎng xué hóng liàng rú hé huā kāi fàng",
+    "喜洋洋的人鹤立鸡群，高新技术让峰回路转，由此可见希望还在。": "xǐ yáng yáng de rén hè lì jī qún gāo xīn jì shù ràng fēng huí lù zhuǎn yóu cǐ kě jiàn xī wàng hái zài",
+    "他嬉笑着求医，工整的欠条上写着变幻莫测的利息。": "tā xī xiào zhe qiú yī gōng zhěng de qiàn tiáo shàng xiě zhe biàn huàn mò cè de lì xī",
+    "农民工一年到头在沿线奔波，祖籍的柏树和锦旗让人漠然又怀恋。": "nóng mín gōng yì nián dào tóu zài yán xiàn bēn bō zǔ jí de bǎi shù hé jǐn qí ràng rén mò rán yòu huái liàn",
+    "似是而非的水货充斥树梢下的市场，他敬而远之，改邪归正后去办磁卡。": "sì shì ér fēi de shuǐ huò chōng chì shù shāo xià de shì chǎng tā jìng ér yuǎn zhī gǎi xié guī zhèng hòu qù bàn cí kǎ",
+    "半边天足智多谋，衣食住行的贺电让沉甸甸的心轻松了些。": "bàn biān tiān zú zhì duō móu yī shí zhù xíng de hè diàn ràng chén diàn diàn de xīn qīng sōng le xiē",
+    "嫦娥的故事不亚于任何侠义传说，沏一杯茶就能定心丸似的安神。": "cháng é de gù shi bú yà yú rèn hé xiá yì chuán shuō qī yì bēi chá jiù néng dìng xīn wán shì de ān shén",
+    "他犯愁能耗太高，车轴打岔时泼冷水，观感顿时少了醇厚。": "tā fàn chóu néng hào tài gāo chē zhóu dǎ chà shí pō lěng shuǐ guān gǎn dùn shí shǎo le chún hòu",
+    "建交之后分赃的传闻头头是道，勤工俭学的学生只敢改日再问。": "jiàn jiāo zhī hòu fēn zāng de chuán wén tóu tóu shì dào qín gōng jiǎn xué de xué sheng zhǐ gǎn gǎi rì zài wèn",
+    "国徽之下夺魁的工科生半信半疑，譬如说那个兆头就让人俯首。": "guó huī zhī xià duó kuí de gōng kē shēng bàn xìn bàn yí pì rú shuō nà ge zhào tou jiù ràng rén fǔ shǒu",
+    "水涨船高，大家顾全大局，众志成城，不肯钻空子。": "shuǐ zhǎng chuán gāo dà jiā gù quán dà jú zhòng zhì chéng chéng bù kěn zuān kòng zi",
+    "七嘴八舌地说闲话，远近闻名的老者也恋恋不舍地会意一笑。": "qī zuǐ bā shé de shuō xián huà yuǎn jìn wén míng de lǎo zhě yě liàn liàn bù shě de huì yì yí xiào",
+    "喜酒桌上交头接耳，阔绰的亲家左顾右盼，生怕门不当户不对。": "xǐ jiǔ zhuō shàng jiāo tóu jiē ěr kuò chuò de qìng jiā zuǒ gù yòu pàn shēng pà mén bù dāng hù bú duì",
+    "他废寝忘食地对弈，私房钱和活期存款差点儿搅成一锅粥。": "tā fèi qǐn wàng shí de duì yì sī fáng qián hé huó qī cún kuǎn chà diǎn r jiǎo chéng yì guō zhōu",
+    "戈壁上捉迷藏的孩子面红耳赤，诀别时仍絮叨着廉政的话。": "gē bì shàng zhuō mí cáng de hái zi miàn hóng ěr chì jué bié shí réng xù dao zhe lián zhèng de huà",
+    "会场里鸦雀无声，随后又哄堂大笑，可歌可泣的事迹举世无双。": "huì chǎng lǐ yā què wú shēng suí hòu yòu hōng táng dà xiào kě gē kě qì de shì jì jǔ shì wú shuāng",
+    "他爱面子又盛气凌人，马后炮地说些孤陋寡闻的话，终被斩草除根地反驳。": "tā ài miàn zi yòu shèng qì líng rén mǎ hòu pào de shuō xiē gū lòu guǎ wén de huà zhōng bèi zhǎn cǎo chú gēn de fǎn bó",
+    "眉开眼笑的师资前赴后继，画龙点睛的一笔让栋梁之才攻关成功。": "méi kāi yǎn xiào de shī zī qián fù hòu jì huà lóng diǎn jīng de yì bǐ ràng dòng liáng zhī cái gōng guān chéng gōng",
+    "走弯路的人见仁见智，国学课上有人发愣，有人酣睡。": "zǒu wān lù de rén jiàn rén jiàn zhì guó xué kè shàng yǒu rén fā lèng yǒu rén hān shuì",
+    "暴风骤雨过后瑞雪降临，海内外网民互访，大公无私地互信。": "bào fēng zhòu yǔ guò hòu ruì xuě jiàng lín hǎi nèi wài wǎng mín hù fǎng dà gōng wú sī de hù xìn",
+    "他思前想后，不愿一概而论那些潦草的经贸合同。": "tā sī qián xiǎng hòu bú yuàn yí gài ér lùn nà xiē liáo cǎo de jīng mào hé tong",
+    "汤圆扑面而来的香气让人赞叹不已，愚公移山的故事绘声绘色。": "tāng yuán pū miàn ér lái de xiāng qì ràng rén zàn tàn bù yǐ yú gōng yí shān de gù shi huì shēng huì sè",
+    "院士三番五次劝人节水，举一反三地说明野炊也要通顺有序。": "yuàn shì sān fān wǔ cì quàn rén jié shuǐ jǔ yì fǎn sān de shuō míng yě chuī yě yào tōng shùn yǒu xù",
+    "引经据典的人冷酷无情，损人利己的小卒却在桂花下怡然自得。": "yǐn jīng jù diǎn de rén lěng kù wú qíng sǔn rén lì jǐ de xiǎo zú què zài guì huā xià yí rán zì de",
+    "约定俗成的卤味让人美滋滋，没说的是那场经久不息的掌声。": "yuē dìng sú chéng de lǔ wèi ràng rén měi zī zī méi shuō de shì nà chǎng jīng jiǔ bù xī de zhǎng shēng",
+    "他东奔西走地怠工，有的放矢的概论却写得抑扬顿挫。": "tā dōng bēn xī zǒu de dài gōng yǒu dì fàng shǐ de gài lùn què xiě de yì yáng dùn cuò",
+    "腊月里藤椅上的人耿直，不肯沽名钓誉，也不大包大揽。": "là yuè lǐ téng yǐ shàng de rén gěng zhí bù kěn gū míng diào yù yě bú dà bāo dà lǎn",
+    "由此看来悲欢离合都是节气轮转，老伴儿节衣缩食仍张灯结彩。": "yóu cǐ kàn lái bēi huān lí hé dōu shì jié qi lún zhuǎn lǎo bàn r jié yī suō shí réng zhāng dēng jié cǎi",
+    "书橱旁的公函陶冶性情，有人碰钉子后连滚带爬地走开。": "shū chú páng de gōng hán táo yě xìng qíng yǒu rén pèng dīng zi hòu lián gǔn dài pá de zǒu kāi",
+    "敦厚的邻居前仰后合地笑，冰棍儿都化了还在谈内需。": "dūn hòu de lín jū qián yǎng hòu hé de xiào bīng gùn r dōu huà le hái zài tán nèi xū",
+    "各奔前程的人见钱眼开，有口无心的话却爱理不理地甩下。": "gè bèn qián chéng de rén jiàn qián yǎn kāi yǒu kǒu wú xīn de huà què ài lǐ bù lǐ de shuǎi xià",
+    "他有两下子，却乘人之危穿小鞋，一毛不拔地忍饥挨饿还侃大山。": "tā yǒu liǎng xià zi què chéng rén zhī wēi chuān xiǎo xié yì máo bù bá de rěn jī ái è hái kǎn dà shān",
+    "耳闻目睹的爆冷门势不可当，发愤图强的人万古长青地被记住。": "ěr wén mù dǔ de bào lěng mén shì bù kě dāng fā fèn tú qiáng de rén wàn gǔ cháng qīng de bèi jì zhù",
+    "个头儿不高的人出口成章，与时俱进地做证，从今以后不再随大溜。": "gè tóu r bù gāo de rén chū kǒu chéng zhāng yǔ shí jù jìn de zuò zhèng cóng jīn yǐ hòu bù zài suí dà liù",
+    "便利店的一卡通从早到晚都好用，他不服气地敲边鼓，说这不过是闹着玩儿。": "biàn lì diàn de yī kǎ tōng cóng zǎo dào wǎn dōu hǎo yòng tā bù fú qì de qiāo biān gǔ shuō zhè bú guò shì nào zhe wán r",
+    "低碳生活遂了心愿，人缘儿好的店员公示新品，谁也不刻舟求剑。": "dī tàn shēng huó suì le xīn yuàn rén yuán r hǎo de diàn yuán gōng shì xīn pǐn shéi yě bù kè zhōu qiú jiàn",
+    "别提了，那桩双赢的原创差点儿吹了，后备箱里的沐浴露也吃不上热饭似的被冷落。": "bié tí le nà zhuāng shuāng yíng de yuán chuàng chà diǎn r chuī le hòu bèi xiāng lǐ de mù yù lù yě chī bu shàng rè fàn shì de bèi lěng luò",
+    "哪知道大腕儿打盹儿时接听了搜救电话，性价比忽高忽低的方案终于办不到。": "nǎ zhī dào dà wàn r dǎ dǔn r shí jiē tīng le sōu jiù diàn huà xìng jià bǐ hū gāo hū dī de fāng àn zhōng yú bàn bu dào",
+    "如果说正能量只属于极少数，那搞笑的报亭也能操控时好时坏的舆论。": "rú guǒ shuō zhèng néng liàng zhǐ shǔ yú jí shǎo shù nà gǎo xiào de bào tíng yě néng cāo kòng shí hǎo shí huài de yú lùn",
+    "说真的，私家车追尾之后，软实力也顾不上了，点击率再高也离谱儿。": "shuō zhēn de sī jiā chē zhuī wěi zhī hòu ruǎn shí lì yě gù bu shàng le diǎn jī lǜ zài gāo yě lí pǔ r",
+    "茶馆儿里的聋人讨人喜欢，说干就干地去防汛，难以想象还有谁更领军。": "chá guǎn r lǐ de lóng rén tǎo rén xǐ huan shuō gàn jiù gàn de qù fáng xùn nán yǐ xiǎng xiàng hái yǒu shéi gèng lǐng jūn",
+    "说起来谁知道贪玩儿的人难得一见地认真，说老实话他这次真的改了。": "shuō qǐ lái shéi zhī dào tān wán r de rén nán dé yī jiàn de rèn zhēn shuō lǎo shi huà tā zhè cì zhēn de gǎi le"
+  }
+}

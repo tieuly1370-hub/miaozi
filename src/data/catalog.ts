@@ -2153,7 +2153,351 @@ export const LESSON_META: LessonMeta[] =
   "titleZh": "第40组 · 论述 – 配送",
   "titleVi": "Nhóm 40 · 论述 – 配送",
   "wordCount": 25
+ },
+ {
+  "id": 324,
+  "level": 10,
+  "levelLesson": 1,
+  "titleZh": "第1组 · 乡亲 – 屹立",
+  "titleVi": "Nhóm 1 · 乡亲 – 屹立",
+  "wordCount": 25
+ },
+ {
+  "id": 325,
+  "level": 10,
+  "levelLesson": 2,
+  "titleZh": "第2组 · 沉稳 – 效仿",
+  "titleVi": "Nhóm 2 · 沉稳 – 效仿",
+  "wordCount": 25
+ },
+ {
+  "id": 326,
+  "level": 10,
+  "levelLesson": 3,
+  "titleZh": "第3组 · 百分比 – 产地",
+  "titleVi": "Nhóm 3 · 百分比 – 产地",
+  "wordCount": 25
+ },
+ {
+  "id": 327,
+  "level": 10,
+  "levelLesson": 4,
+  "titleZh": "第4组 · 气馁 – 苦练",
+  "titleVi": "Nhóm 4 · 气馁 – 苦练",
+  "wordCount": 25
+ },
+ {
+  "id": 328,
+  "level": 10,
+  "levelLesson": 5,
+  "titleZh": "第5组 · 焦距 – 辞呈",
+  "titleVi": "Nhóm 5 · 焦距 – 辞呈",
+  "wordCount": 25
+ },
+ {
+  "id": 329,
+  "level": 10,
+  "levelLesson": 6,
+  "titleZh": "第6组 · 嘲弄 – 鲜美",
+  "titleVi": "Nhóm 6 · 嘲弄 – 鲜美",
+  "wordCount": 25
+ },
+ {
+  "id": 330,
+  "level": 10,
+  "levelLesson": 7,
+  "titleZh": "第7组 · 起劲 – 全长",
+  "titleVi": "Nhóm 7 · 起劲 – 全长",
+  "wordCount": 25
+ },
+ {
+  "id": 331,
+  "level": 10,
+  "levelLesson": 8,
+  "titleZh": "第8组 · 刁难 – 亲和力",
+  "titleVi": "Nhóm 8 · 刁难 – 亲和力",
+  "wordCount": 25
+ },
+ {
+  "id": 332,
+  "level": 10,
+  "levelLesson": 9,
+  "titleZh": "第9组 · 保质期 – 看热闹",
+  "titleVi": "Nhóm 9 · 保质期 – 看热闹",
+  "wordCount": 25
+ },
+ {
+  "id": 333,
+  "level": 10,
+  "levelLesson": 10,
+  "titleZh": "第10组 · 苗头 – 夜校",
+  "titleVi": "Nhóm 10 · 苗头 – 夜校",
+  "wordCount": 25
+ },
+ {
+  "id": 334,
+  "level": 10,
+  "levelLesson": 11,
+  "titleZh": "第11组 · 轮换 – 未知数",
+  "titleVi": "Nhóm 11 · 轮换 – 未知数",
+  "wordCount": 25
+ },
+ {
+  "id": 335,
+  "level": 10,
+  "levelLesson": 12,
+  "titleZh": "第12组 · 爆满 – 耗时",
+  "titleVi": "Nhóm 12 · 爆满 – 耗时",
+  "wordCount": 25
+ },
+ {
+  "id": 336,
+  "level": 10,
+  "levelLesson": 13,
+  "titleZh": "第13组 · 立功 – 免职",
+  "titleVi": "Nhóm 13 · 立功 – 免职",
+  "wordCount": 25
+ },
+ {
+  "id": 337,
+  "level": 10,
+  "levelLesson": 14,
+  "titleZh": "第14组 · 篇幅 – 挨家挨户",
+  "titleVi": "Nhóm 14 · 篇幅 – 挨家挨户",
+  "wordCount": 25
+ },
+ {
+  "id": 338,
+  "level": 10,
+  "levelLesson": 15,
+  "titleZh": "第15组 · 佳节 – 以身作则",
+  "titleVi": "Nhóm 15 · 佳节 – 以身作则",
+  "wordCount": 25
+ },
+ {
+  "id": 339,
+  "level": 10,
+  "levelLesson": 16,
+  "titleZh": "第16组 · 要领 – 山川",
+  "titleVi": "Nhóm 16 · 要领 – 山川",
+  "wordCount": 25
+ },
+ {
+  "id": 340,
+  "level": 10,
+  "levelLesson": 17,
+  "titleZh": "第17组 · 长征 – 威慑",
+  "titleVi": "Nhóm 17 · 长征 – 威慑",
+  "wordCount": 25
+ },
+ {
+  "id": 341,
+  "level": 10,
+  "levelLesson": 18,
+  "titleZh": "第18组 · 雷同 – 精疲力竭",
+  "titleVi": "Nhóm 18 · 雷同 – 精疲力竭",
+  "wordCount": 25
+ },
+ {
+  "id": 342,
+  "level": 10,
+  "levelLesson": 19,
+  "titleZh": "第19组 · 柳树 – 出土",
+  "titleVi": "Nhóm 19 · 柳树 – 出土",
+  "wordCount": 25
+ },
+ {
+  "id": 343,
+  "level": 10,
+  "levelLesson": 20,
+  "titleZh": "第20组 · 不服 – 水稻",
+  "titleVi": "Nhóm 20 · 不服 – 水稻",
+  "wordCount": 25
+ },
+ {
+  "id": 344,
+  "level": 10,
+  "levelLesson": 21,
+  "titleZh": "第21组 · 牧民 – 光缆",
+  "titleVi": "Nhóm 21 · 牧民 – 光缆",
+  "wordCount": 25
+ },
+ {
+  "id": 345,
+  "level": 10,
+  "levelLesson": 22,
+  "titleZh": "第22组 · 主食 – 贯通",
+  "titleVi": "Nhóm 22 · 主食 – 贯通",
+  "wordCount": 25
+ },
+ {
+  "id": 346,
+  "level": 10,
+  "levelLesson": 23,
+  "titleZh": "第23组 · 翠绿 – 僵化",
+  "titleVi": "Nhóm 23 · 翠绿 – 僵化",
+  "wordCount": 25
+ },
+ {
+  "id": 347,
+  "level": 10,
+  "levelLesson": 24,
+  "titleZh": "第24组 · 平价 – 豁",
+  "titleVi": "Nhóm 24 · 平价 – 豁",
+  "wordCount": 25
+ },
+ {
+  "id": 348,
+  "level": 10,
+  "levelLesson": 25,
+  "titleZh": "第25组 · 主题歌 – 宽泛",
+  "titleVi": "Nhóm 25 · 主题歌 – 宽泛",
+  "wordCount": 25
+ },
+ {
+  "id": 349,
+  "level": 10,
+  "levelLesson": 26,
+  "titleZh": "第26组 · 汪洋 – 落户",
+  "titleVi": "Nhóm 26 · 汪洋 – 落户",
+  "wordCount": 25
+ },
+ {
+  "id": 350,
+  "level": 10,
+  "levelLesson": 27,
+  "titleZh": "第27组 · 怜惜 – 月初",
+  "titleVi": "Nhóm 27 · 怜惜 – 月初",
+  "wordCount": 25
+ },
+ {
+  "id": 351,
+  "level": 10,
+  "levelLesson": 28,
+  "titleZh": "第28组 · 风和日丽 – 垂头丧气",
+  "titleVi": "Nhóm 28 · 风和日丽 – 垂头丧气",
+  "wordCount": 25
+ },
+ {
+  "id": 352,
+  "level": 10,
+  "levelLesson": 29,
+  "titleZh": "第29组 · 化纤 – 带头人",
+  "titleVi": "Nhóm 29 · 化纤 – 带头人",
+  "wordCount": 25
+ },
+ {
+  "id": 353,
+  "level": 10,
+  "levelLesson": 30,
+  "titleZh": "第30组 · 一技之长 – 由此可见",
+  "titleVi": "Nhóm 30 · 一技之长 – 由此可见",
+  "wordCount": 25
+ },
+ {
+  "id": 354,
+  "level": 10,
+  "levelLesson": 31,
+  "titleZh": "第31组 · 沿线 – 祖籍",
+  "titleVi": "Nhóm 31 · 沿线 – 祖籍",
+  "wordCount": 25
+ },
+ {
+  "id": 355,
+  "level": 10,
+  "levelLesson": 32,
+  "titleZh": "第32组 · 浮力 – 车轴",
+  "titleVi": "Nhóm 32 · 浮力 – 车轴",
+  "wordCount": 25
+ },
+ {
+  "id": 356,
+  "level": 10,
+  "levelLesson": 33,
+  "titleZh": "第33组 · 国徽 – 说闲话",
+  "titleVi": "Nhóm 33 · 国徽 – 说闲话",
+  "wordCount": 25
+ },
+ {
+  "id": 357,
+  "level": 10,
+  "levelLesson": 34,
+  "titleZh": "第34组 · 积淀 – 对弈",
+  "titleVi": "Nhóm 34 · 积淀 – 对弈",
+  "wordCount": 25
+ },
+ {
+  "id": 358,
+  "level": 10,
+  "levelLesson": 35,
+  "titleZh": "第35组 · 鸦雀无声 – 攻关",
+  "titleVi": "Nhóm 35 · 鸦雀无声 – 攻关",
+  "wordCount": 25
+ },
+ {
+  "id": 359,
+  "level": 10,
+  "levelLesson": 36,
+  "titleZh": "第36组 · 走弯路 – 干戈",
+  "titleVi": "Nhóm 36 · 走弯路 – 干戈",
+  "wordCount": 25
+ },
+ {
+  "id": 360,
+  "level": 10,
+  "levelLesson": 37,
+  "titleZh": "第37组 · 迷惑不解 – 野炊",
+  "titleVi": "Nhóm 37 · 迷惑不解 – 野炊",
+  "wordCount": 25
+ },
+ {
+  "id": 361,
+  "level": 10,
+  "levelLesson": 38,
+  "titleZh": "第38组 · 涝 – 朱红",
+  "titleVi": "Nhóm 38 · 涝 – 朱红",
+  "wordCount": 25
+ },
+ {
+  "id": 362,
+  "level": 10,
+  "levelLesson": 39,
+  "titleZh": "第39组 · 由此看来 – 碰钉子",
+  "titleVi": "Nhóm 39 · 由此看来 – 碰钉子",
+  "wordCount": 25
+ },
+ {
+  "id": 363,
+  "level": 10,
+  "levelLesson": 40,
+  "titleZh": "第40组 · 各奔前程 – 爆冷门",
+  "titleVi": "Nhóm 40 · 各奔前程 – 爆冷门",
+  "wordCount": 25
+ },
+ {
+  "id": 364,
+  "level": 10,
+  "levelLesson": 41,
+  "titleZh": "第41组 · 出口成章 – 公示",
+  "titleVi": "Nhóm 41 · 出口成章 – 公示",
+  "wordCount": 25
+ },
+ {
+  "id": 365,
+  "level": 10,
+  "levelLesson": 42,
+  "titleZh": "第42组 · 别提了 – 沐浴露",
+  "titleVi": "Nhóm 42 · 别提了 – 沐浴露",
+  "wordCount": 25
+ },
+ {
+  "id": 366,
+  "level": 10,
+  "levelLesson": 43,
+  "titleZh": "第43组 · 点击率 – 领军",
+  "titleVi": "Nhóm 43 · 点击率 – 领军",
+  "wordCount": 20
  }
 ];
-export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json", 7: "./data/hsk7.json", 8: "./data/hsk8.json", 9: "./data/hsk9.json" };
+export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json", 7: "./data/hsk7.json", 8: "./data/hsk8.json", 9: "./data/hsk9.json", 10: "./data/hsk10.json" };
 export const CATALOG_MAX_ID = Math.max(54, ...LESSON_META.map((l) => l.id));
