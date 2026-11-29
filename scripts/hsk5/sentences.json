@@ -1,0 +1,546 @@
+{
+ "py": {
+  "半夜她还不耐烦地抱怨，丈夫只好伸出手轻轻拍她的肩膀。": "Bànyè tā hái bùnàifán de bàoyuàn, zhàngfu zhǐhǎo shēn chū shǒu qīngqīng pāi tā de jiānbǎng.",
+  "两位评委对比了很多细节，居然觉得这对夫妻相敬如宾。": "Liǎng wèi píngwěi duìbǐ le hěn duō xìjié, jūrán juéde zhè duì fūqī xiāngjìngrúbīn.",
+  "蚊子叮得他脑袋直痒，他却还在电台里叙述自己的婚姻。": "Wénzi dīng de tā nǎodai zhí yǎng, tā què hái zài diàntái lǐ xùshù zìjǐ de hūnyīn.",
+  "临走前，姑姑把一串钥匙悄悄放在父母温暖的屋子里。": "Lín zǒu qián, gūgu bǎ yí chuàn yàoshi qiāoqiāo fàng zài fùmǔ wēnnuǎn de wūzi lǐ.",
+  "舅舅从农村回来，立刻把卧室的被子拿出去晒。": "Jiùjiu cóng nóngcūn huílai, lìkè bǎ wòshì de bèizi ná chūqu shài.",
+  "姥姥想象着我们打工挣钱的日子，忍不住流泪了。": "Lǎolao xiǎngxiàng zhe wǒmen dǎgōng zhèng qián de rìzi, rěnbuzhù liúlèi le.",
+  "傍晚海上打雷闪电，帆船还在航行，大家各自抓紧栏杆。": "Bàngwǎn hǎi shàng dǎ léi shǎndiàn, fānchuán hái zài hángxíng, dàjiā gèzì zhuājǐn lángān.",
+  "他宁可辞职去钓鱼，也不想再为待遇发愁。": "Tā nìngkě cízhí qù diàoyú, yě bù xiǎng zài wèi dàiyù fāchóu.",
+  "人生有选择，未来的道路包括稳定，也包括冒险。": "Rénshēng yǒu xuǎnzé, wèilái de dàolù bāokuò wěndìng, yě bāokuò màoxiǎn.",
+  "从前有个年轻人，决心背米回家，好孝敬自己的父母。": "Cóngqián yǒu ge niánqīng rén, juéxīn bēi mǐ huí jiā, hǎo xiàojìng zìjǐ de fùmǔ.",
+  "他虽然委屈，却依然勤奋，本领也越来越大。": "Tā suīrán wěiqu, què yīrán qínfèn, běnlǐng yě yuè lái yuè dà.",
+  "这个故事流传至今，人们还在赞美那种孝顺的美德。": "Zhège gùshi liúchuán zhìjīn, rénmen hái zài zànměi nà zhǒng xiàoshùn de měidé.",
+  "泉水从岩石里冲出来，形成了独特而优美的景色。": "Quánshuǐ cóng yánshí lǐ chōng chūlai, xíngchéng le dútè ér yōuměi de jǐngsè.",
+  "传说里，龙曾经救过老百姓，人们如今还在诗里赞美它。": "Chuánshuō lǐ, lóng céngjīng jiùguo lǎobǎixìng, rénmen rújīn hái zài shī lǐ zànměi tā.",
+  "从不同角度描写这些泉水，能反映出这座城市悠久的历史。": "Cóng bùtóng jiǎodù miáoxiě zhèxiē quánshuǐ, néng fǎnyìng chū zhè zuò chéngshì yōujiǔ de lìshǐ.",
+  "除夕晚上，孩子们放鞭炮、守岁，想赶走传说中的怪物。": "Chúxī wǎnshang, háizi men fàng biānpào, shǒusuì, xiǎng gǎnzǒu chuánshuō zhōng de guàiwu.",
+  "外公询问过年的由来，小姑娘天真地以为那只是风俗。": "Wàigōng xúnwèn guònián de yóulái, xiǎo gūniang tiānzhēn de yǐwéi nà zhǐshì fēngsú.",
+  "按照农历，这一夜很有意义，整个村子都热闹起来。": "Ànzhào nónglì, zhè yí yè hěn yǒu yìyì, zhěnggè cūnzi dōu rènao qǐlai.",
+  "几个盲人分别摸大象，结论却完全片面。": "Jǐ ge mángrén fēnbié mō dàxiàng, jiélùn què wánquán piànmiàn.",
+  "士兵全神贯注地打猎，忽然看见一只动物摇着尾巴逃走了。": "Shìbīng quánshénguànzhù de dǎliè, hūrán kànjiàn yì zhī dòngwù yáo zhe wěiba táozǒu le.",
+  "只要尽力，智慧就能帮你确定方向。": "Zhǐyào jìnlì, zhìhuì jiù néng bāng nǐ quèdìng fāngxiàng.",
+  "养猴子的人先给三颗橡子，再给四颗，猴子便觉得不吃亏了。": "Yǎng hóuzi de rén xiān gěi sān kē xiàngzǐ, zài gěi sì kē, hóuzi biàn juéde bù chīkuī le.",
+  "这则寓言似乎在告诉我们：方式变了，整体却没变。": "Zhè zé yùyán sìhū zài gàosu wǒmen: fāngshì biàn le, zhěngtǐ què méi biàn.",
+  "淘气的孩子和宠物相处时格外调皮，家长只好限制他们。": "Táoqì de háizi hé chǒngwù xiāngchǔ shí géwài tiáopí, jiāzhǎng zhǐhǎo xiànzhì tāmen.",
+  "鲁迅曾经住在北京的胡同里，对点心和学问都很讲究。": "Lǔ Xùn céngjīng zhù zài Běijīng de hútòng lǐ, duì diǎnxin hé xuéwen dōu hěn jiǎngjiu.",
+  "作为文学家，他也很好客，常常亲自招待朋友。": "Zuòwéi wénxuéjiā, tā yě hěn hàokè, chángcháng qīnzì zhāodài péngyou.",
+  "行家一看就明白，他的形象与时尚无关，却依然大方。": "Hángjia yí kàn jiù míngbai, tā de xíngxiàng yǔ shíshàng wúguān, què yīrán dàfang.",
+  "摄影师拍下那匹马奔跑的瞬间，引起了不小的争论。": "Shèyǐngshī pāi xià nà pǐ mǎ bēnpǎo de shùnjiān, yǐnqǐ le bù xiǎo de zhēnglùn.",
+  "毕竟奇迹不是说出来的，得靠试验慢慢显示结果。": "Bìjìng qíjì bú shì shuō chūlai de, děi kào shìyàn mànmàn xiǎnshì jiéguǒ.",
+  "兄弟俩在操场上辩论，始终围绕那个改进的办法。": "Xiōngdì liǎ zài cāochǎng shang biànlùn, shǐzhōng wéirào nàge gǎijìn de bànfǎ.",
+  "持续被闹钟叫醒，情绪容易低落，甚至导致失眠。": "Chíxù bèi nàozhōng jiàoxǐng, qíngxù róngyì dīluò, shènzhì dǎozhì shīmián.",
+  "实验表明，它会危害生物钟，让血压也不稳定。": "Shíyàn biǎomíng, tā huì wēihài shēngwùzhōng, ràng xuèyā yě bù wěndìng.",
+  "不必完全避免铃声，但应该采用更柔和的方式醒来。": "Bú bì wánquán bìmiǎn língshēng, dàn yīnggāi cǎiyòng gèng róuhé de fāngshì xǐnglai.",
+  "海外的华裔用户通过微信和家人保持通信。": "Hǎiwài de huáyì yònghù tōngguò Wēixìn hé jiārén bǎochí tōngxìn.",
+  "这家企业针对当地市场推广业务，还请明星来代言。": "Zhè jiā qǐyè zhēnduì dāngdì shìchǎng tuīguǎng yèwù, hái qǐng míngxīng lái dàiyán.",
+  "总裁召开会议，决定合作开发新的功能。": "Zǒngcái zhàokāi huìyì, juédìng hézuò kāifā xīn de gōngnéng.",
+  "工程师好奇地拿起锯子，想把筐底锯掉。": "Gōngchéngshī hàoqí de náqǐ jùzi, xiǎng bǎ kuāng dǐ jùdiào.",
+  "何必重复那些困扰？何况工具就在身边。": "Hébì chóngfù nàxiē kùnrǎo? Hékuàng gōngjù jiù zài shēnbiān.",
+  "多亏有人启发，球场上的气氛一下子就好了，投篮也准了。": "Duōkuī yǒu rén qǐfā, qiúchǎng shang de qìfēn yíxiàzi jiù hǎo le, tóulán yě zhǔn le.",
+  "北京的四合院由正房和厢房组成，中间还有走廊。": "Běijīng de sìhéyuàn yóu zhèngfáng hé xiāngfáng zǔchéng, zhōngjiān hái yǒu zǒuláng.",
+  "这种民居充分体现了日常起居的情趣。": "Zhè zhǒng mínjū chōngfèn tǐxiàn le rìcháng qǐjū de qíngqù.",
+  "院子里有金鱼，门边种着竹子，让人觉得十分亲切。": "Yuànzi lǐ yǒu jīnyú, mén biān zhòng zhe zhúzi, ràng rén juéde shífēn qīnqiè.",
+  "他只懂理论，却轻视实践，结果完全是纸上谈兵。": "Tā zhǐ dǒng lǐlùn, què qīngshì shíjiàn, jiéguǒ wánquán shì zhǐshàngtánbīng.",
+  "将军再三命令，不要盲目进攻，也不要相信谣言。": "Jiāngjūn zàisān mìnglìng, bú yào mángmù jìngōng, yě bú yào xiāngxìn yáoyán.",
+  "资格再老，如果方案不灵活，也很难取得胜利。": "Zīgé zài lǎo, rúguǒ fāng'àn bù línghuó, yě hěn nán qǔdé shènglì.",
+  "报道表明，节食如果缺乏营养，体重反而会波动。": "Bàodào biǎomíng, jiéshí rúguǒ quēfá yíngyǎng, tǐzhòng fǎn'ér huì bōdòng.",
+  "志愿者参与了这项研究，采取措施跟踪他们的饮食。": "Zhìyuànzhě cānyù le zhè xiàng yánjiū, cǎiqǔ cuòshī gēnzōng tāmen de yǐnshí.",
+  "有些人节食以后反而放纵自己，这种现象很明显。": "Yǒuxiē rén jiéshí yǐhòu fǎn'ér fàngzòng zìjǐ, zhè zhǒng xiànxiàng hěn míngxiǎn.",
+  "宁可在最美好的时刻告别，也不愿等到魅力消失。": "Nìngkě zài zuì měihǎo de shíkè gàobié, yě bú yuàn děngdào mèilì xiāoshī.",
+  "她主持完开幕式，便迅速卸了妆，回到平常的生活。": "Tā zhǔchí wán kāimùshì, biàn xùnsù xiè le zhuāng, huídào píngcháng de shēnghuó.",
+  "评价一位演员，不能忽视她对戏剧的深刻体会。": "Píngjià yí wèi yǎnyuán, bù néng hūshì tā duì xìjù de shēnkè tǐhuì.",
+  "哪怕看不懂那幅抽象作品，我们仍然可以欣赏它的布局。": "Nǎpà kàn bu dǒng nà fú chōuxiàng zuòpǐn, wǒmen réngrán kěyǐ xīnshǎng tā de bùjú.",
+  "有人觉得涂鸦丑陋，有人却从中分辨出神秘的含意。": "Yǒu rén juéde túyā chǒulòu, yǒu rén què cóngzhōng fēnbiàn chū shénmì de hányì.",
+  "目前这一派业余画家十分活跃，作品也极其自由。": "Mùqián zhè yí pài yèyú huàjiā shífēn huóyuè, zuòpǐn yě jíqí zìyóu.",
+  "萝卜要切得均匀，再用文火慢慢煎，才特别可口。": "Luóbo yào qiē de jūnyún, zài yòng wénhuǒ mànmàn jiān, cái tèbié kěkǒu.",
+  "趁锅还没糊，淋上少许酱油，味道清淡又香。": "Chèn guō hái méi hú, lín shàng shǎoxǔ jiàngyóu, wèidao qīngdàn yòu xiāng.",
+  "奶奶怀念家乡的口味，一闻到香味就想起小时候。": "Nǎinai huáiniàn jiāxiāng de kǒuwèi, yì wén dào xiāngwèi jiù xiǎngqǐ xiǎoshíhou.",
+  "小摊上摆着一册册连环画，题材非常丰富。": "Xiǎo tān shang bǎi zhe yí cè cè liánhuánhuà, tícái fēicháng fēngfù.",
+  "假如想把书带回家，还得登记并交一点押金。": "Jiǎrú xiǎng bǎ shū dài huí jiā, hái děi dēngjì bìng jiāo yìdiǎn yājīn.",
+  "这些书印刷粗糙，青少年却毫无怨言，还专门收藏。": "Zhèxiē shū yìnshuā cūcāo, qīngshàonián què háowú yuànyán, hái zhuānmén shōucáng.",
+  "那位外国人创办了一个网站，方便大家查询汉字的演变。": "Nà wèi wàiguó rén chuàngbàn le yí ge wǎngzhàn, fāngbiàn dàjiā cháxún Hànzì de yǎnbiàn.",
+  "他克服了疾病，坚持收集资料，退休后也没停下来。": "Tā kèfú le jíbìng, jiānchí shōují zīliào, tuìxiū hòu yě méi tíng xiàlai.",
+  "我很佩服他，他把梦想变成了现实。": "Wǒ hěn pèifú tā, tā bǎ mèngxiǎng biànchéng le xiànshí.",
+  "阅读时不能过分主观，要有客观的观点和充分的理由。": "Yuèdú shí bù néng guòfèn zhǔguān, yào yǒu kèguān de guāndiǎn hé chōngfèn de lǐyóu.",
+  "一旦承认自己难免有错，观念就会发生巨大的转变。": "Yídàn chéngrèn zìjǐ nánmiǎn yǒu cuò, guānniàn jiù huì fāshēng jùdà de zhuǎnbiàn.",
+  "这篇童话强调平等，批评了王子的自私。": "Zhè piān tónghuà qiángdiào píngděng, pīpíng le wángzǐ de zìsī.",
+  "孩子去外地念书，父母舍不得，却不得不学会放手。": "Háizi qù wàidì niànshū, fùmǔ shě bu de, què bùdébù xuéhuì fàngshǒu.",
+  "幸亏老师及时沟通，他才没有违反纪律。": "Xìngkuī lǎoshī jíshí gōutōng, tā cái méiyǒu wéifǎn jìlǜ.",
+  "他单独面对陌生的环境，却依然遵守基本的规矩。": "Tā dāndú miànduì mòshēng de huánjìng, què yīrán zūnshǒu jīběn de guīju.",
+  "她自愿去山区支教，还承担了家访和排练舞蹈的任务。": "Tā zìyuàn qù shānqū zhījiào, hái chéngdān le jiāfǎng hé páiliàn wǔdǎo de rènwu.",
+  "任务虽然艰巨，学生们却很用功，进步也很快。": "Rènwu suīrán jiānjù, xuésheng men què hěn yònggōng, jìnbù yě hěn kuài.",
+  "指导老师温柔体贴，给了她很大的勇气。": "Zhǐdǎo lǎoshī wēnróu tǐtiē, gěi le tā hěn dà de yǒngqì.",
+  "风浪再猛烈，也要保持平衡，别让自己摔倒。": "Fēnglàng zài měngliè, yě yào bǎochí pínghéng, bié ràng zìjǐ shuāidǎo.",
+  "船在风浪中负重返航，水手们丝毫不敢放松。": "Chuán zài fēnglàng zhōng fùzhòng fǎnháng, shuǐshǒumen sīháo bù gǎn fàngsōng.",
+  "和尚说，要彻底承受压力，先得给自己加满水。": "Héshang shuō, yào chèdǐ chéngshòu yālì, xiān děi gěi zìjǐ jiā mǎn shuǐ.",
+  "有人忙得出色，有人却耽误了正事，忙并不都一样。": "Yǒu rén máng de chūsè, yǒu rén què dānwu le zhèngshì, máng bìng bù dōu yíyàng.",
+  "据说他一连忙碌了好几个月，总算可以休息了。": "Jùshuō tā yìlián mánglù le hǎo jǐ ge yuè, zǒngsuàn kěyǐ xiūxi le.",
+  "至于效率，每个人的个性不同，步骤也可以调整。": "Zhìyú xiàolǜ, měi ge rén de gèxìng bùtóng, bùzhòu yě kěyǐ tiáozhěng.",
+  "下象棋要有把握，事先看清形势，才不会输掉这一局。": "Xià xiàngqí yào yǒu bǎwò, shìxiān kàn qīng xíngshì, cái bú huì shūdiào zhè yì jú.",
+  "他不假思索就走了一步，结果犯了大错，只好服气。": "Tā bùjiǎsīsuǒ jiù zǒu le yí bù, jiéguǒ fàn le dà cuò, zhǐhǎo fúqì.",
+  "吸取教训以后，他调整了心态，也更珍惜每次机会。": "Xīqǔ jiàoxun yǐhòu, tā tiáozhěng le xīntài, yě gèng zhēnxī měi cì jīhuì.",
+  "这份简历具体写明了本科专业、实习体验和才艺。": "Zhè fèn jiǎnlì jùtǐ xiěmíng le běnkē zhuānyè, shíxí tǐyàn hé cáiyì.",
+  "老板陆续面试了很多毕业生，显然最喜欢那个乐观的人。": "Lǎobǎn lùxù miànshì le hěn duō bìyèshēng, xiǎnrán zuì xǐhuan nàge lèguān de rén.",
+  "从初中起他就制订计划，面对就业一点也不慌。": "Cóng chūzhōng qǐ tā jiù zhìdìng jìhuà, miànduì jiùyè yìdiǎn yě bù huāng.",
+  "市场饱和以后，有的公司倒闭了，有的却维持了下来。": "Shìchǎng bǎohé yǐhòu, yǒude gōngsī dǎobì le, yǒude què wéichí le xiàlai.",
+  "培养一个对手，未必是坏事，反而能促进自己成长。": "Péiyǎng yí ge duìshǒu, wèibì shì huàishì, fǎn'ér néng cùjìn zìjǐ chéngzhǎng.",
+  "做商业要讲诚信，只看利润，迟早会垮。": "Zuò shāngyè yào jiǎng chéngxìn, zhǐ kàn lìrùn, chízǎo huì kuǎ.",
+  "沙丁鱼缺少天敌，就会失去活力，存活的比例也很低。": "Shādīngyú quēshǎo tiāndí, jiù huì shīqù huólì, cúnhuó de bǐlì yě hěn dī.",
+  "放进一条鲇鱼，刺激它们不断游动，这个办法真巧妙。": "Fàng jìn yì tiáo niányú, cìjī tāmen búduàn yóudòng, zhège bànfǎ zhēn qiǎomiào.",
+  "竞争的本质是挖掘潜力，让员工不再逃避问题。": "Jìngzhēng de běnzhì shì wājué qiánlì, ràng yuángōng bú zài táobì wèntí.",
+  "社区的编辑先提了一个小要求，后来大家八成都会赞成。": "Shèqū de biānjí xiān tí le yí ge xiǎo yāoqiú, hòulái dàjiā bāchéng dōu huì zànchéng.",
+  "他犹豫了一下，嗯了一声，还是在请愿书上签了名。": "Tā yóuyù le yíxià, èn le yì shēng, háishi zài qǐngyuànshū shang qiān le míng.",
+  "别看不起小小的门槛，迈过去就能缩短很多距离。": "Bié kànbuqǐ xiǎoxiǎo de ménkǎn, mài guòqu jiù néng suōduǎn hěn duō jùlí.",
+  "汽车尾气和工厂的废气正在破坏我们的生存环境。": "Qìchē wěiqì hé gōngchǎng de fèiqì zhèngzài pòhuài wǒmen de shēngcún huánjìng.",
+  "我们要尽量节约能源，自觉减少煤炭燃烧。": "Wǒmen yào jǐnliàng jiéyuē néngyuán, zìjué jiǎnshǎo méitàn ránshāo.",
+  "保护资源不是幻想，而是每个人都能做出的贡献。": "Bǎohù zīyuán bú shì huànxiǎng, ér shì měi ge rén dōu néng zuòchū de gòngxiàn.",
+  "城市道路拥挤，政府决定扩大面积来缓解堵车。": "Chéngshì dàolù yōngjǐ, zhèngfǔ juédìng kuòdà miànjī lái huǎnjiě dǔchē.",
+  "与其等待路变宽，不妨换个招儿，从根上治理。": "Yǔqí děngdài lù biàn kuān, bùfáng huàn ge zhāor, cóng gēn shang zhìlǐ.",
+  "难怪大家这么期待，这次改革确实很明确。": "Nánguài dàjiā zhème qīdài, zhè cì gǎigé quèshí hěn míngquè.",
+  "老鹰的翅膀很干燥，它常在沙子里洗澡，像是接受一次洗礼。": "Lǎoyīng de chìbǎng hěn gānzào, tā cháng zài shāzi lǐ xǐzǎo, xiàng shì jiēshòu yí cì xǐlǐ.",
+  "知更鸟会啄掉身上的昆虫，这个秘密很有意思。": "Zhīgēngniǎo huì zhuó diào shēn shang de kūnchóng, zhège mìmì hěn yǒu yìsi.",
+  "总之，鸟儿也懂得保养，羽毛才会这么光滑。": "Zǒngzhī, niǎo'ér yě dǒngde bǎoyǎng, yǔmáo cái huì zhème guānghuá.",
+  "天气炎热时，植物会通过叶子蒸腾释放水分。": "Tiānqì yánrè shí, zhíwù huì tōngguò yèzi zhēngténg shìfàng shuǐfèn.",
+  "这跟人体的汗腺和毛孔相似，可以控制温度。": "Zhè gēn réntǐ de hànxiàn hé máokǒng xiāngsì, kěyǐ kòngzhì wēndù.",
+  "树荫下特别凉快，原来是枝干在冒出水汽。": "Shùyīn xià tèbié liángkuai, yuánlái shì zhīgàn zài mào chū shuǐqì.",
+  "老舍热爱养花，每天浇水、施肥，从不觉得累。": "Lǎo Shě rè'ài yǎng huā, měi tiān jiāo shuǐ, shīféi, cóng bù juéde lèi.",
+  "一场暴雨砸坏了菊花，他悲伤了好几天。": "Yì chǎng bàoyǔ záhuài le júhuā, tā bēishāng le hǎo jǐ tiān.",
+  "昙花开的时候，他和朋友们一起分享这份乐趣。": "Tánhuā kāi de shíhou, tā hé péngyou men yìqǐ fēnxiǎng zhè fèn lèqù."
+ },
+ "sents": [
+  [
+   "半夜她还不耐烦地抱怨，丈夫只好伸出手轻轻拍她的肩膀。",
+   "Nửa đêm cô ấy vẫn sốt ruột than phiền, chồng đành với tay vỗ nhẹ vai cô."
+  ],
+  [
+   "两位评委对比了很多细节，居然觉得这对夫妻相敬如宾。",
+   "Hai giám khảo đối chiếu nhiều chi tiết, không ngờ thấy cặp vợ chồng này tôn trọng nhau như khách."
+  ],
+  [
+   "蚊子叮得他脑袋直痒，他却还在电台里叙述自己的婚姻。",
+   "Muỗi đốt ngứa cả đầu, vậy mà anh vẫn kể về hôn nhân của mình trên đài."
+  ],
+  [
+   "临走前，姑姑把一串钥匙悄悄放在父母温暖的屋子里。",
+   "Trước lúc đi, cô lén để một chùm chìa khóa trong căn nhà ấm áp của bố mẹ."
+  ],
+  [
+   "舅舅从农村回来，立刻把卧室的被子拿出去晒。",
+   "Cậu từ nông thôn về, lập tức mang chăn trong phòng ngủ ra phơi."
+  ],
+  [
+   "姥姥想象着我们打工挣钱的日子，忍不住流泪了。",
+   "Bà ngoại tưởng tượng những ngày chúng tôi làm thuê kiếm tiền, không cầm được nước mắt."
+  ],
+  [
+   "傍晚海上打雷闪电，帆船还在航行，大家各自抓紧栏杆。",
+   "Chập tối trên biển sấm chớp, thuyền buồm vẫn đi, mọi người ai cũng nắm chặt lan can."
+  ],
+  [
+   "他宁可辞职去钓鱼，也不想再为待遇发愁。",
+   "Anh thà thôi việc đi câu cá còn hơn lại lo về đãi ngộ."
+  ],
+  [
+   "人生有选择，未来的道路包括稳定，也包括冒险。",
+   "Đời người có lựa chọn, con đường tương lai gồm cả ổn định lẫn mạo hiểm."
+  ],
+  [
+   "从前有个年轻人，决心背米回家，好孝敬自己的父母。",
+   "Ngày xưa có một chàng trai quyết tâm cõng gạo về nhà để hiếu kính cha mẹ."
+  ],
+  [
+   "他虽然委屈，却依然勤奋，本领也越来越大。",
+   "Dù bị oan ức, anh vẫn chăm chỉ, bản lĩnh ngày càng lớn."
+  ],
+  [
+   "这个故事流传至今，人们还在赞美那种孝顺的美德。",
+   "Câu chuyện ấy lưu truyền đến nay, người ta vẫn ca ngợi đức hiếu thảo ấy."
+  ],
+  [
+   "泉水从岩石里冲出来，形成了独特而优美的景色。",
+   "Nước suối xông ra từ đá, tạo nên cảnh sắc độc đáo và đẹp."
+  ],
+  [
+   "传说里，龙曾经救过老百姓，人们如今还在诗里赞美它。",
+   "Trong truyền thuyết, rồng từng cứu dân, ngày nay người ta vẫn ca ngợi trong thơ."
+  ],
+  [
+   "从不同角度描写这些泉水，能反映出这座城市悠久的历史。",
+   "Miêu tả những dòng suối từ nhiều góc độ có thể phản ánh lịch sử lâu đời của thành phố."
+  ],
+  [
+   "除夕晚上，孩子们放鞭炮、守岁，想赶走传说中的怪物。",
+   "Đêm Giao thừa, trẻ em đốt pháo, thức đón năm mới, muốn đuổi con quái vật trong truyền thuyết."
+  ],
+  [
+   "外公询问过年的由来，小姑娘天真地以为那只是风俗。",
+   "Ông ngoại hỏi nguồn gốc ăn Tết, cô bé ngây thơ tưởng đó chỉ là phong tục."
+  ],
+  [
+   "按照农历，这一夜很有意义，整个村子都热闹起来。",
+   "Theo âm lịch, đêm ấy rất có ý nghĩa, cả làng đều náo nhiệt."
+  ],
+  [
+   "几个盲人分别摸大象，结论却完全片面。",
+   "Mấy người mù lần lượt sờ voi, kết luận lại hết sức phiến diện."
+  ],
+  [
+   "士兵全神贯注地打猎，忽然看见一只动物摇着尾巴逃走了。",
+   "Người lính chăm chú đi săn, bỗng thấy một con vật vẫy đuôi chạy mất."
+  ],
+  [
+   "只要尽力，智慧就能帮你确定方向。",
+   "Chỉ cần cố hết sức, trí tuệ sẽ giúp bạn xác định hướng đi."
+  ],
+  [
+   "养猴子的人先给三颗橡子，再给四颗，猴子便觉得不吃亏了。",
+   "Người nuôi khỉ trước cho ba hạt sồi, sau cho bốn, khỉ bèn thấy không bị thiệt."
+  ],
+  [
+   "这则寓言似乎在告诉我们：方式变了，整体却没变。",
+   "Ngụ ngôn này dường như nói với chúng ta: cách làm đổi, còn tổng thể vẫn thế."
+  ],
+  [
+   "淘气的孩子和宠物相处时格外调皮，家长只好限制他们。",
+   "Trẻ nghịch chơi với thú cưng càng tinh nghịch hơn, phụ huynh đành hạn chế chúng."
+  ],
+  [
+   "鲁迅曾经住在北京的胡同里，对点心和学问都很讲究。",
+   "Lỗ Tấn từng sống trong ngõ ở Bắc Kinh, với điểm tâm lẫn học vấn đều rất cầu kỳ."
+  ],
+  [
+   "作为文学家，他也很好客，常常亲自招待朋友。",
+   "Là nhà văn, ông cũng rất hiếu khách, thường đích thân tiếp đãi bạn bè."
+  ],
+  [
+   "行家一看就明白，他的形象与时尚无关，却依然大方。",
+   "Người sành nhìn là hiểu: hình tượng của ông chẳng dính đến thời trang mà vẫn tự nhiên."
+  ],
+  [
+   "摄影师拍下那匹马奔跑的瞬间，引起了不小的争论。",
+   "Nhiếp ảnh gia chụp khoảnh khắc con ngựa phi, gây ra cuộc tranh luận không nhỏ."
+  ],
+  [
+   "毕竟奇迹不是说出来的，得靠试验慢慢显示结果。",
+   "Suy cho cùng kỳ tích không phải nói mà có, phải nhờ thí nghiệm dần dần cho thấy kết quả."
+  ],
+  [
+   "兄弟俩在操场上辩论，始终围绕那个改进的办法。",
+   "Hai anh em tranh luận trên sân, từ đầu đến cuối xoay quanh cách cải tiến ấy."
+  ],
+  [
+   "持续被闹钟叫醒，情绪容易低落，甚至导致失眠。",
+   "Liên tục bị đồng hồ báo thức đánh thức, tâm trạng dễ sụt, thậm chí dẫn đến mất ngủ."
+  ],
+  [
+   "实验表明，它会危害生物钟，让血压也不稳定。",
+   "Thí nghiệm cho thấy nó gây hại đồng hồ sinh học, làm huyết áp cũng không ổn định."
+  ],
+  [
+   "不必完全避免铃声，但应该采用更柔和的方式醒来。",
+   "Không cần tránh hẳn tiếng chuông, nhưng nên dùng cách dịu hơn để thức dậy."
+  ],
+  [
+   "海外的华裔用户通过微信和家人保持通信。",
+   "Người dùng gốc Hoa ở nước ngoài giữ liên lạc với gia đình qua WeChat."
+  ],
+  [
+   "这家企业针对当地市场推广业务，还请明星来代言。",
+   "Doanh nghiệp này nhắm thị trường địa phương để mở rộng kinh doanh, còn mời ngôi sao làm đại diện."
+  ],
+  [
+   "总裁召开会议，决定合作开发新的功能。",
+   "Tổng giám đốc triệu tập họp, quyết định hợp tác phát triển tính năng mới."
+  ],
+  [
+   "工程师好奇地拿起锯子，想把筐底锯掉。",
+   "Kỹ sư tò mò cầm cưa lên, muốn cưa bỏ đáy sọt."
+  ],
+  [
+   "何必重复那些困扰？何况工具就在身边。",
+   "Cần gì lặp lại những phiền nhiễu ấy? Huống chi dụng cụ ở ngay bên cạnh."
+  ],
+  [
+   "多亏有人启发，球场上的气氛一下子就好了，投篮也准了。",
+   "May nhờ có người gợi mở, không khí sân bóng lập tức tốt lên, ném rổ cũng chuẩn hơn."
+  ],
+  [
+   "北京的四合院由正房和厢房组成，中间还有走廊。",
+   "Tứ hợp viện Bắc Kinh gồm nhà chính và phòng bên, ở giữa còn có hành lang."
+  ],
+  [
+   "这种民居充分体现了日常起居的情趣。",
+   "Kiểu nhà dân này thể hiện đầy đủ thú vị của sinh hoạt hằng ngày."
+  ],
+  [
+   "院子里有金鱼，门边种着竹子，让人觉得十分亲切。",
+   "Trong sân có cá vàng, cạnh cửa trồng tre, khiến người ta thấy rất thân thương."
+  ],
+  [
+   "他只懂理论，却轻视实践，结果完全是纸上谈兵。",
+   "Anh ta chỉ hiểu lý thuyết mà coi thường thực tiễn, kết quả hoàn toàn là bàn binh trên giấy."
+  ],
+  [
+   "将军再三命令，不要盲目进攻，也不要相信谣言。",
+   "Tướng quân ra lệnh nhiều lần: đừng tấn công mù quáng, cũng đừng tin tin đồn."
+  ],
+  [
+   "资格再老，如果方案不灵活，也很难取得胜利。",
+   "Thâm niên dù cao, nếu phương án không linh hoạt cũng khó giành thắng lợi."
+  ],
+  [
+   "报道表明，节食如果缺乏营养，体重反而会波动。",
+   "Bài báo cho thấy nếu ăn kiêng mà thiếu dinh dưỡng, cân nặng trái lại sẽ dao động."
+  ],
+  [
+   "志愿者参与了这项研究，采取措施跟踪他们的饮食。",
+   "Tình nguyện viên tham gia nghiên cứu này, áp dụng biện pháp theo dõi việc ăn uống của họ."
+  ],
+  [
+   "有些人节食以后反而放纵自己，这种现象很明显。",
+   "Có người sau khi ăn kiêng lại buông thả bản thân, hiện tượng này rất rõ rệt."
+  ],
+  [
+   "宁可在最美好的时刻告别，也不愿等到魅力消失。",
+   "Thà từ biệt vào lúc đẹp nhất còn hơn đợi đến khi sức hút biến mất."
+  ],
+  [
+   "她主持完开幕式，便迅速卸了妆，回到平常的生活。",
+   "Cô dẫn xong lễ khai mạc liền nhanh chóng tẩy trang, trở lại cuộc sống bình thường."
+  ],
+  [
+   "评价一位演员，不能忽视她对戏剧的深刻体会。",
+   "Đánh giá một diễn viên không thể bỏ qua sự thấu hiểu sâu sắc của cô về kịch."
+  ],
+  [
+   "哪怕看不懂那幅抽象作品，我们仍然可以欣赏它的布局。",
+   "Dù không hiểu bức tranh trừu tượng ấy, ta vẫn có thể thưởng thức bố cục của nó."
+  ],
+  [
+   "有人觉得涂鸦丑陋，有人却从中分辨出神秘的含意。",
+   "Có người thấy vẽ graffiti xấu xí, có người lại nhận ra hàm ý bí ẩn trong đó."
+  ],
+  [
+   "目前这一派业余画家十分活跃，作品也极其自由。",
+   "Hiện nay phái họa sĩ nghiệp dư này rất sôi nổi, tác phẩm cũng cực kỳ tự do."
+  ],
+  [
+   "萝卜要切得均匀，再用文火慢慢煎，才特别可口。",
+   "Củ cải phải thái cho đều, rồi rán từ từ bằng lửa nhỏ mới thật ngon."
+  ],
+  [
+   "趁锅还没糊，淋上少许酱油，味道清淡又香。",
+   "Nhân lúc chảo chưa khét, rưới chút nước tương, vị thanh mà thơm."
+  ],
+  [
+   "奶奶怀念家乡的口味，一闻到香味就想起小时候。",
+   "Bà nhớ khẩu vị quê nhà, vừa ngửi thấy mùi thơm là nhớ thời thơ ấu."
+  ],
+  [
+   "小摊上摆着一册册连环画，题材非常丰富。",
+   "Trên sạp nhỏ bày từng quyển truyện tranh, đề tài rất phong phú."
+  ],
+  [
+   "假如想把书带回家，还得登记并交一点押金。",
+   "Nếu muốn mang sách về nhà, còn phải đăng ký và nộp chút tiền cọc."
+  ],
+  [
+   "这些书印刷粗糙，青少年却毫无怨言，还专门收藏。",
+   "Những cuốn này in thô, thanh thiếu niên vẫn chẳng phàn nàn gì, còn chuyên sưu tầm."
+  ],
+  [
+   "那位外国人创办了一个网站，方便大家查询汉字的演变。",
+   "Người nước ngoài ấy lập một trang mạng giúp mọi người tra cứu sự biến đổi của chữ Hán."
+  ],
+  [
+   "他克服了疾病，坚持收集资料，退休后也没停下来。",
+   "Ông vượt qua bệnh tật, kiên trì thu thập tư liệu, nghỉ hưu rồi cũng không dừng."
+  ],
+  [
+   "我很佩服他，他把梦想变成了现实。",
+   "Tôi rất khâm phục ông, ông đã biến giấc mơ thành hiện thực."
+  ],
+  [
+   "阅读时不能过分主观，要有客观的观点和充分的理由。",
+   "Khi đọc không được quá chủ quan, cần có quan điểm khách quan và lý do đầy đủ."
+  ],
+  [
+   "一旦承认自己难免有错，观念就会发生巨大的转变。",
+   "Một khi thừa nhận mình khó tránh sai, quan niệm sẽ thay đổi rất lớn."
+  ],
+  [
+   "这篇童话强调平等，批评了王子的自私。",
+   "Truyện cổ tích này nhấn mạnh bình đẳng, phê phán sự ích kỷ của hoàng tử."
+  ],
+  [
+   "孩子去外地念书，父母舍不得，却不得不学会放手。",
+   "Con đi nơi khác học, bố mẹ không nỡ nhưng buộc phải học cách buông tay."
+  ],
+  [
+   "幸亏老师及时沟通，他才没有违反纪律。",
+   "May mà thầy cô kịp trao đổi, cậu ấy mới không vi phạm kỷ luật."
+  ],
+  [
+   "他单独面对陌生的环境，却依然遵守基本的规矩。",
+   "Một mình đối mặt môi trường xa lạ, cậu vẫn giữ những phép tắc cơ bản."
+  ],
+  [
+   "她自愿去山区支教，还承担了家访和排练舞蹈的任务。",
+   "Cô tình nguyện lên vùng núi dạy học, còn gánh việc thăm nhà học sinh và tập múa."
+  ],
+  [
+   "任务虽然艰巨，学生们却很用功，进步也很快。",
+   "Nhiệm vụ tuy nặng nề, học sinh vẫn chăm học và tiến bộ rất nhanh."
+  ],
+  [
+   "指导老师温柔体贴，给了她很大的勇气。",
+   "Cô giáo hướng dẫn dịu dàng chu đáo, cho cô rất nhiều dũng khí."
+  ],
+  [
+   "风浪再猛烈，也要保持平衡，别让自己摔倒。",
+   "Sóng gió dữ mấy cũng phải giữ thăng bằng, đừng để mình ngã."
+  ],
+  [
+   "船在风浪中负重返航，水手们丝毫不敢放松。",
+   "Thuyền chở nặng quay về giữa sóng gió, thủy thủ không dám lơi chút nào."
+  ],
+  [
+   "和尚说，要彻底承受压力，先得给自己加满水。",
+   "Nhà sư nói, muốn chịu được áp lực trọn vẹn, trước hết phải tự nạp đầy nước cho mình."
+  ],
+  [
+   "有人忙得出色，有人却耽误了正事，忙并不都一样。",
+   "Có người bận mà xuất sắc, có người lại lỡ việc chính, bận không phải ai cũng giống nhau."
+  ],
+  [
+   "据说他一连忙碌了好几个月，总算可以休息了。",
+   "Nghe nói anh bận liền mấy tháng, cuối cùng cũng được nghỉ."
+  ],
+  [
+   "至于效率，每个人的个性不同，步骤也可以调整。",
+   "Còn về hiệu suất, mỗi người một cá tính, các bước cũng có thể điều chỉnh."
+  ],
+  [
+   "下象棋要有把握，事先看清形势，才不会输掉这一局。",
+   "Đánh cờ tướng phải chắc tay, nhìn rõ thế cờ trước mới không thua ván này."
+  ],
+  [
+   "他不假思索就走了一步，结果犯了大错，只好服气。",
+   "Anh đi một nước không cần nghĩ, kết quả mắc lỗi lớn, đành chịu thua."
+  ],
+  [
+   "吸取教训以后，他调整了心态，也更珍惜每次机会。",
+   "Rút ra bài học, anh điều chỉnh tâm thái và càng trân trọng mỗi cơ hội."
+  ],
+  [
+   "这份简历具体写明了本科专业、实习体验和才艺。",
+   "Bản lý lịch này ghi cụ thể ngành đại học, trải nghiệm thực tập và tài lẻ."
+  ],
+  [
+   "老板陆续面试了很多毕业生，显然最喜欢那个乐观的人。",
+   "Ông chủ lần lượt phỏng vấn nhiều sinh viên tốt nghiệp, rõ ràng thích nhất người lạc quan ấy."
+  ],
+  [
+   "从初中起他就制订计划，面对就业一点也不慌。",
+   "Từ cấp hai cậu đã lập kế hoạch, đối mặt chuyện việc làm chẳng hề hoảng."
+  ],
+  [
+   "市场饱和以后，有的公司倒闭了，有的却维持了下来。",
+   "Sau khi thị trường bão hòa, có công ty phá sản, có công ty lại trụ được."
+  ],
+  [
+   "培养一个对手，未必是坏事，反而能促进自己成长。",
+   "Nuôi dưỡng một đối thủ chưa chắc là chuyện xấu, trái lại có thể thúc đẩy mình trưởng thành."
+  ],
+  [
+   "做商业要讲诚信，只看利润，迟早会垮。",
+   "Làm ăn phải giữ chữ tín, chỉ nhìn lợi nhuận thì sớm muộn sẽ sụp."
+  ],
+  [
+   "沙丁鱼缺少天敌，就会失去活力，存活的比例也很低。",
+   "Cá mòi thiếu thiên địch thì mất sức sống, tỷ lệ sống sót cũng rất thấp."
+  ],
+  [
+   "放进一条鲇鱼，刺激它们不断游动，这个办法真巧妙。",
+   "Thả vào một con cá trê, kích thích chúng bơi không ngừng, cách này thật khéo."
+  ],
+  [
+   "竞争的本质是挖掘潜力，让员工不再逃避问题。",
+   "Bản chất của cạnh tranh là khai thác tiềm năng, khiến nhân viên không còn trốn tránh vấn đề."
+  ],
+  [
+   "社区的编辑先提了一个小要求，后来大家八成都会赞成。",
+   "Biên tập viên của khu dân cư trước nêu một yêu cầu nhỏ, sau đó chắc tám phần mọi người đều tán thành."
+  ],
+  [
+   "他犹豫了一下，嗯了一声，还是在请愿书上签了名。",
+   "Anh do dự một chút, ừ một tiếng, rồi vẫn ký tên vào đơn thỉnh nguyện."
+  ],
+  [
+   "别看不起小小的门槛，迈过去就能缩短很多距离。",
+   "Đừng coi thường cái ngưỡng cửa nhỏ, bước qua rồi sẽ rút ngắn được nhiều khoảng cách."
+  ],
+  [
+   "汽车尾气和工厂的废气正在破坏我们的生存环境。",
+   "Khí thải ô tô và khí thải nhà máy đang phá hoại môi trường sống của chúng ta."
+  ],
+  [
+   "我们要尽量节约能源，自觉减少煤炭燃烧。",
+   "Chúng ta nên cố gắng tiết kiệm năng lượng, tự giác giảm đốt than."
+  ],
+  [
+   "保护资源不是幻想，而是每个人都能做出的贡献。",
+   "Bảo vệ tài nguyên không phải ảo tưởng, mà là đóng góp ai cũng làm được."
+  ],
+  [
+   "城市道路拥挤，政府决定扩大面积来缓解堵车。",
+   "Đường phố chật chội, chính phủ quyết định mở rộng diện tích để giảm tắc đường."
+  ],
+  [
+   "与其等待路变宽，不妨换个招儿，从根上治理。",
+   "Thà đừng đợi đường rộng ra, chi bằng đổi chiêu, xử lý từ gốc."
+  ],
+  [
+   "难怪大家这么期待，这次改革确实很明确。",
+   "Chẳng trách mọi người mong đợi đến vậy, lần cải cách này quả thật rất rõ ràng."
+  ],
+  [
+   "老鹰的翅膀很干燥，它常在沙子里洗澡，像是接受一次洗礼。",
+   "Cánh chim ưng rất khô, nó thường tắm trong cát như nhận một lần gột rửa."
+  ],
+  [
+   "知更鸟会啄掉身上的昆虫，这个秘密很有意思。",
+   "Chim cổ đỏ biết mổ bỏ côn trùng trên mình, bí mật này rất thú vị."
+  ],
+  [
+   "总之，鸟儿也懂得保养，羽毛才会这么光滑。",
+   "Tóm lại, chim cũng biết giữ gìn, lông mới mượt như vậy."
+  ],
+  [
+   "天气炎热时，植物会通过叶子蒸腾释放水分。",
+   "Khi trời nóng bức, thực vật thoát hơi nước qua lá."
+  ],
+  [
+   "这跟人体的汗腺和毛孔相似，可以控制温度。",
+   "Điều này giống tuyến mồ hôi và lỗ chân lông của người, có thể kiểm soát nhiệt độ."
+  ],
+  [
+   "树荫下特别凉快，原来是枝干在冒出水汽。",
+   "Dưới bóng cây rất mát, hóa ra là cành thân đang tỏa hơi nước."
+  ],
+  [
+   "老舍热爱养花，每天浇水、施肥，从不觉得累。",
+   "Lão Xá rất yêu trồng hoa, ngày nào cũng tưới nước, bón phân mà chẳng thấy mệt."
+  ],
+  [
+   "一场暴雨砸坏了菊花，他悲伤了好几天。",
+   "Một trận mưa lớn làm dập nát hoa cúc, ông buồn mấy ngày liền."
+  ],
+  [
+   "昙花开的时候，他和朋友们一起分享这份乐趣。",
+   "Khi hoa quỳnh nở, ông cùng bạn bè chia sẻ niềm vui ấy."
+  ]
+ ]
+}

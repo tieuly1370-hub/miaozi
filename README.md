@@ -1,7 +1,13 @@
 # Miaozi — HSK (luyện viết + kiểm tra)
 
-PWA luyện viết chữ Hán theo bài HSK 1–4 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
+PWA luyện viết chữ Hán theo bài HSK 1–5 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
+
+## 2.7.0 — thêm HSK 5
+- **HSK 5** (Giáo trình chuẩn HSK 5 上+下, 36 bài = id toàn cục 75–110): 1387 từ (New Word + từ ngoài đề cương + từ ghép từ chữ đã học, bỏ tên riêng), 108 câu, 651 chữ mới (Hán Việt + cấu tạo/mẹo, nét chữ). Từ vựng: [joelypoley/hsk_standard_course_vocab](https://github.com/joelypoley/hsk_standard_course_vocab). Đã sửa OCR: 工人, 何况, 赏心悦目, 尽力; dạng ngoặc (躲)藏, 尽(力)… Nghĩa tiếng Việt và câu ví dụ do Miaozi tự soạn. Âm thanh edge-tts (zh-CN-XiaoxiaoNeural), file `w5-` / `s5-`.
+- Dữ liệu đầy đủ nằm ở `public/data/hsk5.json`, chỉ tải khi mở cấp/bài HSK 5 (cùng kiểu tải lười với HSK 4).
+- Trang chính: HSK 5 mở được; HSK 6 đến HSK 9 hiện «Sắp có».
+- Kiểm thử: `python3 scripts/test_v24.py` + unit test như bản 2.6.
 
 ## 2.6.0 — thêm HSK 4, tải lười dữ liệu theo cấp
 - **HSK 4** (Giáo trình chuẩn HSK 4 上+下, 20 bài = id toàn cục 55–74): 697 từ (New Word + từ ngoài đề cương + từ ghép từ chữ đã học, bỏ tên riêng và mục bổ sung không gắn bài), 60 câu, 441 chữ mới (Hán Việt + cấu tạo/mẹo, nét chữ). Từ vựng: [joelypoley/hsk_standard_course_vocab](https://github.com/joelypoley/hsk_standard_course_vocab). Đã sửa OCR: 赢, 内容, 丢; 勺（子）/袋（子）; pinyin 弹钢琴 tán gāngqín. Nghĩa tiếng Việt và câu ví dụ do Miaozi tự soạn. Âm thanh edge-tts (zh-CN-XiaoxiaoNeural).

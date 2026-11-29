@@ -2,7 +2,8 @@
 import { useEffect, useState } from "preact/hooks";
 import { getState } from "../store";
 import { Button, Card, cls, go } from "../ui";
-import { LEVELS, levelLessonIds, lessonNo, type Level } from "../v2/levels";
+import { LEVELS, levelLessonIds, lessonNo, levelNum, type Level } from "../v2/levels";
+import { LEVEL_DATA_URL } from "../data/catalog";
 import { ensureLevel } from "../data/lessonsRepo";
 import { isLessonCompleted, recordTest, logSkills } from "../v2/state2";
 import { levelTestItems, v2Judge, type Item } from "../gate";
@@ -21,7 +22,7 @@ export function TestsHub() {
   const [out, setOut] = useState<null | { title: string; pass: boolean; first: number; total: number; wrong: string[] }>(null);
   const lv = avail.find((l) => l.id === lvId) as Level;
   const ids = levelLessonIds(lv).filter(isLessonCompleted);
-  useEffect(() => { if (lv.from && lv.from >= 55) void ensureLevel(4); }, [lv.id, lv.from]);
+  useEffect(() => { const n = levelNum(lv); if (LEVEL_DATA_URL[n]) void ensureLevel(n); }, [lv.id]);
   if (run) return <ExamRunner items={run.items} title={run.title} onFinish={(o) => {
     const j = v2Judge(o.items, o.firstOk);
     recordTest(run.key, j.pass, j.score);

@@ -2,13 +2,13 @@
 
 export type Level = { id: string; title: string; from?: number; to?: number; coming?: boolean };
 
-/** Số bài toàn cục: HSK 1 = 1–19, HSK 2 = 20–34, HSK 3 = 35–54, HSK 4 = 55–74. HSK 5–9: Sắp có. */
+/** Số bài toàn cục: HSK 1 = 1–19, HSK 2 = 20–34, HSK 3 = 35–54, HSK 4 = 55–74, HSK 5 = 75–110. HSK 6–9: Sắp có. */
 export const LEVELS: Level[] = [
   { id: "hsk1", title: "HSK 1", from: 1, to: 19 },
   { id: "hsk2", title: "HSK 2", from: 20, to: 34 },
   { id: "hsk3", title: "HSK 3", from: 35, to: 54 },
   { id: "hsk4", title: "HSK 4", from: 55, to: 74 },
-  { id: "hsk5", title: "HSK 5", coming: true },
+  { id: "hsk5", title: "HSK 5", from: 75, to: 110 },
   { id: "hsk6", title: "HSK 6", coming: true },
   { id: "hsk7", title: "HSK 7", coming: true },
   { id: "hsk8", title: "HSK 8", coming: true },
@@ -38,4 +38,10 @@ export function setLevelOpen(id: string, open: boolean) {
   const rec = readOpen();
   rec[id] = open;
   try { localStorage.setItem(LS, JSON.stringify(rec)); } catch { /* */ }
+}
+
+/** Số cấp từ id "hskN". Cấp có file tải lười khi from >= 55. */
+export function levelNum(l: { id: string }): number {
+  const m = /^hsk(\d+)$/.exec(l.id);
+  return m ? Number(m[1]) : 0;
 }

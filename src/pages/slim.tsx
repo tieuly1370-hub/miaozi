@@ -3,7 +3,8 @@ import { useState } from "preact/hooks";
 import { ensureLevel, getLesson, isLevelLoaded } from "../data/lessonsRepo";
 import { getState } from "../store";
 import { Card, cls, go } from "../ui";
-import { LEVELS, levelLessonIds, levelOpen, setLevelOpen, lessonNo } from "../v2/levels";
+import { LEVELS, levelLessonIds, levelOpen, setLevelOpen, lessonNo, levelNum } from "../v2/levels";
+import { LEVEL_DATA_URL } from "../data/catalog";
 import { isLessonCompleted } from "../v2/state2";
 
 export function LevelsHome() {
@@ -18,8 +19,10 @@ export function LevelsHome() {
         const ids = levelLessonIds(lv);
         const done = ids.filter(isLessonCompleted).length;
         const open = levelOpen(lv.id, done >= ids.length);
-        if (open && lv.from && lv.from >= 55 && !isLevelLoaded(4)) {
-          void ensureLevel(4).then(() => bump((n) => n + 1)).catch(() => {});
+        const ln = levelNum(lv);
+        const lazy = !!LEVEL_DATA_URL[ln];
+        if (open && lazy && !isLevelLoaded(ln)) {
+          void ensureLevel(ln).then(() => bump((n) => n + 1)).catch(() => {});
         }
         return (
           <Card key={lv.id} class="level-card">
@@ -28,10 +31,10 @@ export function LevelsHome() {
               <span class="tiny">{ids.length} bài · đã xong {done}</span>
               <span class="chev">{open ? "▾" : "▸"}</span>
             </button>
-            {open && !isLevelLoaded(lv.from && lv.from >= 55 ? 4 : 1) && lv.from && lv.from >= 55 && (
+            {open && lazy && !isLevelLoaded(ln) && (
               <p class="muted small" data-testid="level-loading">Đang tải {lv.title}…</p>
             )}
-            {open && (lv.from && lv.from >= 55 ? isLevelLoaded(4) : true) && (
+            {open && (!lazy || isLevelLoaded(ln)) && (
               <div class="lesson-rows">
                 {ids.map((n) => {
                   const L = getLesson(n);

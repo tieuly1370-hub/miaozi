@@ -23,6 +23,7 @@ function levelOfId(n: number): number {
   const m = LESSON_META.find((x) => n === x.id);
   if (m) return m.level;
   if (n <= 74) return 4;
+  if (n <= 110) return 5;
   return 0;
 }
 
