@@ -38,7 +38,7 @@ src/
     hanziInfo.ts     thông tin từng chữ (Hán Việt, cấu tạo, mẹo nhớ) HSK1 + nạp HANZI_INFO2 (hanziInfo2.ts, tự sinh)
     compGroups.ts    nhóm thành phần của từng nét (tự sinh từ MMAH `matches`) — dùng cho chấm chặt
   v2/
-    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5 75–110, hsk6–9 "Sắp có"), levelOf, levelNum, lessonLabel
+    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5 75–110, hsk6 111–203, hsk7–9 "Sắp có"), levelOf, levelNum, lessonLabel
     state2.ts        trạng thái học v2 (write.done, doneLessons, undoneLessons, isLessonCompleted, markLessonDone, markLessonUndone…)
     strictGrade.ts   chấm viết chặt (vùng nét + tỉ lệ thành phần)
     strokeMatch.ts   so loại nét (ngang / sổ / phẩy / mác…) dùng cho chế độ khoan dung
@@ -68,6 +68,7 @@ tests/*.test.ts      unit test chạy bằng `node --experimental-strip-types`
 | HSK 3 | 35–54 | HSK Standard Course 3, bài 1–20 (`scripts/hsk3/`) |
 | HSK 4 | 55–74 | HSK Standard Course 4 上+下, bài 1–20 (`scripts/hsk4/`, `public/data/hsk4.json`, tải lười) |
 | HSK 5 | 75–110 | HSK Standard Course 5 上+下, bài 1–36 (`scripts/hsk5/`, `public/data/hsk5.json`, tải lười) |
+| HSK 6 | 111–203 | Đề cương HSK 2.0 cấp 6 (trừ từ đã dạy ở 1–5), 93 bài × 25 từ (`scripts/hsk6/`, `public/data/hsk6.json`, tải lười) |
 | HSK 6–9 | (dự kiến) | chưa có — `LEVELS` để `coming: true` |
 
 ```ts
@@ -85,7 +86,7 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 
 Từ v2.6: **đừng import cấp mới vào `curriculum.ts`**. Xuất `public/data/hskN.json` (lessons + hanziInfo + compGroups), ghi siêu dữ liệu vào `src/data/catalog.ts` / `LEVEL_DATA_URL`, để `lessonsRepo.ensureLevel` tải khi người dùng mở cấp đó. Bump `DATA_CACHE` và thêm `/data/*.json` vào `FRESH` trong `sw.js` (network-first).
 
-HSK 4 và HSK 5 đã làm xong theo mẫu này (HSK 4: 20 bài, id 55–74; HSK 5: 36 bài, id 75–110, `scripts/hsk5/`). Tiếp theo: HSK 6 (danh sách giáo trình chuẩn ở joelypoley chưa đủ — dùng đề cương chính thức, chia bài ~20–30 từ), rồi HSK 7–9 (đề cương HSK 3.0 2021).
+HSK 4, HSK 5 và HSK 6 đã làm xong (HSK 4: 20 bài, id 55–74; HSK 5: 36 bài, id 75–110, `scripts/hsk5/`; HSK 6: 93 bài, id 111–203, đề cương HSK 2.0, `scripts/hsk6/`). Tiếp theo: HSK 7–9 (đề cương HSK 3.0 2021, khoảng 5600 từ — nên chia thành vài lần đưa lên, mỗi lần khoảng 1000 từ, vẫn tải lười).
 
 HSK 3 đã có (`scripts/hsk3/`, `src/data/hsk3.ts`, `hanziInfo3.ts`, id 35–54). Làm HSK 4 cùng cách:
 

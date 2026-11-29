@@ -449,7 +449,751 @@ export const LESSON_META: LessonMeta[] =
   "titleZh": "老舍与养花",
   "titleVi": "Lão Xá và việc trồng hoa",
   "wordCount": 37
+ },
+ {
+  "id": 111,
+  "level": 6,
+  "levelLesson": 1,
+  "titleZh": "第1组 · 哦 – 爆炸",
+  "titleVi": "Nhóm 1 · 哦 – 爆炸",
+  "wordCount": 25
+ },
+ {
+  "id": 112,
+  "level": 6,
+  "levelLesson": 2,
+  "titleZh": "第2组 · 展示 – 联盟",
+  "titleVi": "Nhóm 2 · 展示 – 联盟",
+  "wordCount": 25
+ },
+ {
+  "id": 113,
+  "level": 6,
+  "levelLesson": 3,
+  "titleZh": "第3组 · 评论 – 枚",
+  "titleVi": "Nhóm 3 · 评论 – 枚",
+  "wordCount": 25
+ },
+ {
+  "id": 114,
+  "level": 6,
+  "levelLesson": 4,
+  "titleZh": "第4组 · 凌晨 – 公民",
+  "titleVi": "Nhóm 4 · 凌晨 – 公民",
+  "wordCount": 25
+ },
+ {
+  "id": 115,
+  "level": 6,
+  "levelLesson": 5,
+  "titleZh": "第5组 · 当初 – 展现",
+  "titleVi": "Nhóm 5 · 当初 – 展现",
+  "wordCount": 25
+ },
+ {
+  "id": 116,
+  "level": 6,
+  "levelLesson": 6,
+  "titleZh": "第6组 · 评估 – 即便",
+  "titleVi": "Nhóm 6 · 评估 – 即便",
+  "wordCount": 25
+ },
+ {
+  "id": 117,
+  "level": 6,
+  "levelLesson": 7,
+  "titleZh": "第7组 · 失踪 – 资产",
+  "titleVi": "Nhóm 7 · 失踪 – 资产",
+  "wordCount": 25
+ },
+ {
+  "id": 118,
+  "level": 6,
+  "levelLesson": 8,
+  "titleZh": "第8组 · 皆 – 机械",
+  "titleVi": "Nhóm 8 · 皆 – 机械",
+  "wordCount": 25
+ },
+ {
+  "id": 119,
+  "level": 6,
+  "levelLesson": 9,
+  "titleZh": "第9组 · 引导 – 不止",
+  "titleVi": "Nhóm 9 · 引导 – 不止",
+  "wordCount": 25
+ },
+ {
+  "id": 120,
+  "level": 6,
+  "levelLesson": 10,
+  "titleZh": "第10组 · 震惊 – 以往",
+  "titleVi": "Nhóm 10 · 震惊 – 以往",
+  "wordCount": 25
+ },
+ {
+  "id": 121,
+  "level": 6,
+  "levelLesson": 11,
+  "titleZh": "第11组 · 娃娃 – 认定",
+  "titleVi": "Nhóm 11 · 娃娃 – 认定",
+  "wordCount": 25
+ },
+ {
+  "id": 122,
+  "level": 6,
+  "levelLesson": 12,
+  "titleZh": "第12组 · 跌 – 剧本",
+  "titleVi": "Nhóm 12 · 跌 – 剧本",
+  "wordCount": 25
+ },
+ {
+  "id": 123,
+  "level": 6,
+  "levelLesson": 13,
+  "titleZh": "第13组 · 版本 – 依旧",
+  "titleVi": "Nhóm 13 · 版本 – 依旧",
+  "wordCount": 25
+ },
+ {
+  "id": 124,
+  "level": 6,
+  "levelLesson": 14,
+  "titleZh": "第14组 · 包装 – 渣",
+  "titleVi": "Nhóm 14 · 包装 – 渣",
+  "wordCount": 25
+ },
+ {
+  "id": 125,
+  "level": 6,
+  "levelLesson": 15,
+  "titleZh": "第15组 · 布置 – 捏",
+  "titleVi": "Nhóm 15 · 布置 – 捏",
+  "wordCount": 25
+ },
+ {
+  "id": 126,
+  "level": 6,
+  "levelLesson": 16,
+  "titleZh": "第16组 · 竞赛 – 一流",
+  "titleVi": "Nhóm 16 · 竞赛 – 一流",
+  "wordCount": 25
+ },
+ {
+  "id": 127,
+  "level": 6,
+  "levelLesson": 17,
+  "titleZh": "第17组 · 股份 – 隧道",
+  "titleVi": "Nhóm 17 · 股份 – 隧道",
+  "wordCount": 25
+ },
+ {
+  "id": 128,
+  "level": 6,
+  "levelLesson": 18,
+  "titleZh": "第18组 · 势力 – 反抗",
+  "titleVi": "Nhóm 18 · 势力 – 反抗",
+  "wordCount": 25
+ },
+ {
+  "id": 129,
+  "level": 6,
+  "levelLesson": 19,
+  "titleZh": "第19组 · 等级 – 看待",
+  "titleVi": "Nhóm 19 · 等级 – 看待",
+  "wordCount": 25
+ },
+ {
+  "id": 130,
+  "level": 6,
+  "levelLesson": 20,
+  "titleZh": "第20组 · 打架 – 捞",
+  "titleVi": "Nhóm 20 · 打架 – 捞",
+  "wordCount": 25
+ },
+ {
+  "id": 131,
+  "level": 6,
+  "levelLesson": 21,
+  "titleZh": "第21组 · 上级 – 漫长",
+  "titleVi": "Nhóm 21 · 上级 – 漫长",
+  "wordCount": 25
+ },
+ {
+  "id": 132,
+  "level": 6,
+  "levelLesson": 22,
+  "titleZh": "第22组 · 标记 – 视线",
+  "titleVi": "Nhóm 22 · 标记 – 视线",
+  "wordCount": 25
+ },
+ {
+  "id": 133,
+  "level": 6,
+  "levelLesson": 23,
+  "titleZh": "第23组 · 间谍 – 考察",
+  "titleVi": "Nhóm 23 · 间谍 – 考察",
+  "wordCount": 25
+ },
+ {
+  "id": 134,
+  "level": 6,
+  "levelLesson": 24,
+  "titleZh": "第24组 · 开展 – 案例",
+  "titleVi": "Nhóm 24 · 开展 – 案例",
+  "wordCount": 25
+ },
+ {
+  "id": 135,
+  "level": 6,
+  "levelLesson": 25,
+  "titleZh": "第25组 · 毁灭 – 极限",
+  "titleVi": "Nhóm 25 · 毁灭 – 极限",
+  "wordCount": 25
+ },
+ {
+  "id": 136,
+  "level": 6,
+  "levelLesson": 26,
+  "titleZh": "第26组 · 违背 – 言论",
+  "titleVi": "Nhóm 26 · 违背 – 言论",
+  "wordCount": 25
+ },
+ {
+  "id": 137,
+  "level": 6,
+  "levelLesson": 27,
+  "titleZh": "第27组 · 跟随 – 供给",
+  "titleVi": "Nhóm 27 · 跟随 – 供给",
+  "wordCount": 25
+ },
+ {
+  "id": 138,
+  "level": 6,
+  "levelLesson": 28,
+  "titleZh": "第28组 · 憋 – 庞大",
+  "titleVi": "Nhóm 28 · 憋 – 庞大",
+  "wordCount": 25
+ },
+ {
+  "id": 139,
+  "level": 6,
+  "levelLesson": 29,
+  "titleZh": "第29组 · 储备 – 歧视",
+  "titleVi": "Nhóm 29 · 储备 – 歧视",
+  "wordCount": 25
+ },
+ {
+  "id": 140,
+  "level": 6,
+  "levelLesson": 30,
+  "titleZh": "第30组 · 智能 – 边界",
+  "titleVi": "Nhóm 30 · 智能 – 边界",
+  "wordCount": 25
+ },
+ {
+  "id": 141,
+  "level": 6,
+  "levelLesson": 31,
+  "titleZh": "第31组 · 嫌疑 – 拘留",
+  "titleVi": "Nhóm 31 · 嫌疑 – 拘留",
+  "wordCount": 25
+ },
+ {
+  "id": 142,
+  "level": 6,
+  "levelLesson": 32,
+  "titleZh": "第32组 · 气象 – 采集",
+  "titleVi": "Nhóm 32 · 气象 – 采集",
+  "wordCount": 25
+ },
+ {
+  "id": 143,
+  "level": 6,
+  "levelLesson": 33,
+  "titleZh": "第33组 · 延伸 – 本能",
+  "titleVi": "Nhóm 33 · 延伸 – 本能",
+  "wordCount": 25
+ },
+ {
+  "id": 144,
+  "level": 6,
+  "levelLesson": 34,
+  "titleZh": "第34组 · 塑造 – 称号",
+  "titleVi": "Nhóm 34 · 塑造 – 称号",
+  "wordCount": 25
+ },
+ {
+  "id": 145,
+  "level": 6,
+  "levelLesson": 35,
+  "titleZh": "第35组 · 追究 – 要不然",
+  "titleVi": "Nhóm 35 · 追究 – 要不然",
+  "wordCount": 25
+ },
+ {
+  "id": 146,
+  "level": 6,
+  "levelLesson": 36,
+  "titleZh": "第36组 · 作弊 – 堕落",
+  "titleVi": "Nhóm 36 · 作弊 – 堕落",
+  "wordCount": 25
+ },
+ {
+  "id": 147,
+  "level": 6,
+  "levelLesson": 37,
+  "titleZh": "第37组 · 不禁 – 界限",
+  "titleVi": "Nhóm 37 · 不禁 – 界限",
+  "wordCount": 25
+ },
+ {
+  "id": 148,
+  "level": 6,
+  "levelLesson": 38,
+  "titleZh": "第38组 · 旋律 – 大致",
+  "titleVi": "Nhóm 38 · 旋律 – 大致",
+  "wordCount": 25
+ },
+ {
+  "id": 149,
+  "level": 6,
+  "levelLesson": 39,
+  "titleZh": "第39组 · 较量 – 迷惑",
+  "titleVi": "Nhóm 39 · 较量 – 迷惑",
+  "wordCount": 25
+ },
+ {
+  "id": 150,
+  "level": 6,
+  "levelLesson": 40,
+  "titleZh": "第40组 · 黎明 – 扭转",
+  "titleVi": "Nhóm 40 · 黎明 – 扭转",
+  "wordCount": 25
+ },
+ {
+  "id": 151,
+  "level": 6,
+  "levelLesson": 41,
+  "titleZh": "第41组 · 压制 – 承办",
+  "titleVi": "Nhóm 41 · 压制 – 承办",
+  "wordCount": 25
+ },
+ {
+  "id": 152,
+  "level": 6,
+  "levelLesson": 42,
+  "titleZh": "第42组 · 不堪 – 事迹",
+  "titleVi": "Nhóm 42 · 不堪 – 事迹",
+  "wordCount": 25
+ },
+ {
+  "id": 153,
+  "level": 6,
+  "levelLesson": 43,
+  "titleZh": "第43组 · 倾斜 – 胜负",
+  "titleVi": "Nhóm 43 · 倾斜 – 胜负",
+  "wordCount": 25
+ },
+ {
+  "id": 154,
+  "level": 6,
+  "levelLesson": 44,
+  "titleZh": "第44组 · 发财 – 麻木",
+  "titleVi": "Nhóm 44 · 发财 – 麻木",
+  "wordCount": 25
+ },
+ {
+  "id": 155,
+  "level": 6,
+  "levelLesson": 45,
+  "titleZh": "第45组 · 反感 – 叼",
+  "titleVi": "Nhóm 45 · 反感 – 叼",
+  "wordCount": 25
+ },
+ {
+  "id": 156,
+  "level": 6,
+  "levelLesson": 46,
+  "titleZh": "第46组 · 堵塞 – 成效",
+  "titleVi": "Nhóm 46 · 堵塞 – 成效",
+  "wordCount": 25
+ },
+ {
+  "id": 157,
+  "level": 6,
+  "levelLesson": 47,
+  "titleZh": "第47组 · 平行 – 神情",
+  "titleVi": "Nhóm 47 · 平行 – 神情",
+  "wordCount": 25
+ },
+ {
+  "id": 158,
+  "level": 6,
+  "levelLesson": 48,
+  "titleZh": "第48组 · 俘虏 – 关照",
+  "titleVi": "Nhóm 48 · 俘虏 – 关照",
+  "wordCount": 25
+ },
+ {
+  "id": 159,
+  "level": 6,
+  "levelLesson": 49,
+  "titleZh": "第49组 · 油漆 – 宗旨",
+  "titleVi": "Nhóm 49 · 油漆 – 宗旨",
+  "wordCount": 25
+ },
+ {
+  "id": 160,
+  "level": 6,
+  "levelLesson": 50,
+  "titleZh": "第50组 · 上游 – 风味",
+  "titleVi": "Nhóm 50 · 上游 – 风味",
+  "wordCount": 25
+ },
+ {
+  "id": 161,
+  "level": 6,
+  "levelLesson": 51,
+  "titleZh": "第51组 · 档次 – 公道",
+  "titleVi": "Nhóm 51 · 档次 – 公道",
+  "wordCount": 25
+ },
+ {
+  "id": 162,
+  "level": 6,
+  "levelLesson": 52,
+  "titleZh": "第52组 · 腐蚀 – 冒充",
+  "titleVi": "Nhóm 52 · 腐蚀 – 冒充",
+  "wordCount": 25
+ },
+ {
+  "id": 163,
+  "level": 6,
+  "levelLesson": 53,
+  "titleZh": "第53组 · 比方 – 镇静",
+  "titleVi": "Nhóm 53 · 比方 – 镇静",
+  "wordCount": 25
+ },
+ {
+  "id": 164,
+  "level": 6,
+  "levelLesson": 54,
+  "titleZh": "第54组 · 遥控 – 格式",
+  "titleVi": "Nhóm 54 · 遥控 – 格式",
+  "wordCount": 25
+ },
+ {
+  "id": 165,
+  "level": 6,
+  "levelLesson": 55,
+  "titleZh": "第55组 · 间隔 – 颠倒",
+  "titleVi": "Nhóm 55 · 间隔 – 颠倒",
+  "wordCount": 25
+ },
+ {
+  "id": 166,
+  "level": 6,
+  "levelLesson": 56,
+  "titleZh": "第56组 · 无从 – 奔波",
+  "titleVi": "Nhóm 56 · 无从 – 奔波",
+  "wordCount": 25
+ },
+ {
+  "id": 167,
+  "level": 6,
+  "levelLesson": 57,
+  "titleZh": "第57组 · 偏僻 – 黄昏",
+  "titleVi": "Nhóm 57 · 偏僻 – 黄昏",
+  "wordCount": 25
+ },
+ {
+  "id": 168,
+  "level": 6,
+  "levelLesson": 58,
+  "titleZh": "第58组 · 展望 – 优越",
+  "titleVi": "Nhóm 58 · 展望 – 优越",
+  "wordCount": 25
+ },
+ {
+  "id": 169,
+  "level": 6,
+  "levelLesson": 59,
+  "titleZh": "第59组 · 开朗 – 疏忽",
+  "titleVi": "Nhóm 59 · 开朗 – 疏忽",
+  "wordCount": 25
+ },
+ {
+  "id": 170,
+  "level": 6,
+  "levelLesson": 60,
+  "titleZh": "第60组 · 粉末 – 复兴",
+  "titleVi": "Nhóm 60 · 粉末 – 复兴",
+  "wordCount": 25
+ },
+ {
+  "id": 171,
+  "level": 6,
+  "levelLesson": 61,
+  "titleZh": "第61组 · 断定 – 接连",
+  "titleVi": "Nhóm 61 · 断定 – 接连",
+  "wordCount": 25
+ },
+ {
+  "id": 172,
+  "level": 6,
+  "levelLesson": 62,
+  "titleZh": "第62组 · 进而 – 源泉",
+  "titleVi": "Nhóm 62 · 进而 – 源泉",
+  "wordCount": 25
+ },
+ {
+  "id": 173,
+  "level": 6,
+  "levelLesson": 63,
+  "titleZh": "第63组 · 觉悟 – 坚硬",
+  "titleVi": "Nhóm 63 · 觉悟 – 坚硬",
+  "wordCount": 25
+ },
+ {
+  "id": 174,
+  "level": 6,
+  "levelLesson": 64,
+  "titleZh": "第64组 · 快活 – 高超",
+  "titleVi": "Nhóm 64 · 快活 – 高超",
+  "wordCount": 25
+ },
+ {
+  "id": 175,
+  "level": 6,
+  "levelLesson": 65,
+  "titleZh": "第65组 · 民用 – 桨",
+  "titleVi": "Nhóm 65 · 民用 – 桨",
+  "wordCount": 25
+ },
+ {
+  "id": 176,
+  "level": 6,
+  "levelLesson": 66,
+  "titleZh": "第66组 · 加剧 – 晾",
+  "titleVi": "Nhóm 66 · 加剧 – 晾",
+  "wordCount": 25
+ },
+ {
+  "id": 177,
+  "level": 6,
+  "levelLesson": 67,
+  "titleZh": "第67组 · 立足 – 迟疑",
+  "titleVi": "Nhóm 67 · 立足 – 迟疑",
+  "wordCount": 25
+ },
+ {
+  "id": 178,
+  "level": 6,
+  "levelLesson": 68,
+  "titleZh": "第68组 · 播种 – 毅力",
+  "titleVi": "Nhóm 68 · 播种 – 毅力",
+  "wordCount": 25
+ },
+ {
+  "id": 179,
+  "level": 6,
+  "levelLesson": 69,
+  "titleZh": "第69组 · 爱戴 – 倘若",
+  "titleVi": "Nhóm 69 · 爱戴 – 倘若",
+  "wordCount": 25
+ },
+ {
+  "id": 180,
+  "level": 6,
+  "levelLesson": 70,
+  "titleZh": "第70组 · 素食 – 千方百计",
+  "titleVi": "Nhóm 70 · 素食 – 千方百计",
+  "wordCount": 25
+ },
+ {
+  "id": 181,
+  "level": 6,
+  "levelLesson": 71,
+  "titleZh": "第71组 · 招收 – 效益",
+  "titleVi": "Nhóm 71 · 招收 – 效益",
+  "wordCount": 25
+ },
+ {
+  "id": 182,
+  "level": 6,
+  "levelLesson": 72,
+  "titleZh": "第72组 · 停滞 – 吃力",
+  "titleVi": "Nhóm 72 · 停滞 – 吃力",
+  "wordCount": 25
+ },
+ {
+  "id": 183,
+  "level": 6,
+  "levelLesson": 73,
+  "titleZh": "第73组 · 赤字 – 齐心协力",
+  "titleVi": "Nhóm 73 · 赤字 – 齐心协力",
+  "wordCount": 25
+ },
+ {
+  "id": 184,
+  "level": 6,
+  "levelLesson": 74,
+  "titleZh": "第74组 · 叹气 – 贬低",
+  "titleVi": "Nhóm 74 · 叹气 – 贬低",
+  "wordCount": 25
+ },
+ {
+  "id": 185,
+  "level": 6,
+  "levelLesson": 75,
+  "titleZh": "第75组 · 反问 – 外行",
+  "titleVi": "Nhóm 75 · 反问 – 外行",
+  "wordCount": 25
+ },
+ {
+  "id": 186,
+  "level": 6,
+  "levelLesson": 76,
+  "titleZh": "第76组 · 本钱 – 愚昧",
+  "titleVi": "Nhóm 76 · 本钱 – 愚昧",
+  "wordCount": 25
+ },
+ {
+  "id": 187,
+  "level": 6,
+  "levelLesson": 77,
+  "titleZh": "第77组 · 洽谈 – 本着",
+  "titleVi": "Nhóm 77 · 洽谈 – 本着",
+  "wordCount": 25
+ },
+ {
+  "id": 188,
+  "level": 6,
+  "levelLesson": 78,
+  "titleZh": "第78组 · 败坏 – 嘈杂",
+  "titleVi": "Nhóm 78 · 败坏 – 嘈杂",
+  "wordCount": 25
+ },
+ {
+  "id": 189,
+  "level": 6,
+  "levelLesson": 79,
+  "titleZh": "第79组 · 耕地 – 及早",
+  "titleVi": "Nhóm 79 · 耕地 – 及早",
+  "wordCount": 25
+ },
+ {
+  "id": 190,
+  "level": 6,
+  "levelLesson": 80,
+  "titleZh": "第80组 · 合身 – 变故",
+  "titleVi": "Nhóm 80 · 合身 – 变故",
+  "wordCount": 25
+ },
+ {
+  "id": 191,
+  "level": 6,
+  "levelLesson": 81,
+  "titleZh": "第81组 · 熨 – 注释",
+  "titleVi": "Nhóm 81 · 熨 – 注释",
+  "wordCount": 25
+ },
+ {
+  "id": 192,
+  "level": 6,
+  "levelLesson": 82,
+  "titleZh": "第82组 · 和气 – 宏观",
+  "titleVi": "Nhóm 82 · 和气 – 宏观",
+  "wordCount": 25
+ },
+ {
+  "id": 193,
+  "level": 6,
+  "levelLesson": 83,
+  "titleZh": "第83组 · 神态 – 壮丽",
+  "titleVi": "Nhóm 83 · 神态 – 壮丽",
+  "wordCount": 25
+ },
+ {
+  "id": 194,
+  "level": 6,
+  "levelLesson": 84,
+  "titleZh": "第84组 · 毫米 – 谢绝",
+  "titleVi": "Nhóm 84 · 毫米 – 谢绝",
+  "wordCount": 25
+ },
+ {
+  "id": 195,
+  "level": 6,
+  "levelLesson": 85,
+  "titleZh": "第85组 · 不相上下 – 污蔑",
+  "titleVi": "Nhóm 85 · 不相上下 – 污蔑",
+  "wordCount": 25
+ },
+ {
+  "id": 196,
+  "level": 6,
+  "levelLesson": 86,
+  "titleZh": "第86组 · 船舶 – 历代",
+  "titleVi": "Nhóm 86 · 船舶 – 历代",
+  "wordCount": 25
+ },
+ {
+  "id": 197,
+  "level": 6,
+  "levelLesson": 87,
+  "titleZh": "第87组 · 指南针 – 淡季",
+  "titleVi": "Nhóm 87 · 指南针 – 淡季",
+  "wordCount": 25
+ },
+ {
+  "id": 198,
+  "level": 6,
+  "levelLesson": 88,
+  "titleZh": "第88组 · 日新月异 – 搀",
+  "titleVi": "Nhóm 88 · 日新月异 – 搀",
+  "wordCount": 25
+ },
+ {
+  "id": 199,
+  "level": 6,
+  "levelLesson": 89,
+  "titleZh": "第89组 · 讥笑 – 稻谷",
+  "titleVi": "Nhóm 89 · 讥笑 – 稻谷",
+  "wordCount": 25
+ },
+ {
+  "id": 200,
+  "level": 6,
+  "levelLesson": 90,
+  "titleZh": "第90组 · 堤坝 – 序言",
+  "titleVi": "Nhóm 90 · 堤坝 – 序言",
+  "wordCount": 25
+ },
+ {
+  "id": 201,
+  "level": 6,
+  "levelLesson": 91,
+  "titleZh": "第91组 · 旗袍 – 得天独厚",
+  "titleVi": "Nhóm 91 · 旗袍 – 得天独厚",
+  "wordCount": 25
+ },
+ {
+  "id": 202,
+  "level": 6,
+  "levelLesson": 92,
+  "titleZh": "第92组 · 递增 – 苦尽甘来",
+  "titleVi": "Nhóm 92 · 递增 – 苦尽甘来",
+  "wordCount": 25
+ },
+ {
+  "id": 203,
+  "level": 6,
+  "levelLesson": 93,
+  "titleZh": "第93组 · 馅儿 – 纽扣儿",
+  "titleVi": "Nhóm 93 · 馅儿 – 纽扣儿",
+  "wordCount": 25
  }
 ];
-export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json" };
+export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json" };
 export const CATALOG_MAX_ID = Math.max(54, ...LESSON_META.map((l) => l.id));

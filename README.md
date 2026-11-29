@@ -1,7 +1,14 @@
 # Miaozi — HSK (luyện viết + kiểm tra)
 
-PWA luyện viết chữ Hán theo bài HSK 1–5 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
+PWA luyện viết chữ Hán theo bài HSK 1–6 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
+
+## 2.8.0 — thêm HSK 6
+
+- 93 bài (id 111–203), 2325 từ mới, 279 câu ví dụ. Nguồn: đề cương HSK 2.0 chính thức (2500 từ mới của cấp 6), bỏ 175 từ đã dạy ở HSK 1–5, chia đều 25 từ/bài, xếp theo thứ tự đề cương (không phải bài giáo trình Standard Course).
+- Dữ liệu đầy đủ nằm ở `public/data/hsk6.json`, chỉ tải khi mở cấp/bài HSK 6 (cùng kiểu tải lười với HSK 4 và 5).
+- Âm thanh edge-tts (zh-CN-XiaoxiaoNeural), file `w6-` / `s6-`.
+- Trang chính: HSK 6 mở được; HSK 7 đến HSK 9 hiện «Sắp có».
 
 ## 2.7.0 — thêm HSK 5
 - **HSK 5** (Giáo trình chuẩn HSK 5 上+下, 36 bài = id toàn cục 75–110): 1387 từ (New Word + từ ngoài đề cương + từ ghép từ chữ đã học, bỏ tên riêng), 108 câu, 651 chữ mới (Hán Việt + cấu tạo/mẹo, nét chữ). Từ vựng: [joelypoley/hsk_standard_course_vocab](https://github.com/joelypoley/hsk_standard_course_vocab). Đã sửa OCR: 工人, 何况, 赏心悦目, 尽力; dạng ngoặc (躲)藏, 尽(力)… Nghĩa tiếng Việt và câu ví dụ do Miaozi tự soạn. Âm thanh edge-tts (zh-CN-XiaoxiaoNeural), file `w5-` / `s5-`.
