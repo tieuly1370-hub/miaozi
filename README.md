@@ -3,6 +3,13 @@
 PWA luyện viết chữ Hán theo bài HSK 1–6 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
 
+## 2.9.0 — HSK 7–9 phần 1
+
+- Thêm **HSK 7–9 · Phần 1**: 40 bài (id 204–243), 1000 từ mới và 120 câu ví dụ.
+- Nguồn: đề cương HSK 3.0 cấp 7–9 (nihaolearn `hsk-3.0-level-7.tsv`, 5606 từ), bỏ 1536 từ đã dạy ở Miaozi HSK 1–6, lấy 1000 từ mới đầu tiên (bắt đầu từ 及).
+- Dữ liệu đầy đủ nằm ở `public/data/hsk7.json`, chỉ tải khi mở cấp/bài này (cùng kiểu tải lười với HSK 4–6).
+- Trang chính: HSK 7–9 phần 1 mở được; phần còn lại (khoảng 3070 từ, 4 đợt nữa) hiện «Sắp có». Không còn thẻ HSK 8 / HSK 9 riêng, vì đề cương 3.0 gộp 7–9 thành một dải.
+
 ## 2.8.0 — thêm HSK 6
 
 - 93 bài (id 111–203), 2325 từ mới, 279 câu ví dụ. Nguồn: đề cương HSK 2.0 chính thức (2500 từ mới của cấp 6), bỏ 175 từ đã dạy ở HSK 1–5, chia đều 25 từ/bài, xếp theo thứ tự đề cương (không phải bài giáo trình Standard Course).

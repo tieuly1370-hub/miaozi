@@ -1193,7 +1193,327 @@ export const LESSON_META: LessonMeta[] =
   "titleZh": "第93组 · 馅儿 – 纽扣儿",
   "titleVi": "Nhóm 93 · 馅儿 – 纽扣儿",
   "wordCount": 25
+ },
+ {
+  "id": 204,
+  "level": 7,
+  "levelLesson": 1,
+  "titleZh": "第1组 · 及 – 探",
+  "titleVi": "Nhóm 1 · 及 – 探",
+  "wordCount": 25
+ },
+ {
+  "id": 205,
+  "level": 7,
+  "levelLesson": 2,
+  "titleZh": "第2组 · 嫁 – 惊",
+  "titleVi": "Nhóm 2 · 嫁 – 惊",
+  "wordCount": 25
+ },
+ {
+  "id": 206,
+  "level": 7,
+  "levelLesson": 3,
+  "titleZh": "第3组 · 尿 – 老大",
+  "titleVi": "Nhóm 3 · 尿 – 老大",
+  "wordCount": 25
+ },
+ {
+  "id": 207,
+  "level": 7,
+  "levelLesson": 4,
+  "titleZh": "第4组 · 一阵 – 寻",
+  "titleVi": "Nhóm 4 · 一阵 – 寻",
+  "wordCount": 25
+ },
+ {
+  "id": 208,
+  "level": 7,
+  "levelLesson": 5,
+  "titleZh": "第5组 · 改革开放 – 玫瑰",
+  "titleVi": "Nhóm 5 · 改革开放 – 玫瑰",
+  "wordCount": 25
+ },
+ {
+  "id": 209,
+  "level": 7,
+  "levelLesson": 6,
+  "titleZh": "第6组 · 头部 – 驾",
+  "titleVi": "Nhóm 6 · 头部 – 驾",
+  "wordCount": 25
+ },
+ {
+  "id": 210,
+  "level": 7,
+  "levelLesson": 7,
+  "titleZh": "第7组 · 讨 – 切除",
+  "titleVi": "Nhóm 7 · 讨 – 切除",
+  "wordCount": 25
+ },
+ {
+  "id": 211,
+  "level": 7,
+  "levelLesson": 8,
+  "titleZh": "第8组 · 好笑 – 绑",
+  "titleVi": "Nhóm 8 · 好笑 – 绑",
+  "wordCount": 25
+ },
+ {
+  "id": 212,
+  "level": 7,
+  "levelLesson": 9,
+  "titleZh": "第9组 · 告知 – 杀害",
+  "titleVi": "Nhóm 9 · 告知 – 杀害",
+  "wordCount": 25
+ },
+ {
+  "id": 213,
+  "level": 7,
+  "levelLesson": 10,
+  "titleZh": "第10组 · 发作 – 缠",
+  "titleVi": "Nhóm 10 · 发作 – 缠",
+  "wordCount": 25
+ },
+ {
+  "id": 214,
+  "level": 7,
+  "levelLesson": 11,
+  "titleZh": "第11组 · 英镑 – 债务",
+  "titleVi": "Nhóm 11 · 英镑 – 债务",
+  "wordCount": 25
+ },
+ {
+  "id": 215,
+  "level": 7,
+  "levelLesson": 12,
+  "titleZh": "第12组 · 谱 – 钢",
+  "titleVi": "Nhóm 12 · 谱 – 钢",
+  "wordCount": 25
+ },
+ {
+  "id": 216,
+  "level": 7,
+  "levelLesson": 13,
+  "titleZh": "第13组 · 农场 – 狂欢",
+  "titleVi": "Nhóm 13 · 农场 – 狂欢",
+  "wordCount": 25
+ },
+ {
+  "id": 217,
+  "level": 7,
+  "levelLesson": 14,
+  "titleZh": "第14组 · 乃 – 席",
+  "titleVi": "Nhóm 14 · 乃 – 席",
+  "wordCount": 25
+ },
+ {
+  "id": 218,
+  "level": 7,
+  "levelLesson": 15,
+  "titleZh": "第15组 · 揭晓 – 屋顶",
+  "titleVi": "Nhóm 15 · 揭晓 – 屋顶",
+  "wordCount": 25
+ },
+ {
+  "id": 219,
+  "level": 7,
+  "levelLesson": 16,
+  "titleZh": "第16组 · 说道 – 瞄准",
+  "titleVi": "Nhóm 16 · 说道 – 瞄准",
+  "wordCount": 25
+ },
+ {
+  "id": 220,
+  "level": 7,
+  "levelLesson": 17,
+  "titleZh": "第17组 · 脑海 – 主演",
+  "titleVi": "Nhóm 17 · 脑海 – 主演",
+  "wordCount": 25
+ },
+ {
+  "id": 221,
+  "level": 7,
+  "levelLesson": 18,
+  "titleZh": "第18组 · 同步 – 发布会",
+  "titleVi": "Nhóm 18 · 同步 – 发布会",
+  "wordCount": 25
+ },
+ {
+  "id": 222,
+  "level": 7,
+  "levelLesson": 19,
+  "titleZh": "第19组 · 梦幻 – 无情",
+  "titleVi": "Nhóm 19 · 梦幻 – 无情",
+  "wordCount": 25
+ },
+ {
+  "id": 223,
+  "level": 7,
+  "levelLesson": 20,
+  "titleZh": "第20组 · 为人 – 幕后",
+  "titleVi": "Nhóm 20 · 为人 – 幕后",
+  "wordCount": 25
+ },
+ {
+  "id": 224,
+  "level": 7,
+  "levelLesson": 21,
+  "titleZh": "第21组 · 倒下 – 通往",
+  "titleVi": "Nhóm 21 · 倒下 – 通往",
+  "wordCount": 25
+ },
+ {
+  "id": 225,
+  "level": 7,
+  "levelLesson": 22,
+  "titleZh": "第22组 · 后者 – 删除",
+  "titleVi": "Nhóm 22 · 后者 – 删除",
+  "wordCount": 25
+ },
+ {
+  "id": 226,
+  "level": 7,
+  "levelLesson": 23,
+  "titleZh": "第23组 · 枕头 – 编号",
+  "titleVi": "Nhóm 23 · 枕头 – 编号",
+  "wordCount": 25
+ },
+ {
+  "id": 227,
+  "level": 7,
+  "levelLesson": 24,
+  "titleZh": "第24组 · 一体 – 卡片",
+  "titleVi": "Nhóm 24 · 一体 – 卡片",
+  "wordCount": 25
+ },
+ {
+  "id": 228,
+  "level": 7,
+  "levelLesson": 25,
+  "titleZh": "第25组 · 延 – 续",
+  "titleVi": "Nhóm 25 · 延 – 续",
+  "wordCount": 25
+ },
+ {
+  "id": 229,
+  "level": 7,
+  "levelLesson": 26,
+  "titleZh": "第26组 · 礼服 – 水准",
+  "titleVi": "Nhóm 26 · 礼服 – 水准",
+  "wordCount": 25
+ },
+ {
+  "id": 230,
+  "level": 7,
+  "levelLesson": 27,
+  "titleZh": "第27组 · 柜台 – 强硬",
+  "titleVi": "Nhóm 27 · 柜台 – 强硬",
+  "wordCount": 25
+ },
+ {
+  "id": 231,
+  "level": 7,
+  "levelLesson": 28,
+  "titleZh": "第28组 · 心意 – 非凡",
+  "titleVi": "Nhóm 28 · 心意 – 非凡",
+  "wordCount": 25
+ },
+ {
+  "id": 232,
+  "level": 7,
+  "levelLesson": 29,
+  "titleZh": "第29组 · 诱人 – 怪异",
+  "titleVi": "Nhóm 29 · 诱人 – 怪异",
+  "wordCount": 25
+ },
+ {
+  "id": 233,
+  "level": 7,
+  "levelLesson": 30,
+  "titleZh": "第30组 · 认证 – 核武器",
+  "titleVi": "Nhóm 30 · 认证 – 核武器",
+  "wordCount": 25
+ },
+ {
+  "id": 234,
+  "level": 7,
+  "levelLesson": 31,
+  "titleZh": "第31组 · 身心 – 伤痕",
+  "titleVi": "Nhóm 31 · 身心 – 伤痕",
+  "wordCount": 25
+ },
+ {
+  "id": 235,
+  "level": 7,
+  "levelLesson": 32,
+  "titleZh": "第32组 · 救护车 – 龟",
+  "titleVi": "Nhóm 32 · 救护车 – 龟",
+  "wordCount": 25
+ },
+ {
+  "id": 236,
+  "level": 7,
+  "levelLesson": 33,
+  "titleZh": "第33组 · 余 – 自尊",
+  "titleVi": "Nhóm 33 · 余 – 自尊",
+  "wordCount": 25
+ },
+ {
+  "id": 237,
+  "level": 7,
+  "levelLesson": 34,
+  "titleZh": "第34组 · 雇佣 – 即可",
+  "titleVi": "Nhóm 34 · 雇佣 – 即可",
+  "wordCount": 25
+ },
+ {
+  "id": 238,
+  "level": 7,
+  "levelLesson": 35,
+  "titleZh": "第35组 · 小品 – 演示",
+  "titleVi": "Nhóm 35 · 小品 – 演示",
+  "wordCount": 25
+ },
+ {
+  "id": 239,
+  "level": 7,
+  "levelLesson": 36,
+  "titleZh": "第36组 · 马桶 – 欺诈",
+  "titleVi": "Nhóm 36 · 马桶 – 欺诈",
+  "wordCount": 25
+ },
+ {
+  "id": 240,
+  "level": 7,
+  "levelLesson": 37,
+  "titleZh": "第37组 · 狂热 – 越过",
+  "titleVi": "Nhóm 37 · 狂热 – 越过",
+  "wordCount": 25
+ },
+ {
+  "id": 241,
+  "level": 7,
+  "levelLesson": 38,
+  "titleZh": "第38组 · 稍后 – 融化",
+  "titleVi": "Nhóm 38 · 稍后 – 融化",
+  "wordCount": 25
+ },
+ {
+  "id": 242,
+  "level": 7,
+  "levelLesson": 39,
+  "titleZh": "第39组 · 感性 – 破碎",
+  "titleVi": "Nhóm 39 · 感性 – 破碎",
+  "wordCount": 25
+ },
+ {
+  "id": 243,
+  "level": 7,
+  "levelLesson": 40,
+  "titleZh": "第40组 · 铲 – 时段",
+  "titleVi": "Nhóm 40 · 铲 – 时段",
+  "wordCount": 25
  }
 ];
-export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json" };
+export const LEVEL_DATA_URL: Record<number, string> = { 4: "./data/hsk4.json", 5: "./data/hsk5.json", 6: "./data/hsk6.json", 7: "./data/hsk7.json" };
 export const CATALOG_MAX_ID = Math.max(54, ...LESSON_META.map((l) => l.id));

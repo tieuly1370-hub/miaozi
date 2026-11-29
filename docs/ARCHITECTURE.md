@@ -38,7 +38,7 @@ src/
     hanziInfo.ts     thông tin từng chữ (Hán Việt, cấu tạo, mẹo nhớ) HSK1 + nạp HANZI_INFO2 (hanziInfo2.ts, tự sinh)
     compGroups.ts    nhóm thành phần của từng nét (tự sinh từ MMAH `matches`) — dùng cho chấm chặt
   v2/
-    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5 75–110, hsk6 111–203, hsk7–9 "Sắp có"), levelOf, levelNum, lessonLabel
+    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5 75–110, hsk6 111–203, hsk7 204–243 «HSK 7–9 · Phần 1», hsk79rest "Sắp có"), levelOf, levelNum, lessonLabel
     state2.ts        trạng thái học v2 (write.done, doneLessons, undoneLessons, isLessonCompleted, markLessonDone, markLessonUndone…)
     strictGrade.ts   chấm viết chặt (vùng nét + tỉ lệ thành phần)
     strokeMatch.ts   so loại nét (ngang / sổ / phẩy / mác…) dùng cho chế độ khoan dung
@@ -46,7 +46,7 @@ src/
   sync/merge.ts      gộp dữ liệu 2 thiết bị; sync/drive.ts đồng bộ Google Drive
   ttsPron.ts         TTS_TEXT / TTS_CUT: sửa cách đọc của edge-tts cho từ đa âm / đọc sai
 public/
-  audio/             w3-/w4-/w5-<id>.mp3 và -slow (từ), s4-/s5-<id>.mp3 / -slow (câu), index.json
+  audio/             w3–w7-/s4–s7-<id>.mp3 và -slow, index.json
   hanzi-data/        <chữ>.json (strokes + medians, toạ độ 1024, y hướng lên)
   sw.js              service worker
 scripts/
@@ -69,7 +69,8 @@ tests/*.test.ts      unit test chạy bằng `node --experimental-strip-types`
 | HSK 4 | 55–74 | HSK Standard Course 4 上+下, bài 1–20 (`scripts/hsk4/`, `public/data/hsk4.json`, tải lười) |
 | HSK 5 | 75–110 | HSK Standard Course 5 上+下, bài 1–36 (`scripts/hsk5/`, `public/data/hsk5.json`, tải lười) |
 | HSK 6 | 111–203 | Đề cương HSK 2.0 cấp 6 (trừ từ đã dạy ở 1–5), 93 bài × 25 từ (`scripts/hsk6/`, `public/data/hsk6.json`, tải lười) |
-| HSK 6–9 | (dự kiến) | chưa có — `LEVELS` để `coming: true` |
+| HSK 7–9 phần 1 | 204–243 | Đề cương HSK 3.0 dải 7–9 trừ từ đã dạy ở 1–6, 40 bài × 25 từ (`scripts/hsk7/`, `public/data/hsk7.json`, tải lười) |
+| HSK 7–9 còn lại | (dự kiến, id từ 244) | còn khoảng 3070 từ — `LEVELS` để `coming: true` (`hsk79rest`) |
 
 ```ts
 interface Lesson { id: number; titleZh: string; titleVi: string; grammarNote: string;
@@ -86,7 +87,9 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 
 Từ v2.6: **đừng import cấp mới vào `curriculum.ts`**. Xuất `public/data/hskN.json` (lessons + hanziInfo + compGroups), ghi siêu dữ liệu vào `src/data/catalog.ts` / `LEVEL_DATA_URL`, để `lessonsRepo.ensureLevel` tải khi người dùng mở cấp đó. Bump `DATA_CACHE` và thêm `/data/*.json` vào `FRESH` trong `sw.js` (network-first).
 
-HSK 4, HSK 5 và HSK 6 đã làm xong (HSK 4: 20 bài, id 55–74; HSK 5: 36 bài, id 75–110, `scripts/hsk5/`; HSK 6: 93 bài, id 111–203, đề cương HSK 2.0, `scripts/hsk6/`). Tiếp theo: HSK 7–9 (đề cương HSK 3.0 2021, khoảng 5600 từ — nên chia thành vài lần đưa lên, mỗi lần khoảng 1000 từ, vẫn tải lười).
+HSK 4, 5, 6 và HSK 7–9 phần 1 đã làm xong (HSK 4: 20 bài, id 55–74; HSK 5: 36 bài, id 75–110, `scripts/hsk5/`; HSK 6: 93 bài, id 111–203, đề cương HSK 2.0, `scripts/hsk6/`; HSK 7–9 phần 1: 40 bài, id 204–243, đề cương HSK 3.0 dải 7–9 trừ trùng với 1–6, `scripts/hsk7/`). Còn khoảng 3070 từ, chia 4 đợt nữa (3 × 1000 + 70), id bắt đầu từ 244, vẫn tải lười.
+
+Cách thêm đợt tiếp theo của HSK 7–9: lấy tiếp 1000 từ mới từ danh sách đã lọc (sau từ cuối của đợt 1: 时段), 25 từ/bài, viết nghĩa Việt và 3 câu/bài, chạy `scripts/hsk7/` (hoặc bản sao) với `HSK_FIRST=244`, nối catalog / nới `from–to` của `hsk7` (hoặc thêm thẻ phần 2), bump `DATA_CACHE`. Không tách HSK 8 / HSK 9 vì đề cương 3.0 không công bố danh sách riêng.
 
 HSK 3 đã có (`scripts/hsk3/`, `src/data/hsk3.ts`, `hanziInfo3.ts`, id 35–54). Làm HSK 4 cùng cách:
 

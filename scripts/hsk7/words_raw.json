@@ -1,0 +1,8082 @@
+{
+ "7.01": [
+  {
+   "hanzi": "及",
+   "pinyin": "jí",
+   "pos": "cc,v",
+   "en": "and; to reach; up to; in time for",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "未",
+   "pinyin": "wèi",
+   "pos": "d",
+   "en": "not yet; did not; have not; not; 8th earthly branch: 1-3 p.m., 6th solar month (7th July-6th August), year of the Sheep; ancient Chinese compass point: 210°",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "主",
+   "pinyin": "zhǔ",
+   "pos": "g,n,b",
+   "en": "owner; master; host; individual or party concerned; God; Lord; main; to indicate or signify; trump card (in card games)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "感",
+   "pinyin": "gǎn",
+   "pos": "g",
+   "en": "to feel; to move; to touch; to affect; feeling; emotion; (suffix) sense of ~",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "情",
+   "pinyin": "qíng",
+   "pos": "n,g",
+   "en": "feeling; emotion; passion; situation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "德",
+   "pinyin": "dé",
+   "pos": "n,b",
+   "en": "virtue; goodness; morality; ethics; kindness; favor; character; kind",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "文",
+   "pinyin": "wén",
+   "pos": "g,v",
+   "en": "language; culture; writing; formal; literary; gentle; (old) classifier for coins; Kangxi radical 67",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "经",
+   "pinyin": "jīng",
+   "pos": "p,g,v",
+   "en": "classics; sacred book; scripture; to pass through; to undergo; to bear; to endure; warp (textile); longitude; menstruation; channel (TCM); abbr. for economics 经济",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "不知",
+   "pinyin": "bù zhī",
+   "pos": "v",
+   "en": "not to know; unaware; unknowingly; fig. not to admit (defeat, hardships, tiredness etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "唯",
+   "pinyin": "wéi",
+   "pos": "d",
+   "en": "only; alone; -ism (in Chinese, a prefix, often combined with a suffix such as 主义 or 论, e.g. 唯理论, rationalism)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "恐怖",
+   "pinyin": "kǒng bù",
+   "pos": "a,an",
+   "en": "terrible; frightful; frightening; terror; terrorist",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "需",
+   "pinyin": "xū",
+   "pos": "v,g",
+   "en": "to require; to need; to want; necessity; need",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "罗",
+   "pinyin": "luó",
+   "pos": "b,nr,v",
+   "en": "gauze; to collect; to gather; to catch; to sift",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "委员会",
+   "pinyin": "wěi yuán huì",
+   "pos": "n",
+   "en": "committee",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "格",
+   "pinyin": "gé",
+   "pos": "n,b,g",
+   "en": "square; frame; rule; (legal) case; style; character; standard; pattern; (grammar) case; (classical) to obstruct; to hinder; (classical) to arrive; to come; (classical) to investigate; to study exhaustively",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "有所",
+   "pinyin": "yǒu suǒ",
+   "pos": "v",
+   "en": "somewhat; to some extent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一一",
+   "pinyin": "yī yī",
+   "pos": "d",
+   "en": "one by one; one after another",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "灵",
+   "pinyin": "líng",
+   "pos": "a,g",
+   "en": "quick; alert; efficacious; effective; to come true; spirit; departed soul; coffin",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "许",
+   "pinyin": "xǔ",
+   "pos": "v,m,g,nr",
+   "en": "to allow; to permit; to promise; to praise; somewhat; perhaps",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "娘",
+   "pinyin": "niáng",
+   "pos": "n",
+   "en": "mother; young lady; (coll.) effeminate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "且",
+   "pinyin": "qiě",
+   "pos": "c,d",
+   "en": "and; moreover; yet; for the time being; to be about to; both (... and...)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "注",
+   "pinyin": "zhù",
+   "pos": "v,g",
+   "en": "to inject; to pour into; to concentrate; to pay attention; stake (gambling); classifier for sums of money; variant of 注",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "制",
+   "pinyin": "zhì",
+   "pos": "v,k,g",
+   "en": "system; to control; to regulate; variant of 制",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "供",
+   "pinyin": "gōng",
+   "pos": "v",
+   "en": "to provide; to supply",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "探",
+   "pinyin": "tàn",
+   "pos": "v,vn",
+   "en": "to explore; to search out; to scout; to visit; to stretch forward",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.02": [
+  {
+   "hanzi": "嫁",
+   "pinyin": "jià",
+   "pos": "v,vn",
+   "en": "(of a woman) to marry; to marry off a daughter; to shift (blame etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "狼",
+   "pinyin": "láng",
+   "pos": "n",
+   "en": "wolf",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "恭喜",
+   "pinyin": "gōng xǐ",
+   "pos": "v",
+   "en": "to congratulate; (interj.) congratulations!",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "曲",
+   "pinyin": "qū",
+   "pos": "g,n,q,v",
+   "en": "bent; crooked; wrong",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "设",
+   "pinyin": "shè",
+   "pos": "v",
+   "en": "to set up; to put in place; (math.) given; suppose; if",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一面",
+   "pinyin": "yī miàn",
+   "pos": "n,d,f",
+   "en": "one side; one aspect; simultaneously... (and...); one's whole face",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "拨",
+   "pinyin": "bō",
+   "pos": "v,q",
+   "en": "to push aside with the hand, foot, a stick etc; to dial; to allocate; to set aside (money); to poke (the fire); to pluck (a string instrument); to turn round; classifier: group, batch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "粉丝",
+   "pinyin": "fěn sī",
+   "pos": "n",
+   "en": "bean vermicelli; mung bean starch noodles; Chinese vermicelli; cellophane noodles; fan (loanword); enthusiast for sb or sth",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "患",
+   "pinyin": "huàn",
+   "pos": "v,g",
+   "en": "to suffer (from illness); to contract (a disease); misfortune; trouble; danger; worry",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "勒",
+   "pinyin": "lēi",
+   "pos": "v",
+   "en": "to strap tightly; to bind",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "他人",
+   "pinyin": "tā rén",
+   "pos": "r",
+   "en": "another person; sb else; other people",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "素",
+   "pinyin": "sù",
+   "pos": "g,n,a",
+   "en": "raw silk; white; plain, unadorned; vegetarian (food); essence; nature; element; constituent; usually; always; ever",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "获胜",
+   "pinyin": "huò shèng",
+   "pos": "v,vn",
+   "en": "victorious; to win; to triumph",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "撒",
+   "pinyin": "sā",
+   "pos": "v",
+   "en": "to let go; to cast; to let loose; to discharge; to give expression to; (coll.) to pee",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "家族",
+   "pinyin": "jiā zú",
+   "pos": "n",
+   "en": "family; clan",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "单身",
+   "pinyin": "dān shēn",
+   "pos": "n",
+   "en": "unmarried; single",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "真心",
+   "pinyin": "zhēn xīn",
+   "pos": "d,n",
+   "en": "sincere; heartfelt",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剂",
+   "pinyin": "jì",
+   "pos": "q,g",
+   "en": "dose (medicine)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "率",
+   "pinyin": "lǜ",
+   "pos": "v,k",
+   "en": "rate; frequency",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "半场",
+   "pinyin": "bàn chǎng",
+   "pos": "",
+   "en": "half of a game or contest; half-court",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "主义",
+   "pinyin": "zhǔ yì",
+   "pos": "n",
+   "en": "-ism; ideology",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "从未",
+   "pinyin": "cóng wèi",
+   "pos": "d",
+   "en": "never",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "业",
+   "pinyin": "yè",
+   "pos": "g,k",
+   "en": "line of business; industry; occupation; job; employment; school studies; enterprise; property; (Buddhism) karma; deed; to engage in; already",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "码",
+   "pinyin": "mǎ",
+   "pos": "q,v",
+   "en": "weight; number; code; to pile; to stack; classifier for length or distance (yard), happenings etc",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "惊",
+   "pinyin": "jīng",
+   "pos": "v,vn",
+   "en": "to startle; to be frightened; to be scared; alarm",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.03": [
+  {
+   "hanzi": "尿",
+   "pinyin": "niào",
+   "pos": "n,v",
+   "en": "to urinate; urine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "计",
+   "pinyin": "jì",
+   "pos": "v,g",
+   "en": "to calculate; to compute; to count; to regard as important; to plan; ruse; meter; gauge",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "斗",
+   "pinyin": "dòu",
+   "pos": "v,n,q",
+   "en": "to fight; to struggle; to condemn; to censure; to contend; to put together; coming together",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "产",
+   "pinyin": "chǎn",
+   "pos": "v,g",
+   "en": "to give birth; to reproduce; to produce; product; resource; estate; property",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "革命",
+   "pinyin": "gé mìng",
+   "pos": "vn,v",
+   "en": "to withdraw the mandate of heaven (and transition to a new dynasty) (original meaning); revolution; revolutionary; to revolt (against sb or sth); to revolutionize (sth); (separable verb sometimes used in the pattern 革noun的命)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "官员",
+   "pinyin": "guān yuán",
+   "pos": "n",
+   "en": "official (in an organization or government); administrator",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "穿着",
+   "pinyin": "chuān zhuó",
+   "pos": "n,v",
+   "en": "attire; clothes; dress",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "置",
+   "pinyin": "zhì",
+   "pos": "v",
+   "en": "to install; to place; to put; to buy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "告",
+   "pinyin": "gào",
+   "pos": "v",
+   "en": "to say; to tell; to announce; to report; to denounce; to file a lawsuit; to sue",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "原本",
+   "pinyin": "yuán běn",
+   "pos": "d,n",
+   "en": "originally; original",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "望",
+   "pinyin": "wàng",
+   "pos": "v",
+   "en": "full moon; to hope; to expect; to visit; to gaze (into the distance); to look towards; towards",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "惹",
+   "pinyin": "rě",
+   "pos": "v",
+   "en": "to provoke; to irritate; to vex; to stir up; to anger; to attract (troubles); to cause (problems)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "也就是说",
+   "pinyin": "yě jiù shì shuō",
+   "pos": "v",
+   "en": "in other words; that is to say; so; thus",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "丁",
+   "pinyin": "dīng",
+   "pos": "nr,o,g,Mg",
+   "en": "male adult; the 4th of the 10 Heavenly Stems 干; fourth (used like \"4\" or \"D\"); small cube of meat or vegetable; (literary) to encounter; (archaic) ancient Chinese compass point: 195°; (chemistry) butyl",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "核",
+   "pinyin": "hé",
+   "pos": "n,g",
+   "en": "pit; stone; nucleus; nuclear; to examine; to check; to verify",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "得知",
+   "pinyin": "dé zhī",
+   "pos": "v",
+   "en": "to find out; to learn of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "拳",
+   "pinyin": "quán",
+   "pos": "n,qv",
+   "en": "fist; boxing",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "创",
+   "pinyin": "chuàng",
+   "pos": "g,v",
+   "en": "to begin; to initiate; to inaugurate; to start; to create",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "竟",
+   "pinyin": "jìng",
+   "pos": "d,g",
+   "en": "unexpectedly; actually; to go so far as to; indeed",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "之所以",
+   "pinyin": "zhī suǒ yǐ",
+   "pos": "c",
+   "en": "(after a noun N and before a predicate P) the reason why N P; Example: 我之所以讨厌他 \"the reason why I dislike him (is ...)\"",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "致",
+   "pinyin": "zhì",
+   "pos": "v",
+   "en": "to send; to devote; to deliver; to cause; to convey",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "醒来",
+   "pinyin": "xǐng lái",
+   "pos": "v",
+   "en": "to waken",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "烤",
+   "pinyin": "kǎo",
+   "pos": "v,vn",
+   "en": "to roast; to bake; to broil",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "天使",
+   "pinyin": "tiān shǐ",
+   "pos": "n",
+   "en": "angel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "老大",
+   "pinyin": "lǎo dà",
+   "pos": "n",
+   "en": "old age; very; eldest child in a family; leader of a group; boss; captain of a boat; leader of a criminal gang",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.04": [
+  {
+   "hanzi": "一阵",
+   "pinyin": "yī zhèn",
+   "pos": "mq",
+   "en": "a burst; a fit; a peal; a spell (period of time)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "幕",
+   "pinyin": "mù",
+   "pos": "q,n",
+   "en": "curtain or screen; canopy or tent; headquarters of a general; act (of a play)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "执法",
+   "pinyin": "zhí fǎ",
+   "pos": "vn,v",
+   "en": "to enforce a law; law enforcement",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "监控",
+   "pinyin": "jiān kòng",
+   "pos": "vn,v",
+   "en": "to monitor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蛮",
+   "pinyin": "mán",
+   "pos": "d,a",
+   "en": "barbarian; bullying; very; quite; rough; reckless",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "引发",
+   "pinyin": "yǐn fā",
+   "pos": "v",
+   "en": "to lead to; to trigger; to initiate; to cause; to evoke (emotions)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "扯",
+   "pinyin": "chě",
+   "pos": "v",
+   "en": "to pull; to tear; (of cloth, thread etc) to buy; to chat; to gossip; (coll.) (Tw) ridiculous; hokey",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "孤单",
+   "pinyin": "gū dān",
+   "pos": "a,an",
+   "en": "lone; lonely; loneliness",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "房地产",
+   "pinyin": "fáng dì chǎn",
+   "pos": "n",
+   "en": "real estate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "持",
+   "pinyin": "chí",
+   "pos": "v",
+   "en": "to hold; to grasp; to support; to maintain; to persevere; to manage; to run (i.e. administer); to control",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "汁",
+   "pinyin": "zhī",
+   "pos": "g",
+   "en": "juice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "善",
+   "pinyin": "shàn",
+   "pos": "g,v",
+   "en": "good (virtuous); benevolent; well-disposed; good at sth; to improve or perfect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "开口",
+   "pinyin": "kāi kǒu",
+   "pos": "v",
+   "en": "to open one's mouth; to start to talk",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "恶",
+   "pinyin": "è",
+   "pos": "a,g,ad,an",
+   "en": "evil; fierce; vicious; ugly; coarse; to harm",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "伴",
+   "pinyin": "bàn",
+   "pos": "v,g",
+   "en": "partner; companion; comrade; associate; to accompany",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抛",
+   "pinyin": "pāo",
+   "pos": "v,nr",
+   "en": "to throw; to toss; to fling; to cast; to abandon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "注定",
+   "pinyin": "zhù dìng",
+   "pos": "v",
+   "en": "to foreordain; to be bound to; to be destined to; to be doomed to; inevitably",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "夜晚",
+   "pinyin": "yè wǎn",
+   "pos": "t,n",
+   "en": "night",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "联邦",
+   "pinyin": "lián bāng",
+   "pos": "n",
+   "en": "federal; federation; commonwealth; federal union; federal state; union",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "董事会",
+   "pinyin": "dǒng shì huì",
+   "pos": "n",
+   "en": "board of directors",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "堂",
+   "pinyin": "táng",
+   "pos": "q,g",
+   "en": "(main) hall; large room for a specific purpose; relationship between cousins etc on the paternal side of a family; of the same clan; classifier for classes, lectures etc; classifier for sets of furniture",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "人体",
+   "pinyin": "rén tǐ",
+   "pos": "n",
+   "en": "human body",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "桶",
+   "pinyin": "tǒng",
+   "pos": "n,q",
+   "en": "bucket; (trash) can; barrel (of oil etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "港",
+   "pinyin": "gǎng",
+   "pos": "n",
+   "en": "harbor; port",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "寻",
+   "pinyin": "xún",
+   "pos": "v",
+   "en": "to search; to look for; to seek",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.05": [
+  {
+   "hanzi": "改革开放",
+   "pinyin": "gǎi gé kāi fàng",
+   "pos": "",
+   "en": "to reform and open to the outside world; refers to Deng Xiaoping's policies from around 1980",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "独",
+   "pinyin": "dú",
+   "pos": "d,a",
+   "en": "alone; independent; single; sole; only",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "粘",
+   "pinyin": "zhān",
+   "pos": "v",
+   "en": "to glue; to paste; to adhere; to stick to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "荣誉",
+   "pinyin": "róng yù",
+   "pos": "n",
+   "en": "honor; credit; glory; (honorable) reputation; honorary",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "基于",
+   "pinyin": "jī yú",
+   "pos": "p,v",
+   "en": "because of; on the basis of; in view of; on account of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "涂",
+   "pinyin": "tú",
+   "pos": "v",
+   "en": "to apply (paint etc); to smear; to daub; to blot out; to scribble; to scrawl; (literary) mud; street",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "瓦",
+   "pinyin": "wǎ",
+   "pos": "n,q",
+   "en": "roof tile; abbr. for 特",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "依",
+   "pinyin": "yī",
+   "pos": "v,p,nr",
+   "en": "to depend on; to comply with or listen to sb; according to; in the light of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "杀手",
+   "pinyin": "shā shǒu",
+   "pos": "n",
+   "en": "killer; murderer; hit man; (sports) formidable player",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "轿车",
+   "pinyin": "jiào chē",
+   "pos": "n",
+   "en": "enclosed carriage for carrying passengers; motor carriage; car or bus; limousine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "损伤",
+   "pinyin": "sǔn shāng",
+   "pos": "vn,v",
+   "en": "to harm; to damage; to injure; impairment; loss; disability",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "标",
+   "pinyin": "biāo",
+   "pos": "v,g,n,q",
+   "en": "mark; sign; label; to mark with a symbol, label, lettering etc; to bear (a brand name, registration number etc); prize; award; bid; target; quota; (old) the topmost branches of a tree; visible symptom; classifier for military units",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "娶",
+   "pinyin": "qǔ",
+   "pos": "v",
+   "en": "to take a wife; to marry (a woman)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "发型",
+   "pinyin": "fà xíng",
+   "pos": "n",
+   "en": "hairstyle; coiffure; hairdo",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "慈善",
+   "pinyin": "cí shàn",
+   "pos": "a,an",
+   "en": "benevolent; charitable",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "啦啦队",
+   "pinyin": "lā lā duì",
+   "pos": "n",
+   "en": "cheerleading squad",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "尚",
+   "pinyin": "shàng",
+   "pos": "d,g,nr",
+   "en": "still; yet; to value; to esteem",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "授权",
+   "pinyin": "shòu quán",
+   "pos": "v,vn",
+   "en": "to authorize",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "宇宙",
+   "pinyin": "yǔ zhòu",
+   "pos": "n",
+   "en": "universe; cosmos",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "传奇",
+   "pinyin": "chuán qí",
+   "pos": "n,a",
+   "en": "legendary; fantasy saga; romance; short stories of the Tang and Song Dynasty",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "不准",
+   "pinyin": "bù zhǔn",
+   "pos": "v",
+   "en": "not to allow; to forbid; to prohibit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "少女",
+   "pinyin": "shào nǚ",
+   "pos": "n",
+   "en": "girl; young lady",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "免",
+   "pinyin": "miǎn",
+   "pos": "v,d",
+   "en": "to excuse sb; to exempt; to remove or dismiss from office; to avoid; to avert; to escape; to be prohibited",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "勋章",
+   "pinyin": "xūn zhāng",
+   "pos": "n",
+   "en": "medal; decoration",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "玫瑰",
+   "pinyin": "méi guī",
+   "pos": "n",
+   "en": "rugosa rose (shrub) (Rosa rugosa); rose flower",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.06": [
+  {
+   "hanzi": "头部",
+   "pinyin": "tóu bù",
+   "pos": "n",
+   "en": "head",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "回归",
+   "pinyin": "huí guī",
+   "pos": "v,vn",
+   "en": "to return to; to retreat; regression (statistics)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "宗",
+   "pinyin": "zōng",
+   "pos": "q,g",
+   "en": "school; sect; purpose; model; ancestor; clan; to take as one's model (in academic or artistic work); classifier for batches, items, cases (medical or legal), reservoirs",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "情人",
+   "pinyin": "qíng rén",
+   "pos": "n",
+   "en": "lover; sweetheart",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "贱",
+   "pinyin": "jiàn",
+   "pos": "a",
+   "en": "inexpensive; lowly; despicable; (bound form) (humble) my",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "兼",
+   "pinyin": "jiān",
+   "pos": "v",
+   "en": "double; twice; simultaneous; holding two or more (official) posts at the same time",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "何时",
+   "pinyin": "hé shí",
+   "pos": "r",
+   "en": "when",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "质疑",
+   "pinyin": "zhì yí",
+   "pos": "v,vn",
+   "en": "to call into question; to question (truth or validity)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "都会",
+   "pinyin": "dū huì",
+   "pos": "n",
+   "en": "city; metropolis",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "攻",
+   "pinyin": "gōng",
+   "pos": "v,vn",
+   "en": "to attack; to accuse; to study",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "移植",
+   "pinyin": "yí zhí",
+   "pos": "vn,v",
+   "en": "to transplant",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "事务所",
+   "pinyin": "shì wù suǒ",
+   "pos": "n",
+   "en": "office; firm",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "肾",
+   "pinyin": "shèn",
+   "pos": "n",
+   "en": "kidney",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "拯救",
+   "pinyin": "zhěng jiù",
+   "pos": "v,vn",
+   "en": "to save; to rescue",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "民众",
+   "pinyin": "mín zhòng",
+   "pos": "n",
+   "en": "the populace; the masses; the common people",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "优雅",
+   "pinyin": "yōu yǎ",
+   "pos": "a,an",
+   "en": "grace; graceful",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "浪",
+   "pinyin": "làng",
+   "pos": "n,g",
+   "en": "wave; breaker; unrestrained; dissipated; to stroll; to ramble",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "美味",
+   "pinyin": "měi wèi",
+   "pos": "n",
+   "en": "delicious; delicious food; delicacy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "狮子",
+   "pinyin": "shī zi",
+   "pos": "n",
+   "en": "lion",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "议员",
+   "pinyin": "yì yuán",
+   "pos": "n",
+   "en": "member (of a legislative body); representative",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "邪恶",
+   "pinyin": "xié è",
+   "pos": "a,an",
+   "en": "sinister; vicious; wicked; evil",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "雾",
+   "pinyin": "wù",
+   "pos": "n",
+   "en": "fog; mist",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "芯片",
+   "pinyin": "xīn piàn",
+   "pos": "n",
+   "en": "computer chip; microchip",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "附",
+   "pinyin": "fù",
+   "pos": "v",
+   "en": "to add; to attach; to be close to; to be attached",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "驾",
+   "pinyin": "jià",
+   "pos": "v,q,g",
+   "en": "to harness; to draw (a cart etc); to drive; to pilot; to sail; to ride; your good self; prefixed word denoting respect (polite 敬辞)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.07": [
+  {
+   "hanzi": "讨",
+   "pinyin": "tǎo",
+   "pos": "v",
+   "en": "to invite; to provoke; to demand or ask for; to send armed forces to suppress; to denounce or condemn; to marry (a woman); to discuss or study",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "生涯",
+   "pinyin": "shēng yá",
+   "pos": "n",
+   "en": "career; life (way in which sb lives); period of one's life",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "货车",
+   "pinyin": "huò chē",
+   "pos": "n",
+   "en": "truck; van; freight wagon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "拍卖",
+   "pinyin": "pāi mài",
+   "pos": "v,vn",
+   "en": "to auction; auction sale; to sell at a reduced price",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "桩",
+   "pinyin": "zhuāng",
+   "pos": "q,n",
+   "en": "stump; stake; pile; classifier for items",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "穿过",
+   "pinyin": "chuān guò",
+   "pos": "v",
+   "en": "to pass through",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "爹",
+   "pinyin": "diē",
+   "pos": "n",
+   "en": "dad",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上场",
+   "pinyin": "shàng chǎng",
+   "pos": "v,vn",
+   "en": "on stage; to go on stage; to take the field",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "祈祷",
+   "pinyin": "qí dǎo",
+   "pos": "v,vn",
+   "en": "to pray; to say one's prayers; prayer",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "残",
+   "pinyin": "cán",
+   "pos": "a,g",
+   "en": "to destroy; to spoil; to ruin; to injure; cruel; oppressive; savage; brutal; incomplete; disabled; to remain; to survive; remnant; surplus",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "须",
+   "pinyin": "xū",
+   "pos": "d,g",
+   "en": "beard; mustache; feeler (of an insect etc); tassel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抹",
+   "pinyin": "mǒ",
+   "pos": "v,q",
+   "en": "to smear; to wipe; to erase; classifier for wisps of cloud, light-beams etc",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "假装",
+   "pinyin": "jiǎ zhuāng",
+   "pos": "v",
+   "en": "to feign; to pretend",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "来临",
+   "pinyin": "lái lín",
+   "pos": "v,vn",
+   "en": "to approach; to come closer",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "敬",
+   "pinyin": "jìng",
+   "pos": "v",
+   "en": "(bound form) respectful; to respect; to offer politely",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "缝",
+   "pinyin": "fèng",
+   "pos": "v,n",
+   "en": "seam; crack; narrow slit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "奖品",
+   "pinyin": "jiǎng pǐn",
+   "pos": "n",
+   "en": "award; prize",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "有意",
+   "pinyin": "yǒu yì",
+   "pos": "d,v",
+   "en": "to intend; intentionally; interested in",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "统治",
+   "pinyin": "tǒng zhì",
+   "pos": "vn,v",
+   "en": "to rule (a country); to govern; rule; regime",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "裸",
+   "pinyin": "luǒ",
+   "pos": "g",
+   "en": "naked",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "甜蜜",
+   "pinyin": "tián mì",
+   "pos": "a,an",
+   "en": "sweet; happy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "戒指",
+   "pinyin": "jiè zhi",
+   "pos": "n",
+   "en": "(finger) ring",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "骨折",
+   "pinyin": "gǔ zhé",
+   "pos": "v,vn",
+   "en": "to suffer a fracture; (of a bone) to break; fracture",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "保佑",
+   "pinyin": "bǎo yòu",
+   "pos": "v,vn",
+   "en": "to bless and protect; blessing",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "切除",
+   "pinyin": "qiē chú",
+   "pos": "v,vn",
+   "en": "to excise; to cut out (a tumor)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.08": [
+  {
+   "hanzi": "好笑",
+   "pinyin": "hǎo xiào",
+   "pos": "a",
+   "en": "laughable; funny; ridiculous",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "手臂",
+   "pinyin": "shǒu bì",
+   "pos": "n",
+   "en": "arm; helper",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "聚集",
+   "pinyin": "jù jí",
+   "pos": "v,vn",
+   "en": "to assemble; to gather",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "哎呀",
+   "pinyin": "āi yā",
+   "pos": "e",
+   "en": "interjection of wonder, shock or admiration",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "粒",
+   "pinyin": "lì",
+   "pos": "q,g",
+   "en": "grain; granule; classifier for small round things (peas, bullets, peanuts, pills, grains etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "与此同时",
+   "pinyin": "yǔ cǐ tóng shí",
+   "pos": "c",
+   "en": "at the same time; meanwhile",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "无论如何",
+   "pinyin": "wú lùn rú hé",
+   "pos": "l",
+   "en": "whatever the case; in any event; no matter what; by all possible means",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "图像",
+   "pinyin": "tú xiàng",
+   "pos": "n",
+   "en": "image; picture; graphic",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "扫描",
+   "pinyin": "sǎo miáo",
+   "pos": "vn,v",
+   "en": "to scan",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "理念",
+   "pinyin": "lǐ niàn",
+   "pos": "n",
+   "en": "idea; concept; philosophy; theory",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "护理",
+   "pinyin": "hù lǐ",
+   "pos": "vn,v",
+   "en": "to nurse; to tend and protect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "采",
+   "pinyin": "cǎi",
+   "pos": "v",
+   "en": "to pick; to pluck; to collect; to select; to choose; to gather",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "众人",
+   "pinyin": "zhòng rén",
+   "pos": "n",
+   "en": "everyone",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "当晚",
+   "pinyin": "dāng wǎn",
+   "pos": "t",
+   "en": "on that evening",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "取决于",
+   "pinyin": "qǔ jué yú",
+   "pos": "v",
+   "en": "to hinge on; to be decided by; to depend on",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "铜",
+   "pinyin": "tóng",
+   "pos": "n",
+   "en": "copper (chemistry); see also 红铜",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "距",
+   "pinyin": "jù",
+   "pos": "p,v,g",
+   "en": "at a distance of; distance; to be apart",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "劫",
+   "pinyin": "jié",
+   "pos": "v,g",
+   "en": "to rob; to plunder; to seize by force; to coerce; calamity; abbr. for kalpa 波",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "监管",
+   "pinyin": "jiān guǎn",
+   "pos": "vn,v",
+   "en": "to oversee; to take charge of; to supervise; to administer; supervisory; supervision",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "谈论",
+   "pinyin": "tán lùn",
+   "pos": "v,vn",
+   "en": "to discuss; to talk about",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "条例",
+   "pinyin": "tiáo lì",
+   "pos": "n",
+   "en": "regulations; rules; code of conduct; ordinances; statutes",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蜜",
+   "pinyin": "mì",
+   "pos": "n",
+   "en": "honey",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "麻",
+   "pinyin": "má",
+   "pos": "n,a",
+   "en": "generic name for hemp, flax etc; hemp or flax fiber for textile materials; sesame; (of materials) rough or coarse; pocked; pitted; to have pins and needles or tingling; to feel numb",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "候选人",
+   "pinyin": "hòu xuǎn rén",
+   "pos": "n",
+   "en": "candidate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "绑",
+   "pinyin": "bǎng",
+   "pos": "v",
+   "en": "to tie; bind or fasten together; to kidnap",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.09": [
+  {
+   "hanzi": "告知",
+   "pinyin": "gào zhī",
+   "pos": "v,vn",
+   "en": "to inform",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "无辜",
+   "pinyin": "wú gū",
+   "pos": "n,a",
+   "en": "innocent; innocence; not guilty (law)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "谎言",
+   "pinyin": "huǎng yán",
+   "pos": "n",
+   "en": "lie",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "声称",
+   "pinyin": "shēng chēng",
+   "pos": "v",
+   "en": "to claim; to state; to proclaim; to assert",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "帝国",
+   "pinyin": "dì guó",
+   "pos": "n",
+   "en": "empire; imperial",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "介入",
+   "pinyin": "jiè rù",
+   "pos": "v,vn",
+   "en": "to intervene; to get involved",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "片子",
+   "pinyin": "piàn zi",
+   "pos": "n",
+   "en": "thin flake; small piece",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "开工",
+   "pinyin": "kāi gōng",
+   "pos": "v,vn",
+   "en": "to begin work (of a factory or engineering operation); to start a construction job",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "低调",
+   "pinyin": "dī diào",
+   "pos": "n",
+   "en": "low pitch; quiet (voice); subdued; low-key; low-profile",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "卡车",
+   "pinyin": "kǎ chē",
+   "pos": "n,q",
+   "en": "truck",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "优",
+   "pinyin": "yōu",
+   "pos": "g",
+   "en": "excellent; superior",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "筹",
+   "pinyin": "chóu",
+   "pos": "v",
+   "en": "chip (in gambling); token (for counting); ticket; to prepare; to plan; to raise (funds); resource; way; means",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "功",
+   "pinyin": "gōng",
+   "pos": "n",
+   "en": "meritorious deed or service; achievement; result; service; accomplishment; work (physics)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "到位",
+   "pinyin": "dào wèi",
+   "pos": "v,vn",
+   "en": "to get to the intended location; to be in place; to be in position; precise; well (done)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "涉嫌",
+   "pinyin": "shè xián",
+   "pos": "v,vn",
+   "en": "to be a suspect (in a crime); to be suspected of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "姜",
+   "pinyin": "jiāng",
+   "pos": "nr,n",
+   "en": "ginger",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "治愈",
+   "pinyin": "zhì yù",
+   "pos": "v,vn",
+   "en": "to cure; to restore to health; uplifting; heartwarming",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "晃",
+   "pinyin": "huǎng",
+   "pos": "v",
+   "en": "to dazzle; to flash past",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "闷",
+   "pinyin": "mèn",
+   "pos": "v,a",
+   "en": "bored; depressed; melancholy; sealed; airtight; tightly closed",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "戳",
+   "pinyin": "chuō",
+   "pos": "v",
+   "en": "to jab; to poke; to stab; (coll.) to sprain; to blunt; to fuck (vulgar); to stand; to stand (sth) upright; stamp; seal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "钉",
+   "pinyin": "dīng",
+   "pos": "v",
+   "en": "nail; to follow closely; to keep at sb (to do sth); variant of 盯",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "尽情",
+   "pinyin": "jìn qíng",
+   "pos": "d",
+   "en": "as much as one likes",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "讲述",
+   "pinyin": "jiǎng shù",
+   "pos": "v,vn",
+   "en": "to talk about; to narrate; to give an account",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "赛车",
+   "pinyin": "sài chē",
+   "pos": "n,vn,v",
+   "en": "auto race; cycle race; race car",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "杀害",
+   "pinyin": "shā hài",
+   "pos": "v,vn",
+   "en": "to murder",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.10": [
+  {
+   "hanzi": "发作",
+   "pinyin": "fā zuò",
+   "pos": "v,vn",
+   "en": "to flare up; to break out",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "震撼",
+   "pinyin": "zhèn hàn",
+   "pos": "v,vn",
+   "en": "to shake; to shock; to stun; shocking; stunning; shock",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "魂",
+   "pinyin": "hún",
+   "pos": "n",
+   "en": "soul; spirit; immortal soul (that can be detached from the body)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "尚未",
+   "pinyin": "shàng wèi",
+   "pos": "d",
+   "en": "not yet; still not",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "提名",
+   "pinyin": "tí míng",
+   "pos": "v,vn",
+   "en": "to nominate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "理性",
+   "pinyin": "lǐ xìng",
+   "pos": "n",
+   "en": "reason; rationality; rational",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "耐",
+   "pinyin": "nài",
+   "pos": "v",
+   "en": "(bound form) to bear; to endure; to withstand",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "鹰",
+   "pinyin": "yīng",
+   "pos": "n",
+   "en": "eagle; falcon; hawk",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "服用",
+   "pinyin": "fú yòng",
+   "pos": "v",
+   "en": "to take (medicine)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "影像",
+   "pinyin": "yǐng xiàng",
+   "pos": "n",
+   "en": "image",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "略",
+   "pinyin": "lüè",
+   "pos": "d,g",
+   "en": "brief; sketchy; outline; summary; to omit; (bound form before a single-character verb) a bit; somewhat; slightly; plan; strategy; to capture (territory)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "撤",
+   "pinyin": "chè",
+   "pos": "v",
+   "en": "to remove; to take away",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "议会",
+   "pinyin": "yì huì",
+   "pos": "n",
+   "en": "parliament; legislative assembly",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "交谈",
+   "pinyin": "jiāo tán",
+   "pos": "v,vn",
+   "en": "to discuss; to converse; chat; discussion",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "取代",
+   "pinyin": "qǔ dài",
+   "pos": "v",
+   "en": "to replace; to supersede; to supplant; (chemistry) substitution",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "模拟",
+   "pinyin": "mó nǐ",
+   "pos": "vn,v,b",
+   "en": "imitation; to simulate; to imitate; analog (device, as opposed to digital)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "傻瓜",
+   "pinyin": "shǎ guā",
+   "pos": "n",
+   "en": "idiot; fool",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "追踪",
+   "pinyin": "zhuī zōng",
+   "pos": "v,vn",
+   "en": "to follow a trail; to trace; to pursue",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "致命",
+   "pinyin": "zhì mìng",
+   "pos": "v,vn,a",
+   "en": "fatal; mortal; deadly; to sacrifice one's life",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "正面",
+   "pinyin": "zhèng miàn",
+   "pos": "d,n,b,f",
+   "en": "front; obverse side; right side; positive; direct; open",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "人选",
+   "pinyin": "rén xuǎn",
+   "pos": "n",
+   "en": "choice of person; candidate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "毫不",
+   "pinyin": "háo bù",
+   "pos": "d",
+   "en": "hardly; not in the least; not at all",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "歪",
+   "pinyin": "wāi",
+   "pos": "a,v",
+   "en": "askew; at a crooked angle; devious; noxious; (coll.) to lie on one's side",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "出血",
+   "pinyin": "chū xuè",
+   "pos": "v,vn",
+   "en": "to bleed; bleeding; (fig.) to spend money in large amounts",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "缠",
+   "pinyin": "chán",
+   "pos": "v",
+   "en": "to wind around; to wrap round; to coil; tangle; to involve; to bother; to annoy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.11": [
+  {
+   "hanzi": "英镑",
+   "pinyin": "yīng bàng",
+   "pos": "q,n",
+   "en": "pound sterling",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "押",
+   "pinyin": "yā",
+   "pos": "v",
+   "en": "to mortgage; to pawn; to detain in custody; to escort and protect; (literary) to sign",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "困境",
+   "pinyin": "kùn jìng",
+   "pos": "n",
+   "en": "predicament; plight",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "服务器",
+   "pinyin": "fú wù qì",
+   "pos": "n",
+   "en": "server (computer)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "短暂",
+   "pinyin": "duǎn zàn",
+   "pos": "a,ad",
+   "en": "of short duration; brief; momentary",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "评审",
+   "pinyin": "píng shěn",
+   "pos": "v,vn",
+   "en": "to appraise; to evaluate; to judge",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "鹿",
+   "pinyin": "lù",
+   "pos": "n",
+   "en": "deer",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "数据库",
+   "pinyin": "shù jù kù",
+   "pos": "n",
+   "en": "database",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "担",
+   "pinyin": "dān",
+   "pos": "v,q,g",
+   "en": "to undertake; to carry; to shoulder; to take responsibility",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "出手",
+   "pinyin": "chū shǒu",
+   "pos": "v",
+   "en": "to dispose of; to spend (money); to undertake a task",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "颁奖",
+   "pinyin": "bān jiǎng",
+   "pos": "vn,v",
+   "en": "to confer an award",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "兹",
+   "pinyin": "zī",
+   "pos": "Rg",
+   "en": "now; here; this; time; year",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "虾",
+   "pinyin": "xiā",
+   "pos": "n",
+   "en": "shrimp; prawn",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "锁定",
+   "pinyin": "suǒ dìng",
+   "pos": "v",
+   "en": "to lock (a door); to close with a latch; to lock into place; a lock; a latch; to lock a computer file (to prevent it being overwritten); to lock (denying access to a computer system or device or files, e.g. by password-protection); to focus attention on; to target",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "地狱",
+   "pinyin": "dì yù",
+   "pos": "n",
+   "en": "hell; infernal; underworld; (Buddhism) Naraka",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "消",
+   "pinyin": "xiāo",
+   "pos": "v",
+   "en": "to diminish; to subside; to consume; to reduce; to idle away (the time); (after 不 or 只 or 何 etc) to need; to require; to take",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "举报",
+   "pinyin": "jǔ bào",
+   "pos": "v,vn",
+   "en": "to report (malefactors to the police); to denounce",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "气息",
+   "pinyin": "qì xī",
+   "pos": "n",
+   "en": "breath; smell; odor; flavor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "潜在",
+   "pinyin": "qián zài",
+   "pos": "b",
+   "en": "hidden; potential; latent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "度假",
+   "pinyin": "dù jià",
+   "pos": "v,vn",
+   "en": "to go on holidays; to spend one's vacation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "灌",
+   "pinyin": "guàn",
+   "pos": "v,g",
+   "en": "to irrigate; to pour; to install (software); to record (music)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "震",
+   "pinyin": "zhèn",
+   "pos": "v,g",
+   "en": "to shake; to vibrate; to jolt; to quake; excited; shocked; one of the Eight Trigrams 卦, symbolizing thunder; ☳",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "吻合",
+   "pinyin": "wěn hé",
+   "pos": "v",
+   "en": "to be a good fit; to be identical with; to adjust oneself to; to fit in",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "随机",
+   "pinyin": "suí jī",
+   "pos": "d,b,z",
+   "en": "according to the situation; pragmatic; random",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "债务",
+   "pinyin": "zhài wù",
+   "pos": "n",
+   "en": "debt; liability; amount due; indebtedness",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.12": [
+  {
+   "hanzi": "谱",
+   "pinyin": "pǔ",
+   "pos": "g,v",
+   "en": "chart; list; table; register; score (music); spectrum (physics); to set to music",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "反击",
+   "pinyin": "fǎn jī",
+   "pos": "v,vn",
+   "en": "to strike back; to beat back; to counterattack",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "凡",
+   "pinyin": "fán",
+   "pos": "d",
+   "en": "ordinary; commonplace; mundane; temporal; of the material world (as opposed to supernatural or immortal levels); every; all; whatever; altogether; gist; outline; note of Chinese musical scale",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "气质",
+   "pinyin": "qì zhì",
+   "pos": "n",
+   "en": "temperament; personality traits; manners",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "再度",
+   "pinyin": "zài dù",
+   "pos": "d",
+   "en": "once more; once again; one more time",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "下手",
+   "pinyin": "xià shǒu",
+   "pos": "v,n",
+   "en": "to start; to put one's hand to; to set about; the seat to the right of the main guest",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "见识",
+   "pinyin": "jiàn shi",
+   "pos": "n,v",
+   "en": "to gain first-hand knowledge of sth; to experience for oneself; knowledge; experience; insight",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "沾",
+   "pinyin": "zhān",
+   "pos": "v",
+   "en": "to moisten; to be infected by; to receive benefit or advantage through a contact; to touch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "限",
+   "pinyin": "xiàn",
+   "pos": "v,g",
+   "en": "to limit; to restrict; (bound form) limit; bound",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "顶级",
+   "pinyin": "dǐng jí",
+   "pos": "b,n",
+   "en": "top-notch; first-rate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "多年来",
+   "pinyin": "duō nián lái",
+   "pos": "",
+   "en": "for the past many years",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蠢",
+   "pinyin": "chǔn",
+   "pos": "a",
+   "en": "stupid; sluggish; clumsy; to wiggle (of worms); to move in a disorderly fashion",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "凤凰",
+   "pinyin": "fèng huáng",
+   "pos": "n,ns",
+   "en": "phoenix",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "心思",
+   "pinyin": "xīn si",
+   "pos": "n",
+   "en": "mind; thoughts; inclination; mood",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "硬盘",
+   "pinyin": "yìng pán",
+   "pos": "n",
+   "en": "hard disk",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "无线",
+   "pinyin": "wú xiàn",
+   "pos": "b",
+   "en": "wireless",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "样本",
+   "pinyin": "yàng běn",
+   "pos": "n",
+   "en": "sample; specimen",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "进程",
+   "pinyin": "jìn chéng",
+   "pos": "n",
+   "en": "course of events; process",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "氧",
+   "pinyin": "yǎng",
+   "pos": "n",
+   "en": "oxygen (chemistry)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "见证",
+   "pinyin": "jiàn zhèng",
+   "pos": "n,v",
+   "en": "to be witness to; witness; evidence",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "钩",
+   "pinyin": "gōu",
+   "pos": "n,v",
+   "en": "to hook; to sew; to crochet; hook; check mark or tick; window catch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "盗",
+   "pinyin": "dào",
+   "pos": "g",
+   "en": "to steal; to rob; to plunder; thief; bandit; robber",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "异性",
+   "pinyin": "yì xìng",
+   "pos": "n",
+   "en": "the opposite sex; of the opposite sex; heterosexual; different in nature",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "开枪",
+   "pinyin": "kāi qiāng",
+   "pos": "v,vn",
+   "en": "to open fire; to shoot a gun",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "钢",
+   "pinyin": "gāng",
+   "pos": "n",
+   "en": "steel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.13": [
+  {
+   "hanzi": "农场",
+   "pinyin": "nóng chǎng",
+   "pos": "n",
+   "en": "farm",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "陪伴",
+   "pinyin": "péi bàn",
+   "pos": "v,vn",
+   "en": "to accompany",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "开启",
+   "pinyin": "kāi qǐ",
+   "pos": "v,vn",
+   "en": "to open; to start; (computing) to enable",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "疯子",
+   "pinyin": "fēng zi",
+   "pos": "n",
+   "en": "madman; lunatic",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "底线",
+   "pinyin": "dǐ xiàn",
+   "pos": "n",
+   "en": "bottom line; the limit of what one is prepared to accept; (sports) baseline; (sewing) under thread; spy; informer; plant",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "摧毁",
+   "pinyin": "cuī huǐ",
+   "pos": "v",
+   "en": "to destroy; to wreck",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "国土",
+   "pinyin": "guó tǔ",
+   "pos": "n",
+   "en": "country's territory; national land",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "槽",
+   "pinyin": "cáo",
+   "pos": "g",
+   "en": "trough; manger; groove; channel; (Tw) (computing) hard drive",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "相遇",
+   "pinyin": "xiāng yù",
+   "pos": "v,vn",
+   "en": "to meet; to encounter; to come across",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "但愿",
+   "pinyin": "dàn yuàn",
+   "pos": "v",
+   "en": "if only (sth were possible); I wish (that)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "温馨",
+   "pinyin": "wēn xīn",
+   "pos": "a,an",
+   "en": "comfort; soft and fragrant; warm",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "视觉",
+   "pinyin": "shì jué",
+   "pos": "n",
+   "en": "sight; vision; visual",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "封面",
+   "pinyin": "fēng miàn",
+   "pos": "n",
+   "en": "cover (of a publication)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "香水",
+   "pinyin": "xiāng shuǐ",
+   "pos": "n",
+   "en": "perfume; cologne",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "多余",
+   "pinyin": "duō yú",
+   "pos": "a",
+   "en": "superfluous; unnecessary; surplus",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "货物",
+   "pinyin": "huò wù",
+   "pos": "n",
+   "en": "goods; commodity; merchandise",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "奥运会",
+   "pinyin": "ào yùn huì",
+   "pos": "n",
+   "en": "abbr. for 奥林匹克运动会; Olympic Games; the Olympics",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "训",
+   "pinyin": "xùn",
+   "pos": "v,g",
+   "en": "to teach; to train; to admonish; instruction (from superiors); teachings; rule",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "设定",
+   "pinyin": "shè dìng",
+   "pos": "v,vn",
+   "en": "to set; to set up; to install; setting; preferences",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "奔",
+   "pinyin": "bēn",
+   "pos": "v",
+   "en": "to hurry; to rush; to run quickly; to elope",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "凑",
+   "pinyin": "còu",
+   "pos": "v",
+   "en": "to gather together, pool or collect; to happen by chance; to move close to; to exploit an opportunity",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "截",
+   "pinyin": "jié",
+   "pos": "v,q",
+   "en": "to cut off (a length); to stop; to intercept; section; chunk; length",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "生死",
+   "pinyin": "shēng sǐ",
+   "pos": "n,v",
+   "en": "life or death",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "入侵",
+   "pinyin": "rù qīn",
+   "pos": "v,vn",
+   "en": "to invade",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "狂欢",
+   "pinyin": "kuáng huān",
+   "pos": "v,vn",
+   "en": "party; carousal; hilarity; merriment; whoopee; to carouse",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.14": [
+  {
+   "hanzi": "乃",
+   "pinyin": "nǎi",
+   "pos": "v,c",
+   "en": "to be; thus; so; therefore; then; only; thereupon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "撕",
+   "pinyin": "sī",
+   "pos": "v",
+   "en": "to tear",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "笨蛋",
+   "pinyin": "bèn dàn",
+   "pos": "n",
+   "en": "fool; idiot",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "语气",
+   "pinyin": "yǔ qì",
+   "pos": "n",
+   "en": "tone; manner of speaking; mood",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "极度",
+   "pinyin": "jí dù",
+   "pos": "d",
+   "en": "extremely",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "思路",
+   "pinyin": "sī lù",
+   "pos": "n",
+   "en": "line of thought; way of thinking",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "念头",
+   "pinyin": "niàn tou",
+   "pos": "n",
+   "en": "thought; idea; intention",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "每当",
+   "pinyin": "měi dāng",
+   "pos": "p",
+   "en": "whenever; every time",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "皇后",
+   "pinyin": "huáng hòu",
+   "pos": "n",
+   "en": "empress; imperial consort",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "首批",
+   "pinyin": "shǒu pī",
+   "pos": "",
+   "en": "first batch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "虚",
+   "pinyin": "xū",
+   "pos": "a,d,g",
+   "en": "emptiness; void; abstract theory or guiding principles; empty or unoccupied; diffident or timid; false; humble or modest; (of health) weak; virtual; in vain",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "壳",
+   "pinyin": "qiào",
+   "pos": "g,n",
+   "en": "shell; carapace; crust (earth's crust etc); also pr. [ké]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "罪犯",
+   "pinyin": "zuì fàn",
+   "pos": "n",
+   "en": "criminal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "煎",
+   "pinyin": "jiān",
+   "pos": "v,vn",
+   "en": "to pan fry; to sauté",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "继",
+   "pinyin": "jì",
+   "pos": "g",
+   "en": "to continue; to follow after; to go on with; to succeed; to inherit; then; afterwards",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "疫苗",
+   "pinyin": "yì miáo",
+   "pos": "n",
+   "en": "vaccine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "删",
+   "pinyin": "shān",
+   "pos": "v",
+   "en": "to delete",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "身子",
+   "pinyin": "shēn zi",
+   "pos": "n",
+   "en": "body; pregnancy; health",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "邪",
+   "pinyin": "xié",
+   "pos": "a,g,y",
+   "en": "demonic; iniquitous; nefarious; evil; unhealthy influences that cause disease (Chinese medicine); (coll.) strange; abnormal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "军官",
+   "pinyin": "jūn guān",
+   "pos": "n",
+   "en": "officer (military)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "海岸",
+   "pinyin": "hǎi àn",
+   "pos": "n",
+   "en": "coastal; seacoast",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "工会",
+   "pinyin": "gōng huì",
+   "pos": "n",
+   "en": "labor union; trade union",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "精英",
+   "pinyin": "jīng yīng",
+   "pos": "n",
+   "en": "cream; elite; essence; quintessence",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "外婆",
+   "pinyin": "wài pó",
+   "pos": "n",
+   "en": "(coll.) mother's mother; maternal grandmother",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "席",
+   "pinyin": "xí",
+   "pos": "qt,g",
+   "en": "woven mat; seat; banquet; place in a democratic assembly; classifier for banquets, conversations etc",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.15": [
+  {
+   "hanzi": "揭晓",
+   "pinyin": "jiē xiǎo",
+   "pos": "v,vn",
+   "en": "to announce publicly; to publish; to make known; to disclose",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "永不",
+   "pinyin": "yǒng bù",
+   "pos": "d",
+   "en": "never; will never",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "安心",
+   "pinyin": "ān xīn",
+   "pos": "a,ad",
+   "en": "at ease; to feel relieved; to set one's mind at rest; to keep one's mind on sth",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "坏事",
+   "pinyin": "huài shì",
+   "pos": "n",
+   "en": "bad thing; misdeed; to ruin things",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "缩",
+   "pinyin": "suō",
+   "pos": "v",
+   "en": "to withdraw; to pull back; to contract; to shrink; to reduce; abbreviation; also pr. [sù]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "婚纱",
+   "pinyin": "hūn shā",
+   "pos": "n",
+   "en": "wedding dress",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "困惑",
+   "pinyin": "kùn huò",
+   "pos": "a,an",
+   "en": "bewildered; perplexed; confused; difficult problem; perplexity",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "焦虑",
+   "pinyin": "jiāo lǜ",
+   "pos": "a,an",
+   "en": "anxious; worried; apprehensive",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "盛大",
+   "pinyin": "shèng dà",
+   "pos": "b,a",
+   "en": "grand; majestic; magnificent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "平民",
+   "pinyin": "píng mín",
+   "pos": "n",
+   "en": "ordinary people; commoner; civilian",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "天赋",
+   "pinyin": "tiān fù",
+   "pos": "n,v",
+   "en": "gift; innate skill",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "疗法",
+   "pinyin": "liáo fǎ",
+   "pos": "n",
+   "en": "therapy; treatment",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "故",
+   "pinyin": "gù",
+   "pos": "c,g,n",
+   "en": "happening; instance; reason; cause; intentional; former; old; friend; therefore; hence; (of people) to die, dead",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "无力",
+   "pinyin": "wú lì",
+   "pos": "v",
+   "en": "powerless; lacking strength",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "驾车",
+   "pinyin": "jià chē",
+   "pos": "v",
+   "en": "to drive a vehicle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "顺着",
+   "pinyin": "shùn zhe",
+   "pos": "p",
+   "en": "to follow; following; along",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "扬",
+   "pinyin": "yáng",
+   "pos": "g,v",
+   "en": "to raise; to hoist; the action of tossing or winnowing; scattering (in the wind); to flutter; to propagate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "欢呼",
+   "pinyin": "huān hū",
+   "pos": "v,vn",
+   "en": "to cheer for; to acclaim",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "阳性",
+   "pinyin": "yáng xìng",
+   "pos": "n",
+   "en": "positive; masculine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "壮",
+   "pinyin": "zhuàng",
+   "pos": "v,a,b",
+   "en": "to strengthen; strong; robust",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "辞",
+   "pinyin": "cí",
+   "pos": "v,g",
+   "en": "to resign; to dismiss; to decline; to take leave; ballad (archaic poetic genre); variant of 词",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "预定",
+   "pinyin": "yù dìng",
+   "pos": "v,vn",
+   "en": "to schedule in advance",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "审",
+   "pinyin": "shěn",
+   "pos": "v,vn",
+   "en": "to examine; to investigate; carefully; to try (in court)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "倒数",
+   "pinyin": "dào shǔ",
+   "pos": "v,vn",
+   "en": "to count backwards (from 10 down to 0); to count down; from the bottom (lines on a page); from the back (rows of seats)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "屋顶",
+   "pinyin": "wū dǐng",
+   "pos": "n",
+   "en": "roof",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.16": [
+  {
+   "hanzi": "说道",
+   "pinyin": "shuō dào",
+   "pos": "v",
+   "en": "to state; to say (the quoted words)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "指引",
+   "pinyin": "zhǐ yǐn",
+   "pos": "v,vn",
+   "en": "to guide; to show; to point (the way); directions; guidance; guidelines",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "公积金",
+   "pinyin": "gōng jī jīn",
+   "pos": "",
+   "en": "official reserves; accumulated fund",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "罩",
+   "pinyin": "zhào",
+   "pos": "v",
+   "en": "cover; fish trap (basket); shade",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "新生",
+   "pinyin": "xīn shēng",
+   "pos": "n,nr,v",
+   "en": "new; newborn; emerging; nascent; rebirth; regeneration; new life; new student",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "爵士",
+   "pinyin": "jué shì",
+   "pos": "n",
+   "en": "knight; Sir; (loanword) jazz",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "留意",
+   "pinyin": "liú yì",
+   "pos": "v,vn",
+   "en": "to be mindful; to pay attention to; to take note of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "棉花",
+   "pinyin": "mián hua",
+   "pos": "n",
+   "en": "cotton",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "勾",
+   "pinyin": "gōu",
+   "pos": "v",
+   "en": "to attract; to arouse; to tick; to strike out; to delineate; to collude; variant of 钩, hook",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "出局",
+   "pinyin": "chū jú",
+   "pos": "v",
+   "en": "(of a batter) to be put out (in baseball); to be dismissed (in cricket); (of a player or team) to be eliminated from a competition; (fig.) to be weeded out; to get the chop (in a competitive environment)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "吉他",
+   "pinyin": "jí tā",
+   "pos": "n",
+   "en": "guitar (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "癌",
+   "pinyin": "ái",
+   "pos": "n",
+   "en": "cancer; carcinoma; also pr. [yán]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "证人",
+   "pinyin": "zhèng rén",
+   "pos": "n",
+   "en": "witness",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "大地",
+   "pinyin": "dà dì",
+   "pos": "n",
+   "en": "earth; mother earth",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "砖",
+   "pinyin": "zhuān",
+   "pos": "n",
+   "en": "brick",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "清新",
+   "pinyin": "qīng xīn",
+   "pos": "a,an",
+   "en": "fresh and clean",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "征",
+   "pinyin": "zhēng",
+   "pos": "v,nr",
+   "en": "journey; trip; expedition; to go on long campaign; to attack",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "注入",
+   "pinyin": "zhù rù",
+   "pos": "v",
+   "en": "to pour into; to empty into",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "坦克",
+   "pinyin": "tǎn kè",
+   "pos": "n",
+   "en": "tank (military vehicle) (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "自称",
+   "pinyin": "zì chēng",
+   "pos": "v",
+   "en": "to call oneself; to claim to be; to profess; to claim a title",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "被捕",
+   "pinyin": "bèi bǔ",
+   "pos": "v,vn",
+   "en": "to be arrested; under arrest",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "哭泣",
+   "pinyin": "kū qì",
+   "pos": "v,vn",
+   "en": "to weep",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "筹码",
+   "pinyin": "chóu mǎ",
+   "pos": "n",
+   "en": "bargaining chip; gaming chip; casino token",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "水晶",
+   "pinyin": "shuǐ jīng",
+   "pos": "n",
+   "en": "crystal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "瞄准",
+   "pinyin": "miáo zhǔn",
+   "pos": "v,vn",
+   "en": "to take aim at; to target",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.17": [
+  {
+   "hanzi": "脑海",
+   "pinyin": "nǎo hǎi",
+   "pos": "n",
+   "en": "the mind; the brain",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "双重",
+   "pinyin": "shuāng chóng",
+   "pos": "b,d",
+   "en": "double",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "有助于",
+   "pinyin": "yǒu zhù yú",
+   "pos": "v",
+   "en": "to contribute to; to promote",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "捅",
+   "pinyin": "tǒng",
+   "pos": "v",
+   "en": "to stab; to poke; to prod; to nudge; to disclose",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "标签",
+   "pinyin": "biāo qiān",
+   "pos": "n",
+   "en": "label; tag; (computing) tab (GUI element)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "艾滋病",
+   "pinyin": "ài zī bìng",
+   "pos": "n",
+   "en": "AIDS (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "陷阱",
+   "pinyin": "xiàn jǐng",
+   "pos": "n",
+   "en": "pitfall; snare; trap",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "用力",
+   "pinyin": "yòng lì",
+   "pos": "ad,a,v",
+   "en": "to exert oneself physically",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "胎",
+   "pinyin": "tāi",
+   "pos": "g,qv",
+   "en": "fetus; classifier for litters (of puppies etc); padding (in clothing or bedding); womb carrying a fetus; (fig.) origin; source; (loanword) tire",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "来电",
+   "pinyin": "lái diàn",
+   "pos": "v,n",
+   "en": "incoming telephone call (or telegram); to phone in; to send in a telegram; to have an instant attraction to sb; (of electricity, after an outage) to come back",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "筒",
+   "pinyin": "tǒng",
+   "pos": "g,q",
+   "en": "tube; cylinder; to encase in sth cylindrical (such as hands in sleeves etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "组建",
+   "pinyin": "zǔ jiàn",
+   "pos": "v,vn",
+   "en": "to organize; to set up; to establish",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "遗忘",
+   "pinyin": "yí wàng",
+   "pos": "v",
+   "en": "to forget; to cease to think about (sb or sth) anymore",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "同伴",
+   "pinyin": "tóng bàn",
+   "pos": "n",
+   "en": "companion; comrade; fellow",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "积",
+   "pinyin": "jī",
+   "pos": "v",
+   "en": "to amass; to accumulate; to store; measured quantity (such as area of volume); product (the result of multiplication); to integrate (math.); to solve (or integrate) an ordinary differential equation (math.); old; long-standing",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "不已",
+   "pinyin": "bù yǐ",
+   "pos": "v",
+   "en": "endlessly; incessantly",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "及其",
+   "pinyin": "jí qí",
+   "pos": "cc",
+   "en": "(conjunction linking two nouns) and its ...; and their ...; and his ...; and her ...",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "可疑",
+   "pinyin": "kě yí",
+   "pos": "a",
+   "en": "suspicious; dubious",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "丫头",
+   "pinyin": "yā tou",
+   "pos": "n",
+   "en": "girl; servant girl; (used deprecatingly, but sometimes also as a term of endearment)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "搅",
+   "pinyin": "jiǎo",
+   "pos": "v",
+   "en": "to disturb; to annoy; to mix; to stir",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "赐",
+   "pinyin": "cì",
+   "pos": "v,vn",
+   "en": "to confer; to bestow; to grant; Taiwan pr. [sì]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "星座",
+   "pinyin": "xīng zuò",
+   "pos": "n",
+   "en": "constellation; astrological sign",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "工地",
+   "pinyin": "gōng dì",
+   "pos": "n",
+   "en": "construction site",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "糖尿病",
+   "pinyin": "táng niào bìng",
+   "pos": "n",
+   "en": "diabetes; diabetes mellitus",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "主演",
+   "pinyin": "zhǔ yǎn",
+   "pos": "",
+   "en": "to act the leading role (in a movie or a play); to star; lead actor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.18": [
+  {
+   "hanzi": "同步",
+   "pinyin": "tóng bù",
+   "pos": "v,vn,b",
+   "en": "synchronous; to synchronize; to keep step with",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "团伙",
+   "pinyin": "tuán huǒ",
+   "pos": "n",
+   "en": "(criminal) gang; gang member; accomplice; crony",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "共识",
+   "pinyin": "gòng shí",
+   "pos": "n",
+   "en": "common understanding; consensus",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抵押",
+   "pinyin": "dǐ yā",
+   "pos": "vn,v",
+   "en": "to provide (an asset) as security for a loan; to put up collateral",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "伪装",
+   "pinyin": "wěi zhuāng",
+   "pos": "v,n,vn",
+   "en": "to pretend to be (asleep etc); to disguise oneself as; pretense; disguise; (military) to camouflage; camouflage",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "曲线",
+   "pinyin": "qū xiàn",
+   "pos": "n",
+   "en": "curve; curved line; indirect; in a roundabout way",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "喘",
+   "pinyin": "chuǎn",
+   "pos": "v",
+   "en": "to gasp; to pant; asthma",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "独家",
+   "pinyin": "dú jiā",
+   "pos": "d,b",
+   "en": "exclusive",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "陷",
+   "pinyin": "xiàn",
+   "pos": "v",
+   "en": "pitfall; trap; to get stuck; to sink; to cave in; to frame (false charge); to capture (a city in battle); to fall (to the enemy); defect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "废话",
+   "pinyin": "fèi huà",
+   "pos": "n",
+   "en": "nonsense; rubbish; superfluous words; You don't say!; No kidding! (gently sarcastic)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "激光",
+   "pinyin": "jī guāng",
+   "pos": "n",
+   "en": "laser",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抖",
+   "pinyin": "dǒu",
+   "pos": "v",
+   "en": "to tremble; to shake out; to reveal; to make it in the world",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "损",
+   "pinyin": "sǔn",
+   "pos": "g,vn",
+   "en": "to decrease; to lose; to damage; to harm; (coll.) to ridicule; to deride; (coll.) caustic; sarcastic; nasty; mean; one of the 64 hexagrams of the Book of Changes: ䷨",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "时空",
+   "pinyin": "shí kōng",
+   "pos": "n",
+   "en": "time and place; world of a particular locale and era; (physics) space-time",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "霜",
+   "pinyin": "shuāng",
+   "pos": "n",
+   "en": "frost; white powder or cream spread over a surface; frosting; (skin) cream",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "销量",
+   "pinyin": "xiāo liàng",
+   "pos": "n",
+   "en": "sales volume",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "八卦",
+   "pinyin": "bā guà",
+   "pos": "n",
+   "en": "the eight divinatory trigrams of the Book of Changes 易经; gossip; gossipy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "辣椒",
+   "pinyin": "là jiāo",
+   "pos": "n",
+   "en": "hot pepper; chili",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "无敌",
+   "pinyin": "wú dí",
+   "pos": "v,vn",
+   "en": "unequalled; without rival; a paragon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "运转",
+   "pinyin": "yùn zhuǎn",
+   "pos": "v,vn",
+   "en": "to work; to operate; to revolve; to turn around",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "手枪",
+   "pinyin": "shǒu qiāng",
+   "pos": "n",
+   "en": "pistol",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "感恩",
+   "pinyin": "gǎn ēn",
+   "pos": "v",
+   "en": "to be grateful",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "火炬",
+   "pinyin": "huǒ jù",
+   "pos": "n",
+   "en": "(flaming) torch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "友情",
+   "pinyin": "yǒu qíng",
+   "pos": "n",
+   "en": "friendly feelings; friendship",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "发布会",
+   "pinyin": "fā bù huì",
+   "pos": "n",
+   "en": "news conference; briefing",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.19": [
+  {
+   "hanzi": "梦幻",
+   "pinyin": "mèng huàn",
+   "pos": "n",
+   "en": "dream; illusion; reverie",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "鲜血",
+   "pinyin": "xiān xuè",
+   "pos": "n",
+   "en": "blood",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "争吵",
+   "pinyin": "zhēng chǎo",
+   "pos": "v,vn",
+   "en": "to quarrel; dispute",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "与众不同",
+   "pinyin": "yǔ zhòng bù tóng",
+   "pos": "v",
+   "en": "to stand out from the masses (idiom)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "地毯",
+   "pinyin": "dì tǎn",
+   "pos": "n",
+   "en": "carpet; rug",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "深夜",
+   "pinyin": "shēn yè",
+   "pos": "t",
+   "en": "very late at night",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "透过",
+   "pinyin": "tòu guò",
+   "pos": "v",
+   "en": "to pass through; to penetrate; by means of; via",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "甜美",
+   "pinyin": "tián měi",
+   "pos": "a,an",
+   "en": "sweet; pleasant; happy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "受害人",
+   "pinyin": "shòu hài rén",
+   "pos": "n",
+   "en": "victim",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "乐园",
+   "pinyin": "lè yuán",
+   "pos": "n",
+   "en": "paradise",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "吓人",
+   "pinyin": "xià rén",
+   "pos": "a,v",
+   "en": "to scare; scary; frightening",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "海滩",
+   "pinyin": "hǎi tān",
+   "pos": "n",
+   "en": "beach",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "面部",
+   "pinyin": "miàn bù",
+   "pos": "n",
+   "en": "face (body part)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "丢失",
+   "pinyin": "diū shī",
+   "pos": "v,vn",
+   "en": "to lose; to misplace",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "召集",
+   "pinyin": "zhào jí",
+   "pos": "v",
+   "en": "to convene; to gather",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "骚扰",
+   "pinyin": "sāo rǎo",
+   "pos": "v",
+   "en": "to disturb; to cause a commotion; to harass",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "花样",
+   "pinyin": "huā yàng",
+   "pos": "n",
+   "en": "pattern; way of doing sth; trick; ruse; fancy-style (as in 花样滑冰 figure skating)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "亲手",
+   "pinyin": "qīn shǒu",
+   "pos": "d",
+   "en": "personally; with one's own hands",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "激活",
+   "pinyin": "jī huó",
+   "pos": "v",
+   "en": "to activate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上诉",
+   "pinyin": "shàng sù",
+   "pos": "v,vn",
+   "en": "to appeal (a judicial case); appeal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "未经",
+   "pinyin": "wèi jīng",
+   "pos": "d",
+   "en": "not having undergone; without (having gone though a certain process)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "环球",
+   "pinyin": "huán qiú",
+   "pos": "n,nz",
+   "en": "around the world; worldwide",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "突发",
+   "pinyin": "tū fā",
+   "pos": "vn,v",
+   "en": "to occur suddenly",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "轰",
+   "pinyin": "hōng",
+   "pos": "v,o",
+   "en": "explosion; bang; boom; rumble; to attack; to shoo away; to expel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "无情",
+   "pinyin": "wú qíng",
+   "pos": "a,ad",
+   "en": "pitiless; ruthless; merciless; heartless",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.20": [
+  {
+   "hanzi": "为人",
+   "pinyin": "wèi rén",
+   "pos": "n,v",
+   "en": "for sb; for others' interest",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "开场",
+   "pinyin": "kāi chǎng",
+   "pos": "v,vn",
+   "en": "to begin; to open; to start; beginning of an event",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "邀",
+   "pinyin": "yāo",
+   "pos": "v,vn",
+   "en": "to invite; to request; to intercept; to solicit; to seek",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "防护",
+   "pinyin": "fáng hù",
+   "pos": "vn,v",
+   "en": "to defend; to protect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "坚信",
+   "pinyin": "jiān xìn",
+   "pos": "v,vn",
+   "en": "to believe firmly; without any doubt",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "寻常",
+   "pinyin": "xún cháng",
+   "pos": "a",
+   "en": "usual; common; ordinary",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "项链",
+   "pinyin": "xiàng liàn",
+   "pos": "n",
+   "en": "necklace",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一早",
+   "pinyin": "yī zǎo",
+   "pos": "t",
+   "en": "early in the morning; at dawn",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "许可证",
+   "pinyin": "xǔ kě zhèng",
+   "pos": "n",
+   "en": "license; authorization; permit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "扮",
+   "pinyin": "bàn",
+   "pos": "v",
+   "en": "to disguise oneself as; to dress up; to play (a role); to put on (an expression)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "恶意",
+   "pinyin": "è yì",
+   "pos": "d,n",
+   "en": "malice; evil intention",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "听话",
+   "pinyin": "tīng huà",
+   "pos": "a",
+   "en": "to do what one is told; obedient",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "盼",
+   "pinyin": "pàn",
+   "pos": "v",
+   "en": "to hope for; to long for; to expect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上司",
+   "pinyin": "shàng si",
+   "pos": "n",
+   "en": "boss; superior",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "荣幸",
+   "pinyin": "róng xìng",
+   "pos": "a,an",
+   "en": "honored (to have the privilege of ...)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "高贵",
+   "pinyin": "gāo guì",
+   "pos": "a,nr,an",
+   "en": "grandeur; noble",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蜂蜜",
+   "pinyin": "fēng mì",
+   "pos": "n",
+   "en": "honey",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "缓慢",
+   "pinyin": "huǎn màn",
+   "pos": "a,ad",
+   "en": "slow",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "创伤",
+   "pinyin": "chuāng shāng",
+   "pos": "n",
+   "en": "wound; injury; trauma",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "行走",
+   "pinyin": "xíng zǒu",
+   "pos": "v,vn",
+   "en": "to walk",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "说谎",
+   "pinyin": "shuō huǎng",
+   "pos": "v",
+   "en": "to lie; to tell an untruth",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "回想",
+   "pinyin": "huí xiǎng",
+   "pos": "v,vn",
+   "en": "to recall; to recollect; to think back",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "祭",
+   "pinyin": "jì",
+   "pos": "v,vn",
+   "en": "to offer a sacrifice to (gods or ancestors); memorial ceremony; (in classical novels) to recite an incantation to activate a magic weapon; (lit. and fig.) to wield",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "警官",
+   "pinyin": "jǐng guān",
+   "pos": "n",
+   "en": "constable; police officer",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "幕后",
+   "pinyin": "mù hòu",
+   "pos": "s",
+   "en": "behind the scenes",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.21": [
+  {
+   "hanzi": "倒下",
+   "pinyin": "dǎo xià",
+   "pos": "v",
+   "en": "to collapse; to topple over",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "极为",
+   "pinyin": "jí wéi",
+   "pos": "d",
+   "en": "extremely; exceedingly",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "糖果",
+   "pinyin": "táng guǒ",
+   "pos": "n",
+   "en": "candy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "发掘",
+   "pinyin": "fā jué",
+   "pos": "v,vn",
+   "en": "to excavate; to explore; (fig.) to unearth; to tap into",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "液体",
+   "pinyin": "yè tǐ",
+   "pos": "n",
+   "en": "liquid",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "占用",
+   "pinyin": "zhàn yòng",
+   "pos": "v",
+   "en": "to occupy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "炖",
+   "pinyin": "dùn",
+   "pos": "v",
+   "en": "to stew",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "肝脏",
+   "pinyin": "gān zàng",
+   "pos": "n",
+   "en": "liver",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "谜",
+   "pinyin": "mí",
+   "pos": "n,g",
+   "en": "riddle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "充",
+   "pinyin": "chōng",
+   "pos": "v",
+   "en": "sufficient; full; to fill; to serve as; to act as; to act falsely as; to pose as",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "瞒",
+   "pinyin": "mán",
+   "pos": "v",
+   "en": "to conceal from; to keep (sb) in the dark",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "公车",
+   "pinyin": "gōng chē",
+   "pos": "n",
+   "en": "bus; abbr. for 公共汽车; car belonging to an organization and used by its members (government car, police car, company car etc); abbr. for 公务用车",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "宽容",
+   "pinyin": "kuān róng",
+   "pos": "v,vn,a",
+   "en": "lenient; tolerant; indulgent; charitable; to forgive",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "美人",
+   "pinyin": "měi rén",
+   "pos": "n",
+   "en": "beauty; belle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "香烟",
+   "pinyin": "xiāng yān",
+   "pos": "n",
+   "en": "cigarette; smoke from burning incense",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "强行",
+   "pinyin": "qiáng xíng",
+   "pos": "d",
+   "en": "to do sth by force; Taiwan pr. [qiǎng xíng]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剧院",
+   "pinyin": "jù yuàn",
+   "pos": "n",
+   "en": "theater",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "手脚",
+   "pinyin": "shǒu jiǎo",
+   "pos": "n",
+   "en": "hand and foot; movement of limbs; action; trick; step in a procedure",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "有机",
+   "pinyin": "yǒu jī",
+   "pos": "b,d",
+   "en": "organic",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "普通人",
+   "pinyin": "pǔ tōng rén",
+   "pos": "n",
+   "en": "ordinary person; private citizen; people; the person in the street",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "响起",
+   "pinyin": "xiǎng qǐ",
+   "pos": "v",
+   "en": "(of a sound) to come forth; (of a sound source) to ring out; to sound; to go off",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "朝着",
+   "pinyin": "cháo zhe",
+   "pos": "p",
+   "en": "towards",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "社交",
+   "pinyin": "shè jiāo",
+   "pos": "n",
+   "en": "interaction; social contact",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "浴室",
+   "pinyin": "yù shì",
+   "pos": "n",
+   "en": "bathroom (room used for bathing)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "通往",
+   "pinyin": "tōng wǎng",
+   "pos": "v",
+   "en": "to lead to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.22": [
+  {
+   "hanzi": "后者",
+   "pinyin": "hòu zhě",
+   "pos": "r",
+   "en": "the latter",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "尽头",
+   "pinyin": "jìn tóu",
+   "pos": "f",
+   "en": "end; extremity; limit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剩余",
+   "pinyin": "shèng yú",
+   "pos": "vn,v",
+   "en": "remainder; surplus",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "放过",
+   "pinyin": "fàng guò",
+   "pos": "v",
+   "en": "to let off; to let slip by; to let sb get away with sth",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "润",
+   "pinyin": "rùn",
+   "pos": "v,a,an",
+   "en": "moist; glossy; sleek; to moisten; to lubricate; to embellish; to enhance; profit; remuneration; (neologism c. 2021) (slang) (loanword from \"run\") to emigrate (in order to flee adverse conditions)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "效力",
+   "pinyin": "xiào lì",
+   "pos": "n,v",
+   "en": "effectiveness; positive effect; to serve (in some capacity)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "除此之外",
+   "pinyin": "chú cǐ zhī wài",
+   "pos": "l,c",
+   "en": "apart from this; in addition to this",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "侵略",
+   "pinyin": "qīn lüè",
+   "pos": "v,vn",
+   "en": "to invade; invasion",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "腹部",
+   "pinyin": "fù bù",
+   "pos": "n",
+   "en": "abdomen; belly; flank",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "宣称",
+   "pinyin": "xuān chēng",
+   "pos": "v",
+   "en": "to assert; to claim",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "别说",
+   "pinyin": "bié shuō",
+   "pos": "",
+   "en": "to say nothing of; not to mention; let alone",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "施工",
+   "pinyin": "shī gōng",
+   "pos": "v,vn",
+   "en": "construction; to carry out construction or large-scale repairs",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "激素",
+   "pinyin": "jī sù",
+   "pos": "n",
+   "en": "hormone",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "破裂",
+   "pinyin": "pò liè",
+   "pos": "v,vn",
+   "en": "to burst; to rupture; (of a relationship etc) to break down",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "体制",
+   "pinyin": "tǐ zhì",
+   "pos": "n",
+   "en": "system; organization",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "废物",
+   "pinyin": "fèi wù",
+   "pos": "n",
+   "en": "rubbish; waste material; useless person",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "关节",
+   "pinyin": "guān jié",
+   "pos": "n",
+   "en": "joint (physiology); key point; critical phase",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "海盗",
+   "pinyin": "hǎi dào",
+   "pos": "n",
+   "en": "pirate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "导师",
+   "pinyin": "dǎo shī",
+   "pos": "n",
+   "en": "tutor; teacher; academic advisor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "与否",
+   "pinyin": "yǔ fǒu",
+   "pos": "u",
+   "en": "whether or not (at the end of a phrase)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "传闻",
+   "pinyin": "chuán wén",
+   "pos": "n",
+   "en": "rumor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "简称",
+   "pinyin": "jiǎn chēng",
+   "pos": "v,n",
+   "en": "to be abbreviated to; abbreviation; short form",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "发泄",
+   "pinyin": "fā xiè",
+   "pos": "v",
+   "en": "to give vent to (one's feelings)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "失控",
+   "pinyin": "shī kòng",
+   "pos": "v,vn",
+   "en": "to go out of control",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "删除",
+   "pinyin": "shān chú",
+   "pos": "v",
+   "en": "to delete; to cancel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.23": [
+  {
+   "hanzi": "枕头",
+   "pinyin": "zhěn tou",
+   "pos": "n",
+   "en": "pillow",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "来回",
+   "pinyin": "lái huí",
+   "pos": "v,n,d",
+   "en": "to make a round trip; return journey; back and forth; to and fro; repeatedly",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "终结",
+   "pinyin": "zhōng jié",
+   "pos": "v,vn",
+   "en": "end; conclusion; to come to an end; to terminate (sth)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "车厢",
+   "pinyin": "chē xiāng",
+   "pos": "n",
+   "en": "carriage",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "力度",
+   "pinyin": "lì dù",
+   "pos": "n",
+   "en": "strength; vigor; efforts; (music) dynamics",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "目的地",
+   "pinyin": "mù dì dì",
+   "pos": "n",
+   "en": "destination (location)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "烧烤",
+   "pinyin": "shāo kǎo",
+   "pos": "vn,v",
+   "en": "barbecue; to roast",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "纠缠",
+   "pinyin": "jiū chán",
+   "pos": "v,vn",
+   "en": "to be in a tangle; to nag",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "备用",
+   "pinyin": "bèi yòng",
+   "pos": "vn,v",
+   "en": "reserve; spare; alternate; backup",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剧情",
+   "pinyin": "jù qíng",
+   "pos": "n",
+   "en": "story line; plot; drama (genre)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "才华",
+   "pinyin": "cái huá",
+   "pos": "n",
+   "en": "talent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "自行",
+   "pinyin": "zì xíng",
+   "pos": "d,b",
+   "en": "voluntary; autonomous; by oneself; self-",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "孕妇",
+   "pinyin": "yùn fù",
+   "pos": "n",
+   "en": "pregnant woman",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "水面",
+   "pinyin": "shuǐ miàn",
+   "pos": "n",
+   "en": "water surface",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "栏",
+   "pinyin": "lán",
+   "pos": "n",
+   "en": "fence; railing; hurdle; column or box (of text or other data)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "传染",
+   "pinyin": "chuán rǎn",
+   "pos": "v,vn",
+   "en": "to infect; contagious",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "怀着",
+   "pinyin": "huái zhe",
+   "pos": "v",
+   "en": "Be with",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "腔",
+   "pinyin": "qiāng",
+   "pos": "g,q",
+   "en": "(bound form) cavity; tune; accent (in one's speech); (old) (classifier for carcasses of slaughtered livestock)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "切断",
+   "pinyin": "qiē duàn",
+   "pos": "v",
+   "en": "to cut off; to sever",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "复合",
+   "pinyin": "fù hé",
+   "pos": "v,vn",
+   "en": "complex; compound; composite; hybrid; to compound; to combine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "下场",
+   "pinyin": "xià chǎng",
+   "pos": "n,v",
+   "en": "to leave (the stage, an exam room, the playing field etc); to take part in some activity; to take an examination (in the imperial examination system)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "匹配",
+   "pinyin": "pǐ pèi",
+   "pos": "v,vn",
+   "en": "to mate or marry; to match; matching; compatible",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "傲",
+   "pinyin": "ào",
+   "pos": "g,a,ad",
+   "en": "proud; arrogant; to despise; unyielding; to defy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "介意",
+   "pinyin": "jiè yì",
+   "pos": "v",
+   "en": "to care about; to take offense; to mind",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "编号",
+   "pinyin": "biān hào",
+   "pos": "n,v",
+   "en": "to number; numbering; serial number",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.24": [
+  {
+   "hanzi": "一体",
+   "pinyin": "yī tǐ",
+   "pos": "n",
+   "en": "an integral whole; all concerned; everybody",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "求助",
+   "pinyin": "qiú zhù",
+   "pos": "v,vn",
+   "en": "to request help; to appeal (for help)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "原地",
+   "pinyin": "yuán dì",
+   "pos": "n",
+   "en": "(in) the original place; the place where one currently is; place of origin; local (product)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "辩",
+   "pinyin": "biàn",
+   "pos": "g",
+   "en": "to dispute; to debate; to argue; to discuss",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "巧合",
+   "pinyin": "qiǎo hé",
+   "pos": "v,vn",
+   "en": "coincidence; coincidental; to coincide",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "克隆",
+   "pinyin": "kè lóng",
+   "pos": "v,vn",
+   "en": "clone (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "裹",
+   "pinyin": "guǒ",
+   "pos": "v",
+   "en": "to wrap around; bundle; parcel; package; to press into service; to pressgang; to make off with (sth)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "皱",
+   "pinyin": "zhòu",
+   "pos": "v,n",
+   "en": "to wrinkle; wrinkled; to crease",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "豹",
+   "pinyin": "bào",
+   "pos": "n,g",
+   "en": "leopard; panther",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "进度",
+   "pinyin": "jìn dù",
+   "pos": "n",
+   "en": "rate of progress",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "直至",
+   "pinyin": "zhí zhì",
+   "pos": "v",
+   "en": "lasting until; up till (the present)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "柔软",
+   "pinyin": "róu ruǎn",
+   "pos": "a,an",
+   "en": "soft",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "何处",
+   "pinyin": "hé chù",
+   "pos": "r",
+   "en": "whence; where",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "头号",
+   "pinyin": "tóu hào",
+   "pos": "b",
+   "en": "first rate; top rank; number one",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "王国",
+   "pinyin": "wáng guó",
+   "pos": "n,nr",
+   "en": "kingdom; realm",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "墨",
+   "pinyin": "mò",
+   "pos": "n,b",
+   "en": "ink stick; China ink; corporal punishment consisting of tattooing characters on the victim's forehead",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "丢掉",
+   "pinyin": "diū diào",
+   "pos": "v",
+   "en": "to lose; to throw away; to discard; to cast away",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "赴",
+   "pinyin": "fù",
+   "pos": "v",
+   "en": "to go; to visit (e.g. another country); to attend (a banquet etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "下令",
+   "pinyin": "xià lìng",
+   "pos": "v",
+   "en": "to give an order; to command",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "直觉",
+   "pinyin": "zhí jué",
+   "pos": "n",
+   "en": "intuition",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "诊所",
+   "pinyin": "zhěn suǒ",
+   "pos": "n",
+   "en": "clinic",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "前线",
+   "pinyin": "qián xiàn",
+   "pos": "s",
+   "en": "front line; military front; workface; cutting edge",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "运营",
+   "pinyin": "yùn yíng",
+   "pos": "vn,v",
+   "en": "to be in operation; to do business; (of train, bus etc) to be in service; operation; service",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "亲近",
+   "pinyin": "qīn jìn",
+   "pos": "v,a",
+   "en": "intimate; to get close to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "卡片",
+   "pinyin": "kǎ piàn",
+   "pos": "n",
+   "en": "card",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.25": [
+  {
+   "hanzi": "延",
+   "pinyin": "yán",
+   "pos": "g,b",
+   "en": "to prolong; to extend; to delay",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "缓",
+   "pinyin": "huǎn",
+   "pos": "v,a,ad",
+   "en": "slow; unhurried; sluggish; gradual; not tense; relaxed; to postpone; to defer; to stall; to stave off; to revive; to recuperate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "社会主义",
+   "pinyin": "shè huì zhǔ yì",
+   "pos": "n",
+   "en": "socialism",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "胎儿",
+   "pinyin": "tāi ér",
+   "pos": "n",
+   "en": "unborn child; fetus; embryo",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "宣言",
+   "pinyin": "xuān yán",
+   "pos": "n",
+   "en": "declaration; manifesto",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "心目",
+   "pinyin": "xīn mù",
+   "pos": "n",
+   "en": "mind",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "滑雪",
+   "pinyin": "huá xuě",
+   "pos": "vn,v",
+   "en": "to ski; skiing",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "瘾",
+   "pinyin": "yǐn",
+   "pos": "n,g",
+   "en": "addiction; craving",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "窒息",
+   "pinyin": "zhì xī",
+   "pos": "v,vn",
+   "en": "to choke; to stifle; to suffocate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "负面",
+   "pinyin": "fù miàn",
+   "pos": "b",
+   "en": "negative; the negative side",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "漆",
+   "pinyin": "qī",
+   "pos": "n,v",
+   "en": "paint; lacquer; to paint (furniture, walls etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "熏",
+   "pinyin": "xūn",
+   "pos": "v",
+   "en": "to smoke; to fumigate; to assail the nostrils; to perfume",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "永久",
+   "pinyin": "yǒng jiǔ",
+   "pos": "b,d,nz",
+   "en": "everlasting; perpetual; lasting; forever; permanent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一瞬间",
+   "pinyin": "yī shùn jiān",
+   "pos": "t,m",
+   "en": "split second",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "伸手",
+   "pinyin": "shēn shǒu",
+   "pos": "v",
+   "en": "to reach out with one's hand; to hold out a hand; (fig.) to beg; to get involved; to meddle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "扭曲",
+   "pinyin": "niǔ qū",
+   "pos": "v,vn",
+   "en": "to twist; to warp; to distort",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "人情",
+   "pinyin": "rén qíng",
+   "pos": "n",
+   "en": "human emotions; social relationship; friendship; favor; a good turn",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "民办",
+   "pinyin": "mín bàn",
+   "pos": "",
+   "en": "run by the local people; privately operated",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "编剧",
+   "pinyin": "biān jù",
+   "pos": "n,v",
+   "en": "to write a play; scenario; dramatist; screenwriter",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "痒",
+   "pinyin": "yǎng",
+   "pos": "a",
+   "en": "to itch; to tickle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "处方",
+   "pinyin": "chǔ fāng",
+   "pos": "n,v",
+   "en": "medical prescription; to write out a prescription; (fig.) recommendation; advice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "碰上",
+   "pinyin": "pèng shàng",
+   "pos": "v",
+   "en": "to run into; to come upon; to meet",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "安定",
+   "pinyin": "ān dìng",
+   "pos": "a,an,v",
+   "en": "stable; calm; settled; to stabilize; Valium; diazepam",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "默契",
+   "pinyin": "mò qì",
+   "pos": "a,an",
+   "en": "tacit understanding; mutual understanding; rapport; connected at a deep level with each other; (of team members) well coordinated; tight",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "续",
+   "pinyin": "xù",
+   "pos": "v",
+   "en": "to continue; to replenish",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.26": [
+  {
+   "hanzi": "礼服",
+   "pinyin": "lǐ fú",
+   "pos": "n",
+   "en": "ceremonial robe; formal attire (dinner suit, evening gown etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "叠",
+   "pinyin": "dié",
+   "pos": "v,q",
+   "en": "to fold; to fold over in layers; to furl; to layer; to pile up; to repeat; to duplicate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一线",
+   "pinyin": "yī xiàn",
+   "pos": "n",
+   "en": "front line",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "耗",
+   "pinyin": "hào",
+   "pos": "v,g",
+   "en": "to waste; to spend; to consume; to squander; news; (coll.) to delay; to dilly-dally",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "漫",
+   "pinyin": "màn",
+   "pos": "v",
+   "en": "free; unrestrained; to inundate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "片段",
+   "pinyin": "piàn duàn",
+   "pos": "n",
+   "en": "fragment (of speech etc); extract (from book etc); episode (of story etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "躲避",
+   "pinyin": "duǒ bì",
+   "pos": "v",
+   "en": "to hide; to evade; to dodge; to take shelter; to avoid (difficulties)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "骗人",
+   "pinyin": "piàn rén",
+   "pos": "v",
+   "en": "to cheat sb; a scam",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "温泉",
+   "pinyin": "wēn quán",
+   "pos": "n",
+   "en": "hot spring; spa; onsen",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "目录",
+   "pinyin": "mù lù",
+   "pos": "n",
+   "en": "catalog; table of contents; directory (on computer hard drive); list; contents",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "追逐",
+   "pinyin": "zhuī zhú",
+   "pos": "v,vn",
+   "en": "to chase; to pursue vigorously",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "涌",
+   "pinyin": "yǒng",
+   "pos": "v",
+   "en": "to bubble up; to rush forth",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "归来",
+   "pinyin": "guī lái",
+   "pos": "v,vn",
+   "en": "to return; to come back",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上方",
+   "pinyin": "shàng fāng",
+   "pos": "f,b",
+   "en": "place above (it); upper part (of it)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "后退",
+   "pinyin": "hòu tuì",
+   "pos": "v",
+   "en": "to recoil; to draw back; to fall back; to retreat",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "争执",
+   "pinyin": "zhēng zhí",
+   "pos": "vn,v",
+   "en": "to dispute; to disagree; to argue opinionatedly; to wrangle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "卧",
+   "pinyin": "wò",
+   "pos": "v",
+   "en": "to lie; to crouch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剧组",
+   "pinyin": "jù zǔ",
+   "pos": "n",
+   "en": "cast and crew; performers and production team",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "集会",
+   "pinyin": "jí huì",
+   "pos": "vn,v",
+   "en": "to gather; assembly; meeting",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剥夺",
+   "pinyin": "bō duó",
+   "pos": "v,vn",
+   "en": "to deprive; to expropriate; to strip (sb of his property)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "橡胶",
+   "pinyin": "xiàng jiāo",
+   "pos": "n",
+   "en": "rubber; caoutchouc",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "指向",
+   "pinyin": "zhǐ xiàng",
+   "pos": "v,vn",
+   "en": "to point towards; aimed at; facing; the direction indicated",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "协定",
+   "pinyin": "xié dìng",
+   "pos": "n",
+   "en": "agreement; accord; to reach an agreement",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "私下",
+   "pinyin": "sī xià",
+   "pos": "d",
+   "en": "in private",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "水准",
+   "pinyin": "shuǐ zhǔn",
+   "pos": "n",
+   "en": "level (of achievement etc); standard; level (surveying)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.27": [
+  {
+   "hanzi": "柜台",
+   "pinyin": "guì tái",
+   "pos": "n",
+   "en": "sales counter; front desk; bar; (of markets, medicines etc) OTC (over-the-counter)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "物体",
+   "pinyin": "wù tǐ",
+   "pos": "n",
+   "en": "object; body; substance",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "职员",
+   "pinyin": "zhí yuán",
+   "pos": "n",
+   "en": "office worker; staff member",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "强劲",
+   "pinyin": "qiáng jìng",
+   "pos": "a,ad",
+   "en": "strong; powerful; robust",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "剥",
+   "pinyin": "bō",
+   "pos": "v",
+   "en": "to peel; to skin; to flay; to shuck",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "旅途",
+   "pinyin": "lǚ tú",
+   "pos": "n",
+   "en": "journey; trip",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "庆幸",
+   "pinyin": "qìng xìng",
+   "pos": "v,vn",
+   "en": "to rejoice; to be glad",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "享",
+   "pinyin": "xiǎng",
+   "pos": "g",
+   "en": "to enjoy; to benefit; to have the use of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "恐慌",
+   "pinyin": "kǒng huāng",
+   "pos": "an,a",
+   "en": "panic; panicky; panic-stricken",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "旺",
+   "pinyin": "wàng",
+   "pos": "a,ad",
+   "en": "prosperous; flourishing; (of flowers) blooming; (of fire) roaring",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "伤感",
+   "pinyin": "shāng gǎn",
+   "pos": "a,an",
+   "en": "sad; emotional; sentimental; pathos",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "轻微",
+   "pinyin": "qīng wēi",
+   "pos": "a,ad",
+   "en": "slight; light; trivial; to a small extent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "廉价",
+   "pinyin": "lián jià",
+   "pos": "a,ad",
+   "en": "cheaply-priced; low-cost",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一大早",
+   "pinyin": "yī dà zǎo",
+   "pos": "t",
+   "en": "at dawn; at first light; first thing in the morning",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "撞击",
+   "pinyin": "zhuàng jī",
+   "pos": "v,vn",
+   "en": "to strike; to hit; to ram",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "当真",
+   "pinyin": "dàng zhēn",
+   "pos": "d,v",
+   "en": "to take seriously; serious; No joking, really!",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "心爱",
+   "pinyin": "xīn ài",
+   "pos": "b",
+   "en": "beloved",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "体温",
+   "pinyin": "tǐ wēn",
+   "pos": "n",
+   "en": "(body) temperature",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "怪不得",
+   "pinyin": "guài bu de",
+   "pos": "d",
+   "en": "no wonder!; so that's why!",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "突击",
+   "pinyin": "tū jī",
+   "pos": "v,vn",
+   "en": "sudden and violent attack; assault; fig. rushed job; concentrated effort to finish a job quickly",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "棋",
+   "pinyin": "qí",
+   "pos": "n",
+   "en": "chess; chess-like game; a game of chess; chess piece",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "芝士",
+   "pinyin": "zhī shì",
+   "pos": "nr",
+   "en": "cheese (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "巨人",
+   "pinyin": "jù rén",
+   "pos": "n",
+   "en": "giant",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "设法",
+   "pinyin": "shè fǎ",
+   "pos": "v",
+   "en": "to try; to make an attempt; to think of a way (to accomplish sth)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "强硬",
+   "pinyin": "qiáng yìng",
+   "pos": "a",
+   "en": "tough; unyielding; hard-line",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.28": [
+  {
+   "hanzi": "心意",
+   "pinyin": "xīn yì",
+   "pos": "n",
+   "en": "intention; regard; kindly feelings",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "碳",
+   "pinyin": "tàn",
+   "pos": "n,g",
+   "en": "carbon (chemistry)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "有益",
+   "pinyin": "yǒu yì",
+   "pos": "a",
+   "en": "useful; beneficial; profitable",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "靴子",
+   "pinyin": "xuē zi",
+   "pos": "n",
+   "en": "boots",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "辅导",
+   "pinyin": "fǔ dǎo",
+   "pos": "v,vn",
+   "en": "to give guidance; to mentor; to counsel; to coach; to tutor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "会面",
+   "pinyin": "huì miàn",
+   "pos": "v,vn",
+   "en": "to meet with; meeting",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "失落",
+   "pinyin": "shī luò",
+   "pos": "v,vn,a",
+   "en": "to lose (sth); to drop (sth); to feel a sense of loss; frustrated; disappointment; loss",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "急需",
+   "pinyin": "jí xū",
+   "pos": "v,vn",
+   "en": "to urgently need; urgent need",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "建筑物",
+   "pinyin": "jiàn zhù wù",
+   "pos": "n",
+   "en": "building; structure; edifice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "解脱",
+   "pinyin": "jiě tuō",
+   "pos": "v,vn",
+   "en": "to untie; to free; to absolve of; to get free of; to extirpate oneself; (Buddhism) to free oneself of worldly worries",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "受益",
+   "pinyin": "shòu yì",
+   "pos": "v,vn",
+   "en": "to benefit from; profit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "小人",
+   "pinyin": "xiǎo rén",
+   "pos": "n",
+   "en": "person of low social status (old); I, me (used to refer humbly to oneself); nasty person; vile character",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "旅程",
+   "pinyin": "lǚ chéng",
+   "pos": "n",
+   "en": "journey; trip",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "享有",
+   "pinyin": "xiǎng yǒu",
+   "pos": "v",
+   "en": "to enjoy (rights, privileges etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "阻挡",
+   "pinyin": "zǔ dǎng",
+   "pos": "v",
+   "en": "to stop; to resist; to obstruct",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "仇恨",
+   "pinyin": "chóu hèn",
+   "pos": "n,vn,v",
+   "en": "to hate; hatred; enmity; hostility",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "后备",
+   "pinyin": "hòu bèi",
+   "pos": "b,n",
+   "en": "reserve; backup",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "凭借",
+   "pinyin": "píng jiè",
+   "pos": "p",
+   "en": "to rely on; to depend on; by means of; thanks to; sth that one relies on",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "浏览",
+   "pinyin": "liú lǎn",
+   "pos": "v,vn",
+   "en": "to skim over; to browse",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "手腕",
+   "pinyin": "shǒu wàn",
+   "pos": "n",
+   "en": "wrist; trickery; finesse; ability; skill",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "税收",
+   "pinyin": "shuì shōu",
+   "pos": "n",
+   "en": "taxation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "清单",
+   "pinyin": "qīng dān",
+   "pos": "n",
+   "en": "list of items",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "明智",
+   "pinyin": "míng zhì",
+   "pos": "a,an",
+   "en": "sensible; wise; judicious; sagacious",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "铅",
+   "pinyin": "qiān",
+   "pos": "n",
+   "en": "lead (chemistry)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "非凡",
+   "pinyin": "fēi fán",
+   "pos": "z",
+   "en": "out of the ordinary; unusually (good, talented etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.29": [
+  {
+   "hanzi": "诱人",
+   "pinyin": "yòu rén",
+   "pos": "a,v",
+   "en": "attractive; alluring; captivating",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "鹅",
+   "pinyin": "é",
+   "pos": "n",
+   "en": "goose",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "仇",
+   "pinyin": "chóu",
+   "pos": "n,g",
+   "en": "hatred; animosity; enmity; foe; enemy; to feel animosity toward (the wealthy, foreigners etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "冷漠",
+   "pinyin": "lěng mò",
+   "pos": "a,an",
+   "en": "cold and detached towards sb; lack of regard; indifference; neglect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "忘掉",
+   "pinyin": "wàng diào",
+   "pos": "v",
+   "en": "to forget",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "圈子",
+   "pinyin": "quān zi",
+   "pos": "n",
+   "en": "circle; ring; (social) circle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "天地",
+   "pinyin": "tiān dì",
+   "pos": "n",
+   "en": "heaven and earth; world; scope; field of activity",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "厌倦",
+   "pinyin": "yàn juàn",
+   "pos": "v,vn",
+   "en": "to be weary of; to be fed up with; to be bored with",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "饶",
+   "pinyin": "ráo",
+   "pos": "v",
+   "en": "rich; abundant; exuberant; to add for free; to throw in as bonus; to spare; to forgive; despite; although",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "手册",
+   "pinyin": "shǒu cè",
+   "pos": "n",
+   "en": "manual; handbook",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "进出",
+   "pinyin": "jìn chū",
+   "pos": "v,vn",
+   "en": "to enter or exit; to go through",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "服饰",
+   "pinyin": "fú shì",
+   "pos": "n",
+   "en": "apparel; clothing and personal adornment",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "垂",
+   "pinyin": "chuí",
+   "pos": "v",
+   "en": "to hang (down); droop; dangle; bend down; hand down; bequeath; nearly; almost; to approach",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "退役",
+   "pinyin": "tuì yì",
+   "pos": "v,vn",
+   "en": "(of military personnel or athletes) to retire; (of outdated equipment) to be decommissioned",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "肌肤",
+   "pinyin": "jī fū",
+   "pos": "n",
+   "en": "skin; flesh; fig. close physical relationship",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìng dān",
+   "pos": "n",
+   "en": "(purchase) order",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "远程",
+   "pinyin": "yuǎn chéng",
+   "pos": "b,d",
+   "en": "remote; long distance; long range",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抗生素",
+   "pinyin": "kàng shēng sù",
+   "pos": "n",
+   "en": "antibiotic",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "人事",
+   "pinyin": "rén shì",
+   "pos": "n",
+   "en": "personnel; human resources; human affairs; ways of the world; (euphemism) sexuality; the facts of life",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "当今",
+   "pinyin": "dāng jīn",
+   "pos": "t",
+   "en": "current; present; now; nowadays",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "出版社",
+   "pinyin": "chū bǎn shè",
+   "pos": "n",
+   "en": "publishing house",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "大气",
+   "pinyin": "dà qì",
+   "pos": "n",
+   "en": "atmosphere (surrounding the earth); imposing; impressive; stylish",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "查明",
+   "pinyin": "chá míng",
+   "pos": "v",
+   "en": "to investigate and find out; to ascertain",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一手",
+   "pinyin": "yī shǒu",
+   "pos": "d,n",
+   "en": "a skill; mastery of a trade; by oneself; without outside help",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "怪异",
+   "pinyin": "guài yì",
+   "pos": "a,an",
+   "en": "monstrous; strange; strange phenomenon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.30": [
+  {
+   "hanzi": "认证",
+   "pinyin": "rèn zhèng",
+   "pos": "vn,v",
+   "en": "to authenticate; to approve",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蜡烛",
+   "pinyin": "là zhú",
+   "pos": "n",
+   "en": "candle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "可悲",
+   "pinyin": "kě bēi",
+   "pos": "a",
+   "en": "lamentable",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "精神病",
+   "pinyin": "jīng shén bìng",
+   "pos": "n",
+   "en": "mental disorder; psychosis",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "从来不",
+   "pinyin": "cóng lái bù",
+   "pos": "d",
+   "en": "never",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "警车",
+   "pinyin": "jǐng chē",
+   "pos": "n",
+   "en": "police car",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "验",
+   "pinyin": "yàn",
+   "pos": "v",
+   "en": "to examine; to test; to check",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "炫耀",
+   "pinyin": "xuàn yào",
+   "pos": "v",
+   "en": "dazzling; to show off; to flaunt",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "人身",
+   "pinyin": "rén shēn",
+   "pos": "n",
+   "en": "person; personal; human body",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "一旁",
+   "pinyin": "yī páng",
+   "pos": "f,s",
+   "en": "aside; to the side of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "停电",
+   "pinyin": "tíng diàn",
+   "pos": "v,vn",
+   "en": "to have a power failure; power cut",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "后台",
+   "pinyin": "hòu tái",
+   "pos": "n",
+   "en": "backstage area; behind-the-scenes supporter; (computing) back-end; background",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "改编",
+   "pinyin": "gǎi biān",
+   "pos": "v,vn",
+   "en": "to adapt; to rearrange; to revise",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "低估",
+   "pinyin": "dī gū",
+   "pos": "v",
+   "en": "to underestimate; to underrate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "话语",
+   "pinyin": "huà yǔ",
+   "pos": "n",
+   "en": "words; speech; utterance; discourse",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上映",
+   "pinyin": "shàng yìng",
+   "pos": "v,vn",
+   "en": "to screen; to show (a movie)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "股市",
+   "pinyin": "gǔ shì",
+   "pos": "n",
+   "en": "stock market",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "主编",
+   "pinyin": "zhǔ biān",
+   "pos": "n,v",
+   "en": "editor in chief",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "至关重要",
+   "pinyin": "zhì guān zhòng yào",
+   "pos": "l",
+   "en": "extremely important; vital; crucial; essential",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "打倒",
+   "pinyin": "dǎ dǎo",
+   "pos": "v",
+   "en": "to overthrow; to knock down; Down with ... !",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "董事",
+   "pinyin": "dǒng shì",
+   "pos": "n",
+   "en": "board member",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "风情",
+   "pinyin": "fēng qíng",
+   "pos": "n",
+   "en": "mien; bearing; grace; amorous feelings; flirtatious expressions; local conditions and customs; wind force, direction etc",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "同类",
+   "pinyin": "tóng lèi",
+   "pos": "n",
+   "en": "similar; same type; alike",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "搜查",
+   "pinyin": "sōu chá",
+   "pos": "v,vn",
+   "en": "to search",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "核武器",
+   "pinyin": "hé wǔ qì",
+   "pos": "n",
+   "en": "nuclear weapon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.31": [
+  {
+   "hanzi": "身心",
+   "pinyin": "shēn xīn",
+   "pos": "n",
+   "en": "body and mind; mental and physical",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "腾",
+   "pinyin": "téng",
+   "pos": "v,o",
+   "en": "(bound form) to gallop; to prance; (bound form) to soar; to hover; to make room; to clear out; to vacate; (verb suffix indicating repeated action)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "铝",
+   "pinyin": "lǚ",
+   "pos": "n",
+   "en": "aluminum (chemistry)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "解救",
+   "pinyin": "jiě jiù",
+   "pos": "v,vn",
+   "en": "to rescue; to help out of difficulties; to save the situation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "妥",
+   "pinyin": "tuǒ",
+   "pos": "a,ad",
+   "en": "suitable; adequate; ready; settled",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "几率",
+   "pinyin": "jī lǜ",
+   "pos": "n",
+   "en": "probability; odds",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "嗓子",
+   "pinyin": "sǎng zi",
+   "pos": "n",
+   "en": "throat; voice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "全程",
+   "pinyin": "quán chéng",
+   "pos": "n",
+   "en": "the whole distance; from beginning to end",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "认知",
+   "pinyin": "rèn zhī",
+   "pos": "vn,v",
+   "en": "cognition; cognitive; understanding; perception; awareness; to be cognizant of; to recognize; to realize",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "代理人",
+   "pinyin": "dài lǐ rén",
+   "pos": "n",
+   "en": "agent",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "名声",
+   "pinyin": "míng shēng",
+   "pos": "n",
+   "en": "reputation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "巨星",
+   "pinyin": "jù xīng",
+   "pos": "n",
+   "en": "(astronomy) giant star; (fig.) superstar (of opera, basketball etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "丑闻",
+   "pinyin": "chǒu wén",
+   "pos": "n",
+   "en": "scandal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "卸",
+   "pinyin": "xiè",
+   "pos": "v",
+   "en": "to unload; to unhitch; to remove or strip; to get rid of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "潜艇",
+   "pinyin": "qián tǐng",
+   "pos": "n",
+   "en": "submarine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "以至于",
+   "pinyin": "yǐ zhì yú",
+   "pos": "c",
+   "en": "down to; up to; to the extent that...",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "业绩",
+   "pinyin": "yè jì",
+   "pos": "n",
+   "en": "achievement; accomplishment; (in more recent usage) performance (of a business, employee etc); results",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "氛围",
+   "pinyin": "fēn wéi",
+   "pos": "n",
+   "en": "ambience; atmosphere",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "求婚",
+   "pinyin": "qiú hūn",
+   "pos": "v,vn",
+   "en": "to propose marriage",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "指南",
+   "pinyin": "zhǐ nán",
+   "pos": "n",
+   "en": "to guide; guidebook",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "融",
+   "pinyin": "róng",
+   "pos": "v",
+   "en": "to melt; to thaw; to blend; to merge; to be in harmony",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "外星人",
+   "pinyin": "wài xīng rén",
+   "pos": "n",
+   "en": "space alien; extraterrestrial",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "裂缝",
+   "pinyin": "liè fèng",
+   "pos": "n",
+   "en": "crack; crevice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上空",
+   "pinyin": "shàng kōng",
+   "pos": "s,n",
+   "en": "overhead; in the sky",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "伤痕",
+   "pinyin": "shāng hén",
+   "pos": "n",
+   "en": "scar; bruise",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.32": [
+  {
+   "hanzi": "救护车",
+   "pinyin": "jiù hù chē",
+   "pos": "n",
+   "en": "ambulance",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "泄漏",
+   "pinyin": "xiè lòu",
+   "pos": "v,vn",
+   "en": "(of a liquid or gas) to leak; to divulge; to leak (information)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蜜蜂",
+   "pinyin": "mì fēng",
+   "pos": "n",
+   "en": "bee; honeybee",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "行使",
+   "pinyin": "xíng shǐ",
+   "pos": "v,vn",
+   "en": "to exercise (a right etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "早日",
+   "pinyin": "zǎo rì",
+   "pos": "d",
+   "en": "soon; at an early date; the early days; the past",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "动用",
+   "pinyin": "dòng yòng",
+   "pos": "v",
+   "en": "to utilize; to put sth to use",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "虚拟",
+   "pinyin": "xū nǐ",
+   "pos": "vn,v",
+   "en": "to imagine; to make up; fictitious; theoretical; hypothetical; (computing) to emulate; (computing) virtual",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "前所未有",
+   "pinyin": "qián suǒ wèi yǒu",
+   "pos": "v",
+   "en": "unprecedented",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "品位",
+   "pinyin": "pǐn wèi",
+   "pos": "n",
+   "en": "rank; grade; quality; (aesthetic) taste",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "少见",
+   "pinyin": "shǎo jiàn",
+   "pos": "a",
+   "en": "rare; seldom seen; (formal) it's a rare pleasure to see you",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "刻意",
+   "pinyin": "kè yì",
+   "pos": "d",
+   "en": "intentionally; deliberately; purposely; painstakingly; meticulously",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "淘",
+   "pinyin": "táo",
+   "pos": "v",
+   "en": "to wash; to clean out; to cleanse; to eliminate; to dredge",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "源头",
+   "pinyin": "yuán tóu",
+   "pos": "n",
+   "en": "source; fountainhead",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "察觉",
+   "pinyin": "chá jué",
+   "pos": "v,vn",
+   "en": "to sense; to perceive; to become aware of; to detect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "内阁",
+   "pinyin": "nèi gé",
+   "pos": "n",
+   "en": "(government) cabinet",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "迎",
+   "pinyin": "yíng",
+   "pos": "v",
+   "en": "to welcome; to meet; to forge ahead (esp. in the face of difficulties); to meet face to face",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "黑客",
+   "pinyin": "hēi kè",
+   "pos": "n",
+   "en": "hacker (computing) (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "付费",
+   "pinyin": "fù fèi",
+   "pos": "v,vn",
+   "en": "to pay; to cover the costs",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "俗",
+   "pinyin": "sú",
+   "pos": "a,ad,g",
+   "en": "custom; convention; popular; common; coarse; vulgar; secular",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "裁决",
+   "pinyin": "cái jué",
+   "pos": "vn,v",
+   "en": "ruling; adjudication",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "运送",
+   "pinyin": "yùn sòng",
+   "pos": "v,vn",
+   "en": "to transport; to carry",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "使者",
+   "pinyin": "shǐ zhě",
+   "pos": "n",
+   "en": "emissary; envoy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "决议",
+   "pinyin": "jué yì",
+   "pos": "n",
+   "en": "a resolution; to pass a resolution",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "期盼",
+   "pinyin": "qī pàn",
+   "pos": "v,vn",
+   "en": "to expect; to await",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "龟",
+   "pinyin": "guī",
+   "pos": "n,g",
+   "en": "tortoise; turtle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.33": [
+  {
+   "hanzi": "余",
+   "pinyin": "yú",
+   "pos": "m,g,Rg,v",
+   "en": "extra; surplus; remaining; remainder after division; (following numerical value) or more; in excess of (some number); residue (math.); after; I; me",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "过错",
+   "pinyin": "guò cuò",
+   "pos": "n",
+   "en": "mistake; fault; responsibility (for a fault)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "软弱",
+   "pinyin": "ruǎn ruò",
+   "pos": "a",
+   "en": "weak; feeble; flabby",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抑郁",
+   "pinyin": "yì yù",
+   "pos": "a",
+   "en": "depressed; despondent; gloomy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "装扮",
+   "pinyin": "zhuāng bàn",
+   "pos": "v,vn",
+   "en": "to decorate; to adorn; to dress up; to disguise oneself",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "良",
+   "pinyin": "liáng",
+   "pos": "g,d",
+   "en": "good; very; very much",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "结尾",
+   "pinyin": "jié wěi",
+   "pos": "n,v",
+   "en": "ending; coda; to wind up",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "长相",
+   "pinyin": "zhǎng xiàng",
+   "pos": "n",
+   "en": "appearance; looks; profile; countenance",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "帖子",
+   "pinyin": "tiě zi",
+   "pos": "",
+   "en": "card; invitation; message; (forum) post",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "钓鱼",
+   "pinyin": "diào yú",
+   "pos": "v,vn",
+   "en": "to fish (with line and hook); to dupe",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "嚼",
+   "pinyin": "jiáo",
+   "pos": "v",
+   "en": "to chew; also pr. [jué]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "牌照",
+   "pinyin": "pái zhào",
+   "pos": "n",
+   "en": "(business) license; vehicle license; car registration; license plate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "搜寻",
+   "pinyin": "sōu xún",
+   "pos": "v,vn",
+   "en": "to search; to look for",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "万能",
+   "pinyin": "wàn néng",
+   "pos": "b",
+   "en": "omnipotent; all-purpose; universal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "宠",
+   "pinyin": "chǒng",
+   "pos": "v,vn",
+   "en": "to love; to pamper; to spoil; to favor",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "重返",
+   "pinyin": "chóng fǎn",
+   "pos": "v",
+   "en": "to return to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "非得",
+   "pinyin": "fēi děi",
+   "pos": "d",
+   "en": "(followed by a verb phrase, then – optionally – 不可, or 不行 etc) must",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "过节",
+   "pinyin": "guò jié",
+   "pos": "v,vn",
+   "en": "to celebrate a festival; after the celebrations (i.e. once the festival is over)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "好感",
+   "pinyin": "hǎo gǎn",
+   "pos": "n",
+   "en": "good opinion; favorable impression",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "搜集",
+   "pinyin": "sōu jí",
+   "pos": "v,vn",
+   "en": "to gather; to collect",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "位子",
+   "pinyin": "wèi zi",
+   "pos": "n",
+   "en": "place; seat",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "演戏",
+   "pinyin": "yǎn xì",
+   "pos": "v",
+   "en": "to put on a play; to perform; fig. to pretend; to feign",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "零件",
+   "pinyin": "líng jiàn",
+   "pos": "n",
+   "en": "part; component",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "夺冠",
+   "pinyin": "duó guàn",
+   "pos": "v,vn",
+   "en": "to seize the crown; fig. to win a championship; to win gold medal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "自尊",
+   "pinyin": "zì zūn",
+   "pos": "v,vn",
+   "en": "self-respect; self-esteem; ego; pride",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.34": [
+  {
+   "hanzi": "雇佣",
+   "pinyin": "gù yōng",
+   "pos": "v,vn",
+   "en": "to employ; to hire",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "逮",
+   "pinyin": "dǎi",
+   "pos": "v",
+   "en": "(coll.) to catch; to seize",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上报",
+   "pinyin": "shàng bào",
+   "pos": "v",
+   "en": "to report to one's superiors; to appear in the news; to reply to a letter",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "低下",
+   "pinyin": "dī xià",
+   "pos": "a,an",
+   "en": "low status; lowly; to lower (one's head)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "迫使",
+   "pinyin": "pò shǐ",
+   "pos": "v",
+   "en": "to force; to compel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "阴性",
+   "pinyin": "yīn xìng",
+   "pos": "n",
+   "en": "negative; feminine",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "钙",
+   "pinyin": "gài",
+   "pos": "n",
+   "en": "calcium (chemistry)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "高尔夫球",
+   "pinyin": "gāo ěr fū qiú",
+   "pos": "n",
+   "en": "golf; golf ball",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "敷",
+   "pinyin": "fū",
+   "pos": "v",
+   "en": "to spread; to lay out; to apply (powder, ointment etc); sufficient (to cover); enough",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "俊",
+   "pinyin": "jùn",
+   "pos": "nr",
+   "en": "smart; eminent; handsome; talented",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "末日",
+   "pinyin": "mò rì",
+   "pos": "n",
+   "en": "last day; end; final days; doomsday",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "鄙视",
+   "pinyin": "bǐ shì",
+   "pos": "v,vn",
+   "en": "to despise; to disdain; to look down upon",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "纱",
+   "pinyin": "shā",
+   "pos": "n",
+   "en": "cotton yarn; muslin",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "头晕",
+   "pinyin": "tóu yūn",
+   "pos": "v",
+   "en": "dizzy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "阶级",
+   "pinyin": "jiē jí",
+   "pos": "n",
+   "en": "(social) class",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "中途",
+   "pinyin": "zhōng tú",
+   "pos": "d,s",
+   "en": "midway",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "映",
+   "pinyin": "yìng",
+   "pos": "v",
+   "en": "to reflect (light); to shine; to project (an image onto a screen etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "独一无二",
+   "pinyin": "dú yī wú èr",
+   "pos": "l",
+   "en": "unique and unmatched (idiom); unrivalled; nothing compares with it",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "经受",
+   "pinyin": "jīng shòu",
+   "pos": "v",
+   "en": "to undergo (hardship); to endure; to withstand",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "亮相",
+   "pinyin": "liàng xiàng",
+   "pos": "v",
+   "en": "to strike a pose (Chinese opera); (fig.) to make a public appearance; to come out in public (revealing one's true personality, opinions etc); (of a product) to appear on the market or at a trade show etc",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "懒得",
+   "pinyin": "lǎn dé",
+   "pos": "v",
+   "en": "not to feel like (doing sth); disinclined to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "少量",
+   "pinyin": "shǎo liàng",
+   "pos": "m",
+   "en": "a smidgen; a little bit; a few",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "捐献",
+   "pinyin": "juān xiàn",
+   "pos": "v,vn",
+   "en": "to donate; to contribute; donation; contribution",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "接手",
+   "pinyin": "jiē shǒu",
+   "pos": "v",
+   "en": "to take over (duties etc); catcher (baseball etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "即可",
+   "pinyin": "jí kě",
+   "pos": "v",
+   "en": "equivalent to 就可以; can then (do sth); can immediately (do sth); (do sth) and that will suffice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.35": [
+  {
+   "hanzi": "小品",
+   "pinyin": "xiǎo pǐn",
+   "pos": "n",
+   "en": "short, simple literary or artistic creation; essay; skit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "栽",
+   "pinyin": "zāi",
+   "pos": "v",
+   "en": "to plant; to grow; to insert; to erect (e.g. a bus stop sign); to impose sth on sb; to stumble; to fall down",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "线条",
+   "pinyin": "xiàn tiáo",
+   "pos": "n",
+   "en": "line (in drawing, calligraphy etc); the lines or contours of a three-dimensional object (hairstyle, clothing, car etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "取胜",
+   "pinyin": "qǔ shèng",
+   "pos": "v,vn",
+   "en": "to score a victory; to prevail over one's opponents",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "遗体",
+   "pinyin": "yí tǐ",
+   "pos": "n",
+   "en": "remains (of a dead person)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "入选",
+   "pinyin": "rù xuǎn",
+   "pos": "v,vn",
+   "en": "to be included among those selected for",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "震动",
+   "pinyin": "zhèn dòng",
+   "pos": "vn,v",
+   "en": "to shake; to vibrate; to strongly affect; shock; vibration",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "角逐",
+   "pinyin": "jué zhú",
+   "pos": "vn,v",
+   "en": "to tussle; to contend; to contest",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "特权",
+   "pinyin": "tè quán",
+   "pos": "n",
+   "en": "prerogative; privilege; privileged",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "可不是",
+   "pinyin": "kě bu shì",
+   "pos": "",
+   "en": "that's just the way it is; exactly!",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "口水",
+   "pinyin": "kǒu shuǐ",
+   "pos": "n",
+   "en": "saliva",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "巨额",
+   "pinyin": "jù é",
+   "pos": "b",
+   "en": "large sum (of money); a huge amount",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "热带",
+   "pinyin": "rè dài",
+   "pos": "n",
+   "en": "the tropics; tropical",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "发光",
+   "pinyin": "fā guāng",
+   "pos": "v,vn",
+   "en": "to emit light; to shine; to glow; to glisten; to be luminous",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "遮",
+   "pinyin": "zhē",
+   "pos": "v,vn",
+   "en": "to cover up (a shortcoming); to screen off; to hide; to conceal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "蘑菇",
+   "pinyin": "mó gu",
+   "pos": "n",
+   "en": "mushroom; to pester; to dawdle",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "飞往",
+   "pinyin": "fēi wǎng",
+   "pos": "v",
+   "en": "Go to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "时髦",
+   "pinyin": "shí máo",
+   "pos": "a",
+   "en": "in vogue; fashionable",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "急性",
+   "pinyin": "jí xìng",
+   "pos": "b,d",
+   "en": "acute",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "虽说",
+   "pinyin": "suī shuō",
+   "pos": "c",
+   "en": "though; although",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "风云",
+   "pinyin": "fēng yún",
+   "pos": "n",
+   "en": "weather; unstable situation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "显现",
+   "pinyin": "xiǎn xiàn",
+   "pos": "v,vn",
+   "en": "appearance; to appear",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "净化",
+   "pinyin": "jìng huà",
+   "pos": "v,vn",
+   "en": "to purify",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "雇员",
+   "pinyin": "gù yuán",
+   "pos": "n",
+   "en": "employee",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "演示",
+   "pinyin": "yǎn shì",
+   "pos": "v,vn",
+   "en": "to demonstrate; to show; presentation; demonstration",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.36": [
+  {
+   "hanzi": "马桶",
+   "pinyin": "mǎ tǒng",
+   "pos": "n",
+   "en": "chamber pot; wooden pan used as toilet; toilet bowl",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "步入",
+   "pinyin": "bù rù",
+   "pos": "v",
+   "en": "to step into; to enter",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "屠杀",
+   "pinyin": "tú shā",
+   "pos": "vn,v",
+   "en": "to massacre; to slaughter",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "致敬",
+   "pinyin": "zhì jìng",
+   "pos": "v",
+   "en": "to salute; to pay one's respects to; to pay tribute to; to pay homage to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "心声",
+   "pinyin": "xīn shēng",
+   "pos": "n",
+   "en": "thoughts; feelings; aspirations; heartfelt wishes; inner voice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "预见",
+   "pinyin": "yù jiàn",
+   "pos": "v,n,vn",
+   "en": "to foresee; to predict; to forecast; to envision; foresight; intuition; vision",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "支票",
+   "pinyin": "zhī piào",
+   "pos": "n",
+   "en": "check (bank); cheque",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "生前",
+   "pinyin": "shēng qián",
+   "pos": "t",
+   "en": "(of a deceased) during one's life; while living",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "下落",
+   "pinyin": "xià luò",
+   "pos": "n,v",
+   "en": "whereabouts; to drop; to fall",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "老人家",
+   "pinyin": "lǎo rén jiā",
+   "pos": "n",
+   "en": "polite term for old woman or man",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "坠",
+   "pinyin": "zhuì",
+   "pos": "v",
+   "en": "to fall; to drop; to weigh down",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "本性",
+   "pinyin": "běn xìng",
+   "pos": "n",
+   "en": "natural instincts; nature; inherent quality",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "相识",
+   "pinyin": "xiāng shí",
+   "pos": "v",
+   "en": "to get to know each other; acquaintance",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "不可避免",
+   "pinyin": "bù kě bì miǎn",
+   "pos": "v",
+   "en": "unavoidably",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "事宜",
+   "pinyin": "shì yí",
+   "pos": "n",
+   "en": "matters; arrangements",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "看重",
+   "pinyin": "kàn zhòng",
+   "pos": "v",
+   "en": "to regard as important; to value",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "囚犯",
+   "pinyin": "qiú fàn",
+   "pos": "n",
+   "en": "prisoner; convict",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "触摸",
+   "pinyin": "chù mō",
+   "pos": "v,vn",
+   "en": "to touch",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "好比",
+   "pinyin": "hǎo bǐ",
+   "pos": "v",
+   "en": "to be just like; can be compared to",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "起步",
+   "pinyin": "qǐ bù",
+   "pos": "v,vn",
+   "en": "to set out; to set in motion; the start (of some activity)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "余地",
+   "pinyin": "yú dì",
+   "pos": "n",
+   "en": "margin; leeway",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "修正",
+   "pinyin": "xiū zhèng",
+   "pos": "v,vn",
+   "en": "to revise; to amend",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "制品",
+   "pinyin": "zhì pǐn",
+   "pos": "n",
+   "en": "products; goods",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "好心",
+   "pinyin": "hǎo xīn",
+   "pos": "n,a",
+   "en": "kindness; good intentions",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "欺诈",
+   "pinyin": "qī zhà",
+   "pos": "vn,v",
+   "en": "to cheat",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.37": [
+  {
+   "hanzi": "狂热",
+   "pinyin": "kuáng rè",
+   "pos": "a,an",
+   "en": "zealotry; fanatical; feverish",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "硬币",
+   "pinyin": "yìng bì",
+   "pos": "n",
+   "en": "coin",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "未成年人",
+   "pinyin": "wèi chéng nián rén",
+   "pos": "n",
+   "en": "minor (i.e. person under 18)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "香味",
+   "pinyin": "xiāng wèi",
+   "pos": "n",
+   "en": "fragrance; bouquet; sweet smell",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "前任",
+   "pinyin": "qián rèn",
+   "pos": "b,n",
+   "en": "predecessor; ex-; former; ex (spouse etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "沙龙",
+   "pinyin": "shā lóng",
+   "pos": "n,nr",
+   "en": "salon (loanword)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "住处",
+   "pinyin": "zhù chù",
+   "pos": "n",
+   "en": "residence; dwelling",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "备受",
+   "pinyin": "bèi shòu",
+   "pos": "v",
+   "en": "to fully experience (good or bad)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "头顶",
+   "pinyin": "tóu dǐng",
+   "pos": "n,v",
+   "en": "top of the head",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "疏散",
+   "pinyin": "shū sàn",
+   "pos": "v,vn",
+   "en": "to scatter; to disperse; to evacuate; scattered; to relax",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "境内",
+   "pinyin": "jìng nèi",
+   "pos": "s",
+   "en": "within the borders; internal (to a country, province, city etc); domestic",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "成年",
+   "pinyin": "chéng nián",
+   "pos": "vn,n,b",
+   "en": "to grow to adulthood; fully grown; adult; the whole year",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "庆典",
+   "pinyin": "qìng diǎn",
+   "pos": "n",
+   "en": "celebration",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "造就",
+   "pinyin": "zào jiù",
+   "pos": "v",
+   "en": "to bring up; to train; to contribute to; achievements (usually of young people)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "隐形",
+   "pinyin": "yǐn xíng",
+   "pos": "b",
+   "en": "invisible",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "大局",
+   "pinyin": "dà jú",
+   "pos": "n",
+   "en": "overall situation; the big picture",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "人手",
+   "pinyin": "rén shǒu",
+   "pos": "n",
+   "en": "manpower; staff; human hand",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "暂",
+   "pinyin": "zàn",
+   "pos": "d",
+   "en": "temporary; Taiwan pr. [zhàn]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "不适",
+   "pinyin": "bù shì",
+   "pos": "a",
+   "en": "unwell; indisposed; out of sorts",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "滥用",
+   "pinyin": "làn yòng",
+   "pos": "v,vn",
+   "en": "to misuse; to abuse",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "愈合",
+   "pinyin": "yù hé",
+   "pos": "v,vn",
+   "en": "(of a wound) to heal",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "概率",
+   "pinyin": "gài lǜ",
+   "pos": "n",
+   "en": "probability (math.)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "草坪",
+   "pinyin": "cǎo píng",
+   "pos": "n",
+   "en": "lawn",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "营造",
+   "pinyin": "yíng zào",
+   "pos": "v",
+   "en": "to build (housing); to construct; to make",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "越过",
+   "pinyin": "yuè guò",
+   "pos": "v",
+   "en": "to cross over; to transcend; to cover distance; to overcome; to rise above",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.38": [
+  {
+   "hanzi": "稍后",
+   "pinyin": "shāo hòu",
+   "pos": "d,f",
+   "en": "in a little while; in a moment; later on",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "怀里",
+   "pinyin": "huái lǐ",
+   "pos": "s",
+   "en": "embrace; bosom",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "挠",
+   "pinyin": "náo",
+   "pos": "v",
+   "en": "to scratch; to thwart; to yield",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "落地",
+   "pinyin": "luò dì",
+   "pos": "v,vn",
+   "en": "to fall to the ground; to be set on the ground; to reach to the ground; to be born; (of a plane) to land",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "来访",
+   "pinyin": "lái fǎng",
+   "pos": "v,vn",
+   "en": "to pay a visit",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "穆斯林",
+   "pinyin": "mù sī lín",
+   "pos": "nz",
+   "en": "Muslim",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "稀",
+   "pinyin": "xī",
+   "pos": "a,g",
+   "en": "rare; uncommon; watery; sparse",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "乱七八糟",
+   "pinyin": "luàn qī bā zāo",
+   "pos": "l",
+   "en": "(idiom) chaotic; in disorder; muddled",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "外形",
+   "pinyin": "wài xíng",
+   "pos": "n",
+   "en": "figure; shape; external form; contour",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "贫穷",
+   "pinyin": "pín qióng",
+   "pos": "a,an",
+   "en": "poor; impoverished",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "肥胖",
+   "pinyin": "féi pàng",
+   "pos": "a,an",
+   "en": "fat; obese",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "判处",
+   "pinyin": "pàn chǔ",
+   "pos": "v",
+   "en": "to sentence; to condemn",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "变异",
+   "pinyin": "biàn yì",
+   "pos": "n,v",
+   "en": "variation",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "电线",
+   "pinyin": "diàn xiàn",
+   "pos": "n",
+   "en": "wire; power cord",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "招募",
+   "pinyin": "zhāo mù",
+   "pos": "v,vn",
+   "en": "to recruit; to enlist",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "称作",
+   "pinyin": "chēng zuò",
+   "pos": "v",
+   "en": "to be called; to be known as",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "预感",
+   "pinyin": "yù gǎn",
+   "pos": "n,v",
+   "en": "to have a premonition; premonition",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "引领",
+   "pinyin": "yǐn lǐng",
+   "pos": "",
+   "en": "to crane one's neck; to await eagerly; to lead; to show the way",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "开张",
+   "pinyin": "kāi zhāng",
+   "pos": "v,vn",
+   "en": "to open a business; first transaction of a business day",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "抗拒",
+   "pinyin": "kàng jù",
+   "pos": "v,vn",
+   "en": "to resist; to defy; to oppose",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "评判",
+   "pinyin": "píng pàn",
+   "pos": "v,vn",
+   "en": "to judge (a competition); to appraise",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "大片",
+   "pinyin": "dà piàn",
+   "pos": "n",
+   "en": "wide expanse; large area; vast stretch; extending widely; blockbuster movie",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "轰炸",
+   "pinyin": "hōng zhà",
+   "pos": "v,vn",
+   "en": "to bomb; to bombard",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "盏",
+   "pinyin": "zhǎn",
+   "pos": "q,g",
+   "en": "a small cup; classifier for lamps",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "融化",
+   "pinyin": "róng huà",
+   "pos": "v",
+   "en": "to melt; to thaw; to dissolve; to blend into; to combine; to fuse",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.39": [
+  {
+   "hanzi": "感性",
+   "pinyin": "gǎn xìng",
+   "pos": "n",
+   "en": "perception; perceptual; sensibility; sensitive; emotional; sentimental",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "流程",
+   "pinyin": "liú chéng",
+   "pos": "n",
+   "en": "course; stream; sequence of processes; work flow in manufacturing",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "探险",
+   "pinyin": "tàn xiǎn",
+   "pos": "vn,v",
+   "en": "to explore; to go on an expedition; adventure",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "在线",
+   "pinyin": "zài xiàn",
+   "pos": "vn,b",
+   "en": "online",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "完蛋",
+   "pinyin": "wán dàn",
+   "pos": "v",
+   "en": "(coll.) to be done for",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "河流",
+   "pinyin": "hé liú",
+   "pos": "n",
+   "en": "river",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "呼唤",
+   "pinyin": "hū huàn",
+   "pos": "v,vn",
+   "en": "to call out (a name etc); to shout",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "主力",
+   "pinyin": "zhǔ lì",
+   "pos": "n",
+   "en": "main force; main strength of an army",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "上述",
+   "pinyin": "shàng shù",
+   "pos": "b",
+   "en": "aforementioned; above-mentioned",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "顶尖",
+   "pinyin": "dǐng jiān",
+   "pos": "b,n",
+   "en": "peak; apex; world best; number one; finest (competitors); top (figures in a certain field)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "放置",
+   "pinyin": "fàng zhì",
+   "pos": "v,vn",
+   "en": "to put",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "选民",
+   "pinyin": "xuǎn mín",
+   "pos": "n",
+   "en": "voter; constituency; electorate",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "碰撞",
+   "pinyin": "pèng zhuàng",
+   "pos": "vn,v",
+   "en": "to collide; collision",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "入手",
+   "pinyin": "rù shǒu",
+   "pos": "v",
+   "en": "to begin (with ...) (typically used in a structure such as 从 + {noun} + 手: \"to begin with {noun}; to take {noun} as one's starting point\"); to receive; to obtain; to buy",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "录制",
+   "pinyin": "lù zhì",
+   "pos": "v,vn",
+   "en": "to record (video or audio)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "鲨鱼",
+   "pinyin": "shā yú",
+   "pos": "n",
+   "en": "shark",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "车间",
+   "pinyin": "chē jiān",
+   "pos": "n",
+   "en": "workshop",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "丰厚",
+   "pinyin": "fēng hòu",
+   "pos": "a",
+   "en": "generous; ample",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "口径",
+   "pinyin": "kǒu jìng",
+   "pos": "n",
+   "en": "bore; caliber; diameter; aperture; (fig.) stance (on an issue); version (of events); account; narrative; line",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "访谈",
+   "pinyin": "fǎng tán",
+   "pos": "vn,v",
+   "en": "to visit and discuss; to interview",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "通告",
+   "pinyin": "tōng gào",
+   "pos": "n,v",
+   "en": "to announce; to give notice; announcement",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "资本主义",
+   "pinyin": "zī běn zhǔ yì",
+   "pos": "n",
+   "en": "capitalism",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "削",
+   "pinyin": "xuē",
+   "pos": "v,vn",
+   "en": "to pare; to reduce; to remove; Taiwan pr. [xuè]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "奖杯",
+   "pinyin": "jiǎng bēi",
+   "pos": "n",
+   "en": "trophy cup",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "破碎",
+   "pinyin": "pò suì",
+   "pos": "a,v,vn",
+   "en": "to smash to pieces; to shatter",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ],
+ "7.40": [
+  {
+   "hanzi": "铲",
+   "pinyin": "chǎn",
+   "pos": "v",
+   "en": "to shovel; to remove; spade; shovel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "恐龙",
+   "pinyin": "kǒng lóng",
+   "pos": "n",
+   "en": "dinosaur; (old) (slang) ugly person",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "除去",
+   "pinyin": "chú qù",
+   "pos": "v",
+   "en": "to eliminate; to remove; except for; apart from",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "通宵",
+   "pinyin": "tōng xiāo",
+   "pos": "n",
+   "en": "all night; throughout the night",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "值钱",
+   "pinyin": "zhí qián",
+   "pos": "a",
+   "en": "valuable; costly; expensive",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "眉毛",
+   "pinyin": "méi mao",
+   "pos": "n",
+   "en": "eyebrow",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "理会",
+   "pinyin": "lǐ huì",
+   "pos": "v",
+   "en": "to understand; to pay attention to; to take notice of",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "南瓜",
+   "pinyin": "nán guā",
+   "pos": "n",
+   "en": "pumpkin",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "发热",
+   "pinyin": "fā rè",
+   "pos": "v,vn",
+   "en": "to have a high temperature; feverish; unable to think calmly; to emit heat",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "境地",
+   "pinyin": "jìng dì",
+   "pos": "n",
+   "en": "circumstances",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "逆",
+   "pinyin": "nì",
+   "pos": "g",
+   "en": "contrary; opposite; backwards; to go against; to oppose; to betray; to rebel",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "跨越",
+   "pinyin": "kuà yuè",
+   "pos": "v,vn",
+   "en": "to step across; step over",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "加重",
+   "pinyin": "jiā zhòng",
+   "pos": "v,vn",
+   "en": "to make heavier; to emphasize; (of an illness etc) to become more serious; to aggravate (a bad situation); to increase (a burden, punishment etc)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "信件",
+   "pinyin": "xìn jiàn",
+   "pos": "n",
+   "en": "letter (sent by mail)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "粪",
+   "pinyin": "fèn",
+   "pos": "n",
+   "en": "manure; dung",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "框",
+   "pinyin": "kuàng",
+   "pos": "g,v",
+   "en": "frame (e.g. door frame); casing; fig. framework; template; to circle (i.e. draw a circle around sth); to frame; to restrict; Taiwan pr. [kuāng]",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "惯",
+   "pinyin": "guàn",
+   "pos": "v",
+   "en": "accustomed to; used to; indulge; to spoil (a child)",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "纪念日",
+   "pinyin": "jì niàn rì",
+   "pos": "n",
+   "en": "day of commemoration; memorial day",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "侦察",
+   "pinyin": "zhēn chá",
+   "pos": "v,vn",
+   "en": "to investigate a crime; to scout; to reconnoiter; reconnaissance; detection; a scout",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "预告",
+   "pinyin": "yù gào",
+   "pos": "v",
+   "en": "to forecast; to predict; advance notice",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "禁区",
+   "pinyin": "jìn qū",
+   "pos": "n",
+   "en": "restricted area; forbidden region",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "身影",
+   "pinyin": "shēn yǐng",
+   "pos": "n",
+   "en": "silhouette; figure",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "晚间",
+   "pinyin": "wǎn jiān",
+   "pos": "t",
+   "en": "evening; night",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "黑白",
+   "pinyin": "hēi bái",
+   "pos": "b,n",
+   "en": "black and white; right and wrong; monochrome",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  },
+  {
+   "hanzi": "时段",
+   "pinyin": "shí duàn",
+   "pos": "n",
+   "en": "time interval; work shift; time slot; the twelve two-hour divisions of the day",
+   "type": "New Word",
+   "notes": "HSK 3.0 official 7–9"
+  }
+ ]
+}
