@@ -1,0 +1,606 @@
+{
+  "sents": [
+    [
+      "代言人一心宣告公司将坚守原来的价值观。",
+      "Người đại diện một lòng tuyên bố công ty sẽ kiên trì giữ hệ giá trị ban đầu."
+    ],
+    [
+      "这座城市的崛起已成为变革的产物。",
+      "Sự vươn lên của thành phố này đã trở thành sản vật của cuộc biến đổi."
+    ],
+    [
+      "富翁暗中为店铺添加了一块新招牌。",
+      "Người giàu ngầm thêm một biển hiệu mới cho cửa hàng."
+    ],
+    [
+      "乡下的葬礼举行得十分匆匆。",
+      "Lễ tang dưới quê được tổ chức hết sức vội vã."
+    ],
+    [
+      "核实之后，他终生都不会忘记那句诺言。",
+      "Sau khi xác minh, suốt đời anh không quên lời hứa ấy."
+    ],
+    [
+      "跑车在专栏里显得十分引人注目。",
+      "Xe thể thao trong chuyên mục trông hết sức nổi bật."
+    ],
+    [
+      "临近开演，她还在倾诉心中的心事。",
+      "Sắp tới giờ diễn, cô vẫn giãi bày mối lo trong lòng."
+    ],
+    [
+      "两人携手筹集资金，不容再有折扣。",
+      "Hai người chung tay huy động vốn, không cho phép thêm chiết khấu."
+    ],
+    [
+      "他出演这部戏，情愿卷入这场契约纠纷。",
+      "Anh đóng vai trong vở này, cam lòng bị cuốn vào tranh chấp khế ước."
+    ],
+    [
+      "猎人在车道旁听见一声火花爆裂。",
+      "Thợ săn bên làn xe nghe một tiếng tia lửa nổ."
+    ],
+    [
+      "前辈协助我们解读这份无线电资讯。",
+      "Bậc tiền bối giúp chúng tôi diễn giải tin tức vô tuyến này."
+    ],
+    [
+      "这绝不是为了丢脸，而是为了公益。",
+      "Đây không phải để mất mặt, mà vì lợi ích công."
+    ],
+    [
+      "没料到收视率会在后期忽然减弱。",
+      "Không lường tỷ lệ người xem lại đột ngột giảm ở giai đoạn sau."
+    ],
+    [
+      "大家在餐桌旁合影，都有同样的同感。",
+      "Mọi người chụp ảnh chung bên bàn ăn, đều cùng một cảm nhận."
+    ],
+    [
+      "营救队从水源出发，时间表安排得很紧。",
+      "Đội cứu hộ xuất phát từ nguồn nước, lịch trình xếp rất chặt."
+    ],
+    [
+      "总的来说，这项学业还有待进一步整合。",
+      "Nói chung, việc học này còn phải được tích hợp thêm."
+    ],
+    [
+      "过期的材料被存放在手头，用起来并不好说。",
+      "Tài liệu hết hạn được cất trong tầm tay, dùng lên chẳng dễ nói."
+    ],
+    [
+      "社团源于这次视角的改变，大家终于渡过了难关。",
+      "Đoàn thể bắt nguồn từ thay đổi góc nhìn lần này, mọi người cuối cùng đã vượt khó."
+    ],
+    [
+      "届时请把礼物送到寝室，手续必须高效。",
+      "Đến lúc đó xin đưa quà tới phòng ngủ, thủ tục phải hiệu quả cao."
+    ],
+    [
+      "医生确诊后，伤势并没有立刻复发。",
+      "Sau khi bác sĩ chẩn đoán xác định, thương thế không tái phát ngay."
+    ],
+    [
+      "成千上万的顾客前来料理这家店的礼品柜台。",
+      "Hàng nghìn hàng vạn khách đến sắp xếp quầy quà của cửa hàng này."
+    ],
+    [
+      "审核人员在会场里翻开抽屉，大吃一惊。",
+      "Nhân viên thẩm tra mở ngăn kéo trong hội trường và hết sức ngạc nhiên."
+    ],
+    [
+      "他们坦诚合作，却仍被卷入那场劫持。",
+      "Họ hợp tác thẳng thắn, nhưng vẫn bị cuốn vào vụ cướp ấy."
+    ],
+    [
+      "登山队在艰辛中攀上山顶，路程比预想更长。",
+      "Đội leo núi trong gian nan trèo lên đỉnh, quãng đường dài hơn dự kiến."
+    ],
+    [
+      "现任监护人必须照顾好自己的亲生孩子。",
+      "Người giám hộ đương nhiệm phải chăm sóc con ruột của mình."
+    ],
+    [
+      "孩子们在混凝土院子里匆忙玩耍。",
+      "Bọn trẻ vội vàng nô đùa trong sân bê tông."
+    ],
+    [
+      "倒计时结束，这件事情终于了结了。",
+      "Đếm ngược kết thúc, việc này cuối cùng cũng được khép lại."
+    ],
+    [
+      "请细心填写通行证，这是出入野外的秘诀。",
+      "Xin điền giấy thông hành thật tỷ mỉ, đó là bí quyết ra vào vùng hoang."
+    ],
+    [
+      "庙里的礼仪虽然平淡，却有一份深情。",
+      "Lễ nghi trong miếu dù nhạt nhưng vẫn có một tấm tình sâu."
+    ],
+    [
+      "初次破案并不管用，高压手段也该少用。",
+      "Phá án lần đầu chẳng có hiệu quả, cách cứng rắn cũng nên dùng ít lại."
+    ],
+    [
+      "新手在展出前简短解答了路人的提问。",
+      "Người mới trước giờ trưng bày giải đáp ngắn gọn câu hỏi của người qua đường."
+    ],
+    [
+      "电报揭示了同伙求救的标语。",
+      "Bức điện báo vạch ra khẩu hiệu cầu cứu của đồng bọn."
+    ],
+    [
+      "武力并不能激起真正的风尚。",
+      "Vũ lực không thể khơi dậy một phong trào đích thực."
+    ],
+    [
+      "纳税人必须依法纳税，这是古人也懂的道理。",
+      "Người nộp thuế phải nộp thuế theo luật, đó là lẽ người xưa cũng hiểu."
+    ],
+    [
+      "天鹅在金字塔附近闻名已久。",
+      "Thiên nga gần kim tự tháp đã nổi tiếng từ lâu."
+    ],
+    [
+      "恰恰相反，背面的说明更加微妙。",
+      "Ngược lại hoàn toàn, phần giải thích ở mặt sau còn tinh tế hơn."
+    ],
+    [
+      "显而易见，这项防卫工作不宜再拖。",
+      "Rõ như ban ngày, việc phòng vệ này không nên trì nữa."
+    ],
+    [
+      "看样子他患有焦虑，才不断向人表白。",
+      "Trông bộ anh đang mắc lo âu, nên mới cứ bày tỏ với người."
+    ],
+    [
+      "创始人提早来到实地，准备开始编排。",
+      "Người sáng lập đến thực địa sớm hơn, chuẩn bị bắt đầu sắp xếp."
+    ],
+    [
+      "只要忠于职责，就一定能胜任这份工作。",
+      "Chỉ cần trung thành với trách nhiệm, ắt đảm đương nổi công việc này."
+    ],
+    [
+      "请不要把善意的帮忙当成一种虚构。",
+      "Xin đừng coi giúp đỡ bằng thiện ý là một thứ hư cấu."
+    ],
+    [
+      "账号失效后，这则消息才被披露出来。",
+      "Sau khi tài khoản hết hiệu lực, tin này mới được công bố."
+    ],
+    [
+      "球队进场时，士气空前高涨。",
+      "Khi đội bóng vào sân, sĩ khí lên cao chưa từng có."
+    ],
+    [
+      "他看似不肯用餐，其实只是在克制。",
+      "Trông như anh không chịu dùng bữa, kỳ thực chỉ đang kìm nén."
+    ],
+    [
+      "她订婚之后，日子过得十分平和。",
+      "Sau khi đính hôn, cô sống những ngày hết sức ôn hòa."
+    ],
+    [
+      "雇主决定领养那个被遗弃的孩子。",
+      "Chủ thuê quyết định nhận nuôi đứa trẻ bị bỏ rơi."
+    ],
+    [
+      "真情被稍稍扶持，人品便显现出来。",
+      "Tình thật được hơi nâng đỡ, nhân phẩm liền hiện ra."
+    ],
+    [
+      "这部片子的票房寿命并不长，却仍有亮点。",
+      "Tuổi thọ phòng vé của phim này không dài, nhưng vẫn có điểm sáng."
+    ],
+    [
+      "不知不觉，火山的危险已经环绕全城。",
+      "Không hay không biết, nguy hiểm núi lửa đã bao quanh cả thành."
+    ],
+    [
+      "请尽早裁定这项奖项的归属。",
+      "Xin sớm phán quyết giải thưởng này thuộc về ai."
+    ],
+    [
+      "住户把家具摆放得十分整洁。",
+      "Hộ dân bày đồ đạc rất ngăn nắp."
+    ],
+    [
+      "试用之后，整间屋子还是一塌糊涂。",
+      "Sau khi dùng thử, cả nhà vẫn rối tinh."
+    ],
+    [
+      "来宾参观悬崖时，都觉得周到的指点很有用。",
+      "Khách mời thăm vách đá đều thấy chỉ bảo chu đáo rất có ích."
+    ],
+    [
+      "他不忍心眼看房屋倒塌，便极力抵挡。",
+      "Anh không nỡ nhìn nhà sập, bèn hết sức chống đỡ."
+    ],
+    [
+      "儒家并不把名气除外，只是更看重同等的修养。",
+      "Nho gia không loại danh tiếng ra ngoài, chỉ coi trọng hơn sự tu dưỡng ngang hàng."
+    ],
+    [
+      "点火之前，请先订购足够的饲料。",
+      "Trước khi châm lửa, xin hãy đặt mua đủ thức ăn chăn nuôi."
+    ],
+    [
+      "他毫不犹豫地直奔前台，全心全意要担当责任。",
+      "Anh không chút do dự lao thẳng tới quầy lễ tân, toàn tâm toàn ý muốn gánh vác trách nhiệm."
+    ],
+    [
+      "敬请留意，假冒产品最容易造成差错。",
+      "Xin vui lòng lưu ý, hàng giả mạo dễ gây sai sót nhất."
+    ],
+    [
+      "高雅的风采来源于长期的自我驱动。",
+      "Phong thái thanh nhã bắt nguồn từ sự tự thôi thúc lâu dài."
+    ],
+    [
+      "路面结冰后，方向盘变得十分棘手。",
+      "Mặt đường đóng băng, vô lăng trở nên hết sức gai góc."
+    ],
+    [
+      "巨头在露天会场宣读了一份简洁的声明。",
+      "Ông lớn đọc một tuyên bố ngắn gọn tại hội trường ngoài trời."
+    ],
+    [
+      "亲友在急诊室外守候，心里很没意思。",
+      "Họ hàng bạn bè chờ ngoài cấp cứu, trong lòng rất buồn chán."
+    ],
+    [
+      "莫非他已在城墙下掉转了头？",
+      "Chẳng lẽ anh đã quay đầu dưới tường thành?"
+    ],
+    [
+      "请在现行规定下申领执照，不要当众撇开责任。",
+      "Xin hãy xin cấp giấy phép theo quy định hiện hành, đừng quăng trách nhiệm trước mặt mọi người."
+    ],
+    [
+      "反过来想，这份伦理职权重如千钧。",
+      "Nghĩ ngược lại, chức quyền luân lý này nặng như nghìn cân."
+    ],
+    [
+      "财物从容转移之后，电信服务也恢复了。",
+      "Tài sản được chuyển điềm tĩnh xong, dịch vụ viễn thông cũng khôi phục."
+    ],
+    [
+      "份额密集的市场里，配件并不容易找。",
+      "Trong thị trường tỷ phần dày đặc, phụ kiện không dễ tìm."
+    ],
+    [
+      "领队赶往冰场，想看一场精彩的滑冰。",
+      "Trưởng đoàn vội tới sân băng, muốn xem một trận trượt băng hay."
+    ],
+    [
+      "大家庭并非一无所有，只是高血压让大家很担心。",
+      "Đại gia đình không phải không có gì, chỉ là tăng huyết áp khiến mọi người lo."
+    ],
+    [
+      "凭着斗志，前者终于走近了看台。",
+      "Nhờ ý chí chiến đấu, bên trước cuối cùng đã lại gần khán đài."
+    ],
+    [
+      "入境前夕，请把燃油和照明都准备好。",
+      "Đêm trước nhập cảnh, xin chuẩn bị sẵn nhiên liệu và chiếu sáng."
+    ],
+    [
+      "友善的邻居在电网抢修时送来了肥料。",
+      "Người hàng xóm thân thiện đưa phân bón lúc sửa lưới điện."
+    ],
+    [
+      "他在手术室里写下歉意，又悄悄捂住账单。",
+      "Anh viết lời xin lỗi trong phòng mổ, rồi lặng lẽ che hóa đơn."
+    ],
+    [
+      "趁着灯泡还亮，请把核桃壳剥开。",
+      "Nhân lúc bóng đèn còn sáng, xin hãy tách vỏ óc chó."
+    ],
+    [
+      "选项一旦增加，阻力也会全方位出现。",
+      "Hễ thêm lựa chọn, lực cản cũng xuất hiện toàn diện."
+    ],
+    [
+      "风筝的足迹还在，合唱声却已远去。",
+      "Dấu chân cánh diều còn đó, tiếng đồng ca đã xa."
+    ],
+    [
+      "无须退缩，先把错误认下来再编写方案。",
+      "Không cần chùn bước, hãy nhận lỗi rồi hãy biên soạn phương án."
+    ],
+    [
+      "建筑师坦率地说，这座海峡上的天线必须更换。",
+      "Kiến trúc sư nói thẳng, ăng-ten trên eo biển này phải thay."
+    ],
+    [
+      "烈士的故事让他情不自禁地热泪盈眶。",
+      "Câu chuyện liệt sĩ khiến anh không kìm được trào nước mắt."
+    ],
+    [
+      "收据就放在底层抽屉里，请不要自以为是地乱翻。",
+      "Biên lai để ở ngăn kéo tầng dưới, xin đừng tự cho mình đúng mà lục bừa."
+    ],
+    [
+      "匿名女婿忽然兴起学小提琴的念头。",
+      "Người con rể ẩn danh bỗng nảy ý học violin."
+    ],
+    [
+      "核对原型之后，转机终于出现了。",
+      "Sau khi đối chiếu nguyên mẫu, bước ngoặt cuối cùng cũng đến."
+    ],
+    [
+      "出人意料的是，他愿意掏钱搭乘这班车。",
+      "Ngoài dự liệu, anh chịu móc tiền đi chuyến xe này."
+    ],
+    [
+      "纪录片记录了这片海域的汗水与邮政史。",
+      "Phim tài liệu ghi lại mồ hôi và lịch sử bưu chính của vùng biển này."
+    ],
+    [
+      "离职前，请把围墙内的物资输送完毕。",
+      "Trước khi thôi việc, xin vận chuyển xong vật tư trong tường rào."
+    ],
+    [
+      "丝绸刚刚绽放一般的光泽，令人十分痴迷。",
+      "Lụa vừa bung một ánh óng như nở, khiến người ta hết sức si mê."
+    ],
+    [
+      "他的言行与无条件的承诺截然不同。",
+      "Lời nói việc làm của anh hoàn toàn khác với cam kết vô điều kiện."
+    ],
+    [
+      "就读期间，他老远就看见那只爪子。",
+      "Trong thời gian theo học, từ rất xa anh đã thấy cái vuốt ấy."
+    ],
+    [
+      "富豪的饭碗被扣押，要害却不在金钱。",
+      "Bát cơm của phú hào bị tạm giữ, nhưng chỗ hiểm chẳng ở tiền bạc."
+    ],
+    [
+      "仪表盘上的图表显示，主人公已经过关。",
+      "Biểu đồ trên đồng hồ đo cho thấy nhân vật chính đã qua ải."
+    ],
+    [
+      "别看扑克只是游戏，也能追溯一段风雨。",
+      "Đừng tưởng bài tây chỉ là trò chơi, cũng có thể truy về một đoạn gió mưa."
+    ],
+    [
+      "一举失利后，他在安稳的夜里忽然惊醒。",
+      "Sau một cú thất lợi, anh bỗng giật mình tỉnh trong đêm an ổn."
+    ],
+    [
+      "正宗的皇宫日后还会迎来更多游客。",
+      "Hoàng cung chính tông sau này còn đón thêm nhiều khách."
+    ],
+    [
+      "劳动力必须分担责任，才能抵御这次转型。",
+      "Lực lượng lao động phải chia sẻ trách nhiệm mới chống đỡ được lần chuyển đổi này."
+    ],
+    [
+      "公司对这项申请不予批准，令他转身离开。",
+      "Công ty không phê duyệt đơn này, khiến anh quay người bỏ đi."
+    ],
+    [
+      "下一代在蜜月里过得十分欢快。",
+      "Thế hệ sau sống tuần trăng mật hết sức vui vẻ."
+    ],
+    [
+      "警方发出通缉，字眼却写得十分谨慎。",
+      "Công an ra lệnh truy nã, nhưng cách dùng chữ rất thận trọng."
+    ],
+    [
+      "他历经危急之后，终于慢慢复原了。",
+      "Sau khi trải qua lúc nguy cấp, anh cuối cùng dần hồi phục."
+    ],
+    [
+      "厂家被指控受贿，态度却依旧坦然。",
+      "Xưởng bị tố nhận hối lộ, thái độ vẫn thản nhiên."
+    ],
+    [
+      "这部科幻作品的细节十分细腻，值得成为典范。",
+      "Chi tiết tác phẩm khoa học viễn tưởng này rất tinh tế, đáng làm gương."
+    ],
+    [
+      "互助才能划算，也能矫正从前的偏差。",
+      "Tương trợ mới hời, cũng nắn được lệch lạc ngày trước."
+    ],
+    [
+      "结识这位干部之后，我才辨别出事情的缺失。",
+      "Sau khi làm quen cán bộ này, tôi mới phân biệt được chỗ thiếu sót."
+    ],
+    [
+      "他不屑那种奢望，只想在冲刺中铭记往日。",
+      "Anh chẳng thèm kiểu kỳ vọng xa, chỉ muốn khắc ghi ngày trước trong nước rút."
+    ],
+    [
+      "半岛上的庄园号称有一种独特的归宿感。",
+      "Trang viên trên bán đảo tự xưng có một cảm giác nơi về rất riêng."
+    ],
+    [
+      "请勿在公共场所超速，更不要过早下结论。",
+      "Xin đừng vượt tốc độ nơi công cộng, càng đừng kết luận quá sớm."
+    ],
+    [
+      "运河在巅峰期曾被视作一张王牌。",
+      "Kênh đào ở đỉnh cao từng được coi là một át chủ bài."
+    ],
+    [
+      "复查之后，这些贵重胶囊被放置在停车位旁。",
+      "Sau khi kiểm tra lại, những viên nang quý được để cạnh chỗ đỗ xe."
+    ],
+    [
+      "教科书里的精髓，会让人自然而然地正视问题。",
+      "Tinh túy trong sách giáo khoa khiến người ta tự nhiên nhìn thẳng vấn đề."
+    ],
+    [
+      "渔船在水域上显得有些过剩，高低错落。",
+      "Tàu cá trên vùng nước có vẻ hơi thừa, cao thấp so le."
+    ],
+    [
+      "盟友决定投身这项重任，不再迎合任何人。",
+      "Đồng minh quyết dấn thân vào trọng trách này, không còn chiều ai nữa."
+    ],
+    [
+      "改动这项禁忌之后，进出口流程变得越发新奇。",
+      "Sau khi sửa điều kiêng kỵ này, quy trình xuất nhập khẩu càng thêm mới lạ."
+    ],
+    [
+      "他回首海面，陶醉于那份蓝图带来的错觉。",
+      "Anh ngoảnh nhìn mặt biển, đắm say trong ảo giác mà bản thiết kế mang lại."
+    ],
+    [
+      "首府审批了防治抑郁症的新方案。",
+      "Thủ phủ xét duyệt phương án mới phòng trị trầm cảm."
+    ],
+    [
+      "无缘站上领奖台，他依旧为这枚奖牌感到欣喜。",
+      "Không duyên bước lên bục, anh vẫn vui vì tấm huy chương này."
+    ],
+    [
+      "海啸来临前，声望并不是定论的全部。",
+      "Trước khi sóng thần tới, thanh vọng không phải toàn bộ kết luận."
+    ],
+    [
+      "问卷显示，大家更愿意呵护自己的自尊心。",
+      "Bảng hỏi cho thấy mọi người muốn chăm chút lòng tự trọng hơn."
+    ],
+    [
+      "请随时随地保持敬业，路子自然会打开。",
+      "Xin hãy tận tụy với nghề mọi lúc mọi nơi, đường lối tự sẽ mở."
+    ],
+    [
+      "牧场上的噪声并不显眼，却已开始磨损围栏。",
+      "Tiếng ồn trên bãi chăn không nổi bật, nhưng đã bắt đầu làm mòn hàng rào."
+    ],
+    [
+      "暑期余额有限，请顺手关掉多余的温室灯光。",
+      "Số dư kỳ hè có hạn, xin nhân tiện tắt đèn nhà kính thừa."
+    ],
+    [
+      "检察人员往返调查，只为把宠爱变成公正。",
+      "Cán bộ kiểm sát đi về điều tra, chỉ để biến sự cưng chiều thành công bằng."
+    ]
+  ],
+  "py": {
+    "代言人一心宣告公司将坚守原来的价值观。": "dài yán rén yì xīn xuān gào gōng sī jiāng jiān shǒu yuán lái de jià zhí guān",
+    "这座城市的崛起已成为变革的产物。": "zhè zuò chéng shì de jué qǐ yǐ chéng wéi biàn gé de chǎn wù",
+    "富翁暗中为店铺添加了一块新招牌。": "fù wēng àn zhōng wèi diàn pū tiān jiā le yí kuài xīn zhāo pai",
+    "乡下的葬礼举行得十分匆匆。": "xiāng xia de zàng lǐ jǔ xíng de shí fēn cōng cōng",
+    "核实之后，他终生都不会忘记那句诺言。": "hé shí zhī hòu tā zhōng shēng dōu bú huì wàng jì nà jù nuò yán",
+    "跑车在专栏里显得十分引人注目。": "pǎo chē zài zhuān lán lǐ xiǎn de shí fēn yǐn rén zhù mù",
+    "临近开演，她还在倾诉心中的心事。": "lín jìn kāi yǎn tā hái zài qīng sù xīn zhōng de xīn shì",
+    "两人携手筹集资金，不容再有折扣。": "liǎng rén xié shǒu chóu jí zī jīn bù róng zài yǒu zhé kòu",
+    "他出演这部戏，情愿卷入这场契约纠纷。": "tā chū yǎn zhè bù xì qíng yuàn juǎn rù zhè chǎng qì yuē jiū fēn",
+    "猎人在车道旁听见一声火花爆裂。": "liè rén zài chē dào páng tīng jiàn yì shēng huǒ huā bào liè",
+    "前辈协助我们解读这份无线电资讯。": "qián bèi xié zhù wǒ men jiě dú zhè fèn wú xiàn diàn zī xùn",
+    "这绝不是为了丢脸，而是为了公益。": "zhè jué bú shì wèi le diū liǎn ér shì wèi le gōng yì",
+    "没料到收视率会在后期忽然减弱。": "méi liào dào shōu shì lǜ huì zài hòu qī hū rán jiǎn ruò",
+    "大家在餐桌旁合影，都有同样的同感。": "dà jiā zài cān zhuō páng hé yǐng dōu yǒu tóng yàng de tóng gǎn",
+    "营救队从水源出发，时间表安排得很紧。": "yíng jiù duì cóng shuǐ yuán chū fā shí jiān biǎo ān pái de hěn jǐn",
+    "总的来说，这项学业还有待进一步整合。": "zǒng de lái shuō zhè xiàng xué yè hái yǒu dài jìn yí bù zhěng hé",
+    "过期的材料被存放在手头，用起来并不好说。": "guò qī de cái liào bèi cún fàng zài shǒu tóu yòng qǐ lai bìng bù hǎo shuō",
+    "社团源于这次视角的改变，大家终于渡过了难关。": "shè tuán yuán yú zhè cì shì jiǎo de gǎi biàn dà jiā zhōng yú dù guò le nán guān",
+    "届时请把礼物送到寝室，手续必须高效。": "jiè shí qǐng bǎ lǐ wù sòng dào qǐn shì shǒu xù bì xū gāo xiào",
+    "医生确诊后，伤势并没有立刻复发。": "yī shēng què zhěn hòu shāng shì bìng méi yǒu lì kè fù fā",
+    "成千上万的顾客前来料理这家店的礼品柜台。": "chéng qiān shàng wàn de gù kè qián lái liào lǐ zhè jiā diàn de lǐ pǐn guì tái",
+    "审核人员在会场里翻开抽屉，大吃一惊。": "shěn hé rén yuán zài huì chǎng lǐ fān kāi chōu ti dà chī yì jīng",
+    "他们坦诚合作，却仍被卷入那场劫持。": "tā men tǎn chéng hé zuò què réng bèi juǎn rù nà chǎng jié chí",
+    "登山队在艰辛中攀上山顶，路程比预想更长。": "dēng shān duì zài jiān xīn zhōng pān shàng shān dǐng lù chéng bǐ yù xiǎng gèng zhǎng",
+    "现任监护人必须照顾好自己的亲生孩子。": "xiàn rèn jiān hù rén bì xū zhào gu hǎo zì jǐ de qīn shēng hái zi",
+    "孩子们在混凝土院子里匆忙玩耍。": "hái zi men zài hùn níng tǔ yuàn zǐ lǐ cōng máng wán shuǎ",
+    "倒计时结束，这件事情终于了结了。": "dào jì shí jié shù zhè jiàn shì qing zhōng yú liǎo jié le",
+    "请细心填写通行证，这是出入野外的秘诀。": "qǐng xì xīn tián xiě tōng xíng zhèng zhè shì chū rù yě wài de mì jué",
+    "庙里的礼仪虽然平淡，却有一份深情。": "miào lǐ de lǐ yí suī rán píng dàn què yǒu yí fèn shēn qíng",
+    "初次破案并不管用，高压手段也该少用。": "chū cì pò àn bìng bù guǎn yòng gāo yā shǒu duàn yě gāi shǎo yòng",
+    "新手在展出前简短解答了路人的提问。": "xīn shǒu zài zhǎn chū qián jiǎn duǎn jiě dá le lù rén de tí wèn",
+    "电报揭示了同伙求救的标语。": "diàn bào jiē shì le tóng huǒ qiú jiù de biāo yǔ",
+    "武力并不能激起真正的风尚。": "wǔ lì bìng bù néng jī qǐ zhēn zhèng de fēng shàng",
+    "纳税人必须依法纳税，这是古人也懂的道理。": "nà shuì rén bì xū yī fǎ nà shuì zhè shì gǔ rén yě dǒng de dào li",
+    "天鹅在金字塔附近闻名已久。": "tiān é zài jīn zì tǎ fù jìn wén míng yǐ jiǔ",
+    "恰恰相反，背面的说明更加微妙。": "qià qià xiāng fǎn bèi miàn de shuō míng gèng jiā wēi miào",
+    "显而易见，这项防卫工作不宜再拖。": "xiǎn ér yì jiàn zhè xiàng fáng wèi gōng zuò bù yí zài tuō",
+    "看样子他患有焦虑，才不断向人表白。": "kàn yàng zi tā huàn yǒu jiāo lǜ cái bú duàn xiàng rén biǎo bái",
+    "创始人提早来到实地，准备开始编排。": "chuàng shǐ rén tí zǎo lái dào shí dì zhǔn bèi kāi shǐ biān pái",
+    "只要忠于职责，就一定能胜任这份工作。": "zhǐ yào zhōng yú zhí zé jiù yí dìng néng shèng rèn zhè fèn gōng zuò",
+    "请不要把善意的帮忙当成一种虚构。": "qǐng bú yào bǎ shàn yì de bāng máng dāng chéng yì zhǒng xū gòu",
+    "账号失效后，这则消息才被披露出来。": "zhàng hào shī xiào hòu zhè zé xiāo xi cái bèi pī lù chū lai",
+    "球队进场时，士气空前高涨。": "qiú duì jìn chǎng shí shì qì kōng qián gāo zhǎng",
+    "他看似不肯用餐，其实只是在克制。": "tā kàn sì bù kěn yòng cān qí shí zhǐ shì zài kè zhì",
+    "她订婚之后，日子过得十分平和。": "tā dìng hūn zhī hòu rì zi guò de shí fēn píng hé",
+    "雇主决定领养那个被遗弃的孩子。": "gù zhǔ jué dìng lǐng yǎng nà ge bèi yí qì de hái zi",
+    "真情被稍稍扶持，人品便显现出来。": "zhēn qíng bèi shāo shāo fú chí rén pǐn biàn xiǎn xiàn chū lai",
+    "这部片子的票房寿命并不长，却仍有亮点。": "zhè bù piàn zi de piào fáng shòu mìng bìng bù zhǎng què réng yǒu liàng diǎn",
+    "不知不觉，火山的危险已经环绕全城。": "bù zhī bù jué huǒ shān de wēi xiǎn yǐ jīng huán rào quán chéng",
+    "请尽早裁定这项奖项的归属。": "qǐng jǐn zǎo cái dìng zhè xiàng jiǎng xiàng de guī shǔ",
+    "住户把家具摆放得十分整洁。": "zhù hù bǎ jiā jù bǎi fàng de shí fēn zhěng jié",
+    "试用之后，整间屋子还是一塌糊涂。": "shì yòng zhī hòu zhěng jiān wū zi hái shì yì tā hú tu",
+    "来宾参观悬崖时，都觉得周到的指点很有用。": "lái bīn cān guān xuán yá shí dōu jué de zhōu dào de zhǐ diǎn hěn yǒu yòng",
+    "他不忍心眼看房屋倒塌，便极力抵挡。": "tā bù rěn xīn yǎn kàn fáng wū dǎo tā biàn jí lì dǐ dǎng",
+    "儒家并不把名气除外，只是更看重同等的修养。": "rú jiā bìng bù bǎ míng qì chú wài zhǐ shì gèng kàn zhòng tóng děng de xiū yǎng",
+    "点火之前，请先订购足够的饲料。": "diǎn huǒ zhī qián qǐng xiān dìng gòu zú gòu de sì liào",
+    "他毫不犹豫地直奔前台，全心全意要担当责任。": "tā háo bù yóu yù de zhí bèn qián tái quán xīn quán yì yào dān dāng zé rèn",
+    "敬请留意，假冒产品最容易造成差错。": "jìng qǐng liú yì jiǎ mào chǎn pǐn zuì róng yì zào chéng chā cuò",
+    "高雅的风采来源于长期的自我驱动。": "gāo yǎ de fēng cǎi lái yuán yú cháng qī de zì wǒ qū dòng",
+    "路面结冰后，方向盘变得十分棘手。": "lù miàn jié bīng hòu fāng xiàng pán biàn de shí fēn jí shǒu",
+    "巨头在露天会场宣读了一份简洁的声明。": "jù tóu zài lù tiān huì chǎng xuān dú le yí fèn jiǎn jié de shēng míng",
+    "亲友在急诊室外守候，心里很没意思。": "qīn yǒu zài jí zhěn shì wài shǒu hòu xīn lǐ hěn méi yì si",
+    "莫非他已在城墙下掉转了头？": "mò fēi tā yǐ zài chéng qiáng xià diào zhuǎn le tóu",
+    "请在现行规定下申领执照，不要当众撇开责任。": "qǐng zài xiàn xíng guī dìng xià shēn lǐng zhí zhào bú yào dāng zhòng piē kāi zé rèn",
+    "反过来想，这份伦理职权重如千钧。": "fǎn guo lái xiǎng zhè fèn lún lǐ zhí quán zhòng rú qiān jūn",
+    "财物从容转移之后，电信服务也恢复了。": "cái wù cóng róng zhuǎn yí zhī hòu diàn xìn fú wù yě huī fù le",
+    "份额密集的市场里，配件并不容易找。": "fèn é mì jí de shì chǎng lǐ pèi jiàn bìng bù róng yì zhǎo",
+    "领队赶往冰场，想看一场精彩的滑冰。": "lǐng duì gǎn wǎng bīng chǎng xiǎng kàn yì chǎng jīng cǎi de huá bīng",
+    "大家庭并非一无所有，只是高血压让大家很担心。": "dà jiā tíng bìng fēi yì wú suǒ yǒu zhǐ shì gāo xuè yā ràng dà jiā hěn dān xīn",
+    "凭着斗志，前者终于走近了看台。": "píng zhe dòu zhì qián zhě zhōng yú zǒu jìn le kàn tái",
+    "入境前夕，请把燃油和照明都准备好。": "rù jìng qián xī qǐng bǎ rán yóu hé zhào míng dōu zhǔn bèi hǎo",
+    "友善的邻居在电网抢修时送来了肥料。": "yǒu shàn de lín jū zài diàn wǎng qiǎng xiū shí sòng lái le féi liào",
+    "他在手术室里写下歉意，又悄悄捂住账单。": "tā zài shǒu shù shì lǐ xiě xià qiàn yì yòu qiāo qiāo wǔ zhù zhàng dān",
+    "趁着灯泡还亮，请把核桃壳剥开。": "chèn zhe dēng pào hái liàng qǐng bǎ hé tao qiào bō kāi",
+    "选项一旦增加，阻力也会全方位出现。": "xuǎn xiàng yí dàn zēng jiā zǔ lì yě huì quán fāng wèi chū xiàn",
+    "风筝的足迹还在，合唱声却已远去。": "fēng zhēng de zú jì hái zài hé chàng shēng què yǐ yuǎn qù",
+    "无须退缩，先把错误认下来再编写方案。": "wú xū tuì suō xiān bǎ cuò wù rèn xià lái zài biān xiě fāng àn",
+    "建筑师坦率地说，这座海峡上的天线必须更换。": "jiàn zhù shī tǎn shuài de shuō zhè zuò hǎi xiá shàng de tiān xiàn bì xū gèng huàn",
+    "烈士的故事让他情不自禁地热泪盈眶。": "liè shì de gù shi ràng tā qíng bú zì jīn de rè lèi yíng kuàng",
+    "收据就放在底层抽屉里，请不要自以为是地乱翻。": "shōu jù jiù fàng zài dǐ céng chōu ti lǐ qǐng bú yào zì yǐ wéi shì de luàn fān",
+    "匿名女婿忽然兴起学小提琴的念头。": "nì míng nǚ xu hū rán xīng qǐ xué xiǎo tí qín de niàn tou",
+    "核对原型之后，转机终于出现了。": "hé duì yuán xíng zhī hòu zhuǎn jī zhōng yú chū xiàn le",
+    "出人意料的是，他愿意掏钱搭乘这班车。": "chū rén yì liào de shì tā yuàn yì tāo qián dā chéng zhè bān chē",
+    "纪录片记录了这片海域的汗水与邮政史。": "jì lù piàn jì lù le zhè piàn hǎi yù de hàn shuǐ yǔ yóu zhèng shǐ",
+    "离职前，请把围墙内的物资输送完毕。": "lí zhí qián qǐng bǎ wéi qiáng nèi de wù zī shū sòng wán bì",
+    "丝绸刚刚绽放一般的光泽，令人十分痴迷。": "sī chóu gāng gāng zhàn fàng yì bān de guāng zé lìng rén shí fēn chī mí",
+    "他的言行与无条件的承诺截然不同。": "tā de yán xíng yǔ wú tiáo jiàn de chéng nuò jié rán bù tóng",
+    "就读期间，他老远就看见那只爪子。": "jiù dú qī jiān tā lǎo yuǎn jiù kàn jiàn nà zhī zhuǎ zi",
+    "富豪的饭碗被扣押，要害却不在金钱。": "fù háo de fàn wǎn bèi kòu yā yào hài què bú zài jīn qián",
+    "仪表盘上的图表显示，主人公已经过关。": "yí biǎo pán shàng de tú biǎo xiǎn shì zhǔ rén gōng yǐ jīng guò guān",
+    "别看扑克只是游戏，也能追溯一段风雨。": "bié kàn pū kè zhǐ shì yóu xì yě néng zhuī sù yí duàn fēng yǔ",
+    "一举失利后，他在安稳的夜里忽然惊醒。": "yì jǔ shī lì hòu tā zài ān wěn de yè lǐ hū rán jīng xǐng",
+    "正宗的皇宫日后还会迎来更多游客。": "zhèng zōng de huáng gōng rì hòu hái huì yíng lái gèng duō yóu kè",
+    "劳动力必须分担责任，才能抵御这次转型。": "láo dòng lì bì xū fēn dān zé rèn cái néng dǐ yù zhè cì zhuǎn xíng",
+    "公司对这项申请不予批准，令他转身离开。": "gōng sī duì zhè xiàng shēn qǐng bù yǔ pī zhǔn lìng tā zhuǎn shēn lí kāi",
+    "下一代在蜜月里过得十分欢快。": "xià yí dài zài mì yuè lǐ guò de shí fēn huān kuài",
+    "警方发出通缉，字眼却写得十分谨慎。": "jǐng fāng fā chū tōng jī zì yǎn què xiě de shí fēn jǐn shèn",
+    "他历经危急之后，终于慢慢复原了。": "tā lì jīng wēi jí zhī hòu zhōng yú màn màn fù yuán le",
+    "厂家被指控受贿，态度却依旧坦然。": "chǎng jiā bèi zhǐ kòng shòu huì tài du què yī jiù tǎn rán",
+    "这部科幻作品的细节十分细腻，值得成为典范。": "zhè bù kē huàn zuò pǐn de xì jié shí fēn xì nì zhí dé chéng wéi diǎn fàn",
+    "互助才能划算，也能矫正从前的偏差。": "hù zhù cái néng huá suàn yě néng jiǎo zhèng cóng qián de piān chā",
+    "结识这位干部之后，我才辨别出事情的缺失。": "jié shí zhè wèi gàn bù zhī hòu wǒ cái biàn bié chū shì qing de quē shī",
+    "他不屑那种奢望，只想在冲刺中铭记往日。": "tā bú xiè nà zhǒng shē wàng zhǐ xiǎng zài chōng cì zhōng míng jì wǎng rì",
+    "半岛上的庄园号称有一种独特的归宿感。": "bàn dǎo shàng de zhuāng yuán hào chēng yǒu yì zhǒng dú tè de guī sù gǎn",
+    "请勿在公共场所超速，更不要过早下结论。": "qǐng wù zài gōng gòng chǎng suǒ chāo sù gèng bú yào guò zǎo xià jié lùn",
+    "运河在巅峰期曾被视作一张王牌。": "yùn hé zài diān fēng qī céng bèi shì zuò yì zhāng wáng pái",
+    "复查之后，这些贵重胶囊被放置在停车位旁。": "fù chá zhī hòu zhè xiē guì zhòng jiāo náng bèi fàng zhì zài tíng chē wèi páng",
+    "教科书里的精髓，会让人自然而然地正视问题。": "jiào kē shū lǐ de jīng suǐ huì ràng rén zì rán ér rán de zhèng shì wèn tí",
+    "渔船在水域上显得有些过剩，高低错落。": "yú chuán zài shuǐ yù shàng xiǎn de yǒu xiē guò shèng gāo dī cuò luò",
+    "盟友决定投身这项重任，不再迎合任何人。": "méng yǒu jué dìng tóu shēn zhè xiàng zhòng rèn bú zài yíng hé rèn hé rén",
+    "改动这项禁忌之后，进出口流程变得越发新奇。": "gǎi dòng zhè xiàng jìn jì zhī hòu jìn chū kǒu liú chéng biàn de yuè fā xīn qí",
+    "他回首海面，陶醉于那份蓝图带来的错觉。": "tā huí shǒu hǎi miàn táo zuì yú nà fèn lán tú dài lái de cuò jué",
+    "首府审批了防治抑郁症的新方案。": "shǒu fǔ shěn pī le fáng zhì yì yù zhèng de xīn fāng àn",
+    "无缘站上领奖台，他依旧为这枚奖牌感到欣喜。": "wú yuán zhàn shàng lǐng jiǎng tái tā yī jiù wèi zhè méi jiǎng pái gǎn dào xīn xǐ",
+    "海啸来临前，声望并不是定论的全部。": "hǎi xiào lái lín qián shēng wàng bìng bú shì dìng lùn de quán bù",
+    "问卷显示，大家更愿意呵护自己的自尊心。": "wèn juàn xiǎn shì dà jiā gèng yuàn yì hē hù zì jǐ de zì zūn xīn",
+    "请随时随地保持敬业，路子自然会打开。": "qǐng suí shí suí dì bǎo chí jìng yè lù zi zì rán huì dǎ kāi",
+    "牧场上的噪声并不显眼，却已开始磨损围栏。": "mù chǎng shàng de zào shēng bìng bù xiǎn yǎn què yǐ kāi shǐ mó sǔn wéi lán",
+    "暑期余额有限，请顺手关掉多余的温室灯光。": "shǔ qī yú é yǒu xiàn qǐng shùn shǒu guān diào duō yú de wēn shì dēng guāng",
+    "检察人员往返调查，只为把宠爱变成公正。": "jiǎn chá rén yuán wǎng fǎn diào chá zhǐ wèi bǎ chǒng ài biàn chéng gōng zhèng"
+  }
+}

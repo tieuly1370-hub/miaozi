@@ -26,6 +26,7 @@ function levelOfId(n: number): number {
   if (n <= 110) return 5;
   if (n <= 203) return 6;
   if (n <= 243) return 7;
+  if (n <= 283) return 8;
   return 0;
 }
 
