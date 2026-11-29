@@ -1,22 +1,24 @@
 /** Các trình độ trong lộ trình. Thêm HSK 3… = thêm một phần tử (id, title, from–to hoặc coming). Không đổi số bài / tiến độ. */
-import { LESSONS } from "../data/curriculum";
 
 export type Level = { id: string; title: string; from?: number; to?: number; coming?: boolean };
 
-/** Số bài toàn cục: HSK 1 = 1–19, HSK 2 = 20–34, HSK 3 = 35–54 (bài 1–20 Giáo trình chuẩn HSK 3). HSK 4–6: Sắp có. */
+/** Số bài toàn cục: HSK 1 = 1–19, HSK 2 = 20–34, HSK 3 = 35–54, HSK 4 = 55–74. HSK 5–9: Sắp có. */
 export const LEVELS: Level[] = [
   { id: "hsk1", title: "HSK 1", from: 1, to: 19 },
   { id: "hsk2", title: "HSK 2", from: 20, to: 34 },
   { id: "hsk3", title: "HSK 3", from: 35, to: 54 },
-  { id: "hsk4", title: "HSK 4", coming: true },
+  { id: "hsk4", title: "HSK 4", from: 55, to: 74 },
   { id: "hsk5", title: "HSK 5", coming: true },
   { id: "hsk6", title: "HSK 6", coming: true },
+  { id: "hsk7", title: "HSK 7", coming: true },
+  { id: "hsk8", title: "HSK 8", coming: true },
+  { id: "hsk9", title: "HSK 9", coming: true },
 ];
 
 export function levelOf(n: number): Level { return LEVELS.find((l) => l.from && l.to && n >= l.from && n <= l.to) || LEVELS[0]; }
 export function levelLessonIds(l: Level): number[] {
   if (!l.from || !l.to) return [];
-  return Array.from({ length: l.to - l.from + 1 }, (_, i) => l.from! + i).filter((n) => n <= LESSONS.length);
+  return Array.from({ length: l.to - l.from + 1 }, (_, i) => l.from! + i);
 }
 /** Số bài trong cấp (HSK 2 bài 1 = id 20). */
 export function lessonNo(n: number): number { const l = levelOf(n); return n - (l.from || 1) + 1; }

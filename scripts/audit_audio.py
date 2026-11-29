@@ -19,6 +19,11 @@ for f in ["src/data/curriculum.ts", "src/data/hsk2.ts", "src/data/hsk3.ts"]:
     t = (ROOT / f).read_text()
     for m in re.finditer(r'"id": "([a-z]\d\d-\d\d)",\s*"lesson": \d+,\s*"hanzi": "([^"]+)",\s*"pinyin": "[^"]*",\s*"pinyinNum": "([^"]*)"', t):
         data[m.group(1)] = (m.group(2), m.group(3))
+for jf in sorted((ROOT / "public/data").glob("hsk*.json")):
+    payload = json.loads(jf.read_text())
+    for L in payload.get("lessons") or []:
+        for w in L.get("words", []) + L.get("sentences", []):
+            data[w["id"]] = (w["hanzi"], w["pinyinNum"])
 idx = json.loads((AUD / "index.json").read_text())
 todo = [i for i in data if i in idx and (i in ids or any(i.startswith(p) for p in prefixes))]
 model = WhisperModel(model_name, device="cpu", compute_type="int8")

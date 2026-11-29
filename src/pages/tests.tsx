@@ -1,8 +1,9 @@
 /** v2.4 — tab Kiểm tra: chọn cấp, đề chỉ từ bài đã học xong (không có phần Nói). */
-import { useState } from "preact/hooks";
+import { useEffect, useState } from "preact/hooks";
 import { getState } from "../store";
 import { Button, Card, cls, go } from "../ui";
 import { LEVELS, levelLessonIds, lessonNo, type Level } from "../v2/levels";
+import { ensureLevel } from "../data/lessonsRepo";
 import { isLessonCompleted, recordTest, logSkills } from "../v2/state2";
 import { levelTestItems, v2Judge, type Item } from "../gate";
 import { ExamRunner } from "./exam";
@@ -20,6 +21,7 @@ export function TestsHub() {
   const [out, setOut] = useState<null | { title: string; pass: boolean; first: number; total: number; wrong: string[] }>(null);
   const lv = avail.find((l) => l.id === lvId) as Level;
   const ids = levelLessonIds(lv).filter(isLessonCompleted);
+  useEffect(() => { if (lv.from && lv.from >= 55) void ensureLevel(4); }, [lv.id, lv.from]);
   if (run) return <ExamRunner items={run.items} title={run.title} onFinish={(o) => {
     const j = v2Judge(o.items, o.firstOk);
     recordTest(run.key, j.pass, j.score);

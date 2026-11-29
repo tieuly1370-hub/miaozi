@@ -6,7 +6,7 @@
  * - Nói: chỉ hiện tiếng Việt, tự nói tiếng Trung, chấm phụ âm, vần, thanh từng âm tiết.
  */
 import { pinyin as toPinyin } from "pinyin-pro";
-import { ALL_WORDS, LESSONS, type Sentence, type Word } from "./data/curriculum";
+import { ALL_WORDS, LESSONS, type Sentence, type Word } from "./data/curriculum.ts";
 
 export type GSkill = "listen" | "read" | "speak" | "write";
 export const GSKILLS: GSkill[] = ["listen", "read", "speak", "write"];
@@ -58,6 +58,9 @@ const LOOK_GROUPS = [
   "注意", "鼻子", "检查", "可爱", "刷牙", "头发", "爱好", "办法", "邻居", "选择", "动物", "国家",
   "机会", "奇怪", "相信", "同意", "难过", "解决", "成绩", "关心", "蓝篮", "船般", "脸检", "耳朵",
   "鸟乌", "马码", "短矮", "哭笑", "碗宛", "被披", "张帐",
+  // v2.6: HSK 4 — chữ dễ nhìn nhầm (không dùng cả từ)
+  "骄娇桥", "懒赖", "骗编偏", "烤考", "咸减", "汤场扬", "脏赃", "贺货",
+  "掉桌卓", "扮粉", "赢盈", "桶涌", "匙题",
 ];
 const LOOK = new Map<string, string[]>();
 for (const g of LOOK_GROUPS) {
@@ -122,13 +125,23 @@ export function variants(hanzi: string, mode: "look" | "sound" | "both", n: numb
 
 /* ---------- tách câu thành mảnh ---------- */
 const WORDSET = new Set(ALL_WORDS.map((w) => w.hanzi));
-const MAXLEN = Math.max(...[...WORDSET].map((x) => x.length));
+
+export function refreshGateIndex() {
+  for (const w of ALL_WORDS) {
+    const cs = [...w.hanzi].filter(isHan);
+    const sy = w.pinyinNum.split(/\s+/).filter(Boolean);
+    if (cs.length === sy.length) cs.forEach((c, i) => { if (!CHAR_PY.has(c) || !/5$/.test(sy[i])) CHAR_PY.set(c, sy[i]); });
+    WORDSET.add(w.hanzi);
+  }
+}
+
+const wordMax = () => Math.max(1, ...[...WORDSET].map((x) => x.length));
 export function chunksOf(sentence: string): string[] {
   const s = han(sentence);
   const out: string[] = [];
   let i = 0;
   while (i < s.length) {
-    let len = Math.min(MAXLEN, s.length - i);
+    let len = Math.min(wordMax(), s.length - i);
     while (len > 1 && !WORDSET.has(s.slice(i, i + len))) len--;
     out.push(s.slice(i, i + len));
     i += len;

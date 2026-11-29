@@ -1,4 +1,4 @@
-"""Miaozi 2.5 — Playwright cho bản gọn: thanh dưới 3 tab, Bài học HSK 1/2/3, màn Viết (nút sắp lại + Nghe), đánh dấu xong bài,
+"""Miaozi 2.6 — Playwright cho bản gọn: thanh dưới 3 tab, Bài học HSK 1/2/3, màn Viết (nút sắp lại + Nghe), đánh dấu xong bài,
 Kiểm tra chỉ lấy bài đã xong (không có Nói), Cài đặt đã ẩn streak/chế độ/giờ nhắc, chấm viết chặt khi Ẩn mẫu (vẽ nét thật bằng chuột),
 giữ dữ liệu cũ khi nâng cấp. Chạy: npm run build && (npx vite preview --port 4173 &) && python3 scripts/test_v24.py"""
 import json, re, sys
@@ -44,16 +44,27 @@ with sync_playwright() as pw:
     nav = [a.inner_text().replace("\n", " ").strip() for a in p.locator("[data-testid=nav] a").all()]
     check("thanh dưới chỉ 3 tab: Bài học, Kiểm tra, Cài đặt", len(nav) == 3 and "Bài học" in nav[0] and "Kiểm tra" in nav[1] and "Cài đặt" in nav[2], str(nav))
     check("header không còn chuỗi ngày", "chuỗi" not in p.locator("header.top").inner_text())
-    check("trang chính có HSK 1 / HSK 2 / HSK 3", all(p.locator(f"[data-testid=level-hsk{i}]").count() for i in (1, 2, 3)))
-    check("HSK 4 / 5 / 6 hiện Sắp có", all("Sắp có" in p.locator(f"[data-testid=level-hsk{i}]").inner_text() for i in (4, 5, 6)))
+    check("trang chính có HSK 1 / HSK 2 / HSK 3 / HSK 4", all(p.locator(f"[data-testid=level-hsk{i}]").count() for i in (1, 2, 3, 4)))
+    check("HSK 5 đến 9 hiện Sắp có", all("Sắp có" in p.locator(f"[data-testid=level-hsk{i}]").inner_text() for i in (5, 6, 7, 8, 9)))
     if p.locator("[data-testid=level-hsk3]").get_attribute("aria-expanded") != "true": p.click("[data-testid=level-hsk3]")
     p.wait_for_timeout(200)
     rows = p.locator("[data-testid=level-hsk3]").locator("xpath=ancestor::div[contains(@class,\"level-card\")]").locator("[data-testid=lesson-row]")
     # level head is a button; lessons are siblings inside the card
     n3 = p.evaluate("""() => document.querySelector('[data-testid=level-hsk3]').closest('.level-card').querySelectorAll('[data-testid=lesson-row]').length""")
     check("HSK 3 mở được, có 20 bài", n3 == 20, str(n3))
+    if p.locator("[data-testid=level-hsk4]").get_attribute("aria-expanded") != "true": p.click("[data-testid=level-hsk4]")
+    p.wait_for_timeout(1200)
+    n4 = p.evaluate("""() => document.querySelector('[data-testid=level-hsk4]').closest('.level-card').querySelectorAll('[data-testid=lesson-row]').length""")
+    check("HSK 4 mở được, có 20 bài", n4 == 20, str(n4))
+    # mở bài 1 HSK 4 (id 55)
+    p.evaluate("""() => document.querySelector('[data-testid=level-hsk4]').closest('.level-card').querySelector('[data-testid=lesson-row]').click()""")
+    p.wait_for_timeout(900)
+    check("bấm bài HSK 4 → màn Viết (HSK 4 · Bài 1)", "hsk 4" in p.locator("[data-testid=write-lesson-label]").inner_text().strip().lower() and "bài 1" in p.locator("[data-testid=write-lesson-label]").inner_text().strip().lower())
+    check("từ đầu tiên HSK 4 bài 1 là 爱情", "爱情" in p.locator("[data-testid=write-pos]").inner_text())
+    go(p, "#/"); p.wait_for_timeout(400)
     if p.locator("[data-testid=level-hsk1]").get_attribute("aria-expanded") == "true": p.click("[data-testid=level-hsk1]")
     if p.locator("[data-testid=level-hsk3]").get_attribute("aria-expanded") == "true": p.click("[data-testid=level-hsk3]")
+    if p.locator("[data-testid=level-hsk4]").get_attribute("aria-expanded") == "true": p.click("[data-testid=level-hsk4]")
     if p.locator("[data-testid=level-hsk2]").get_attribute("aria-expanded") != "true": p.click("[data-testid=level-hsk2]")
     p.wait_for_timeout(200)
     rows = p.locator("[data-testid=lesson-row]")

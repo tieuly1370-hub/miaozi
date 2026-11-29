@@ -1,12 +1,10 @@
 /** v2.4 — bản gọn: Bài học (HSK 1/2/3 → bài → màn Viết) và Kiểm tra (chỉ bài đã học xong). */
 import { useState } from "preact/hooks";
-import { LESSONS } from "../data/curriculum";
+import { ensureLevel, getLesson, isLevelLoaded } from "../data/lessonsRepo";
 import { getState } from "../store";
 import { Card, cls, go } from "../ui";
 import { LEVELS, levelLessonIds, levelOpen, setLevelOpen, lessonNo } from "../v2/levels";
 import { isLessonCompleted } from "../v2/state2";
-
-const lessonById = (n: number) => LESSONS[n - 1];
 
 export function LevelsHome() {
   const [, bump] = useState(0);
@@ -20,6 +18,9 @@ export function LevelsHome() {
         const ids = levelLessonIds(lv);
         const done = ids.filter(isLessonCompleted).length;
         const open = levelOpen(lv.id, done >= ids.length);
+        if (open && lv.from && lv.from >= 55 && !isLevelLoaded(4)) {
+          void ensureLevel(4).then(() => bump((n) => n + 1)).catch(() => {});
+        }
         return (
           <Card key={lv.id} class="level-card">
             <button class="level-head" data-testid={"level-" + lv.id} aria-expanded={open} onClick={() => { setLevelOpen(lv.id, !open); bump((n) => n + 1); }}>
@@ -27,10 +28,14 @@ export function LevelsHome() {
               <span class="tiny">{ids.length} bài · đã xong {done}</span>
               <span class="chev">{open ? "▾" : "▸"}</span>
             </button>
-            {open && (
+            {open && !isLevelLoaded(lv.from && lv.from >= 55 ? 4 : 1) && lv.from && lv.from >= 55 && (
+              <p class="muted small" data-testid="level-loading">Đang tải {lv.title}…</p>
+            )}
+            {open && (lv.from && lv.from >= 55 ? isLevelLoaded(4) : true) && (
               <div class="lesson-rows">
                 {ids.map((n) => {
-                  const L = lessonById(n);
+                  const L = getLesson(n);
+                  if (!L) return null;
                   const wd = L.words.filter((w) => s.v2.write.done[w.id]).length;
                   const c = isLessonCompleted(n);
                   return (

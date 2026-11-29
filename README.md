@@ -1,7 +1,13 @@
 # Miaozi — HSK (luyện viết + kiểm tra)
 
-PWA luyện viết chữ Hán theo bài HSK 1 / HSK 2 / HSK 3 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
+PWA luyện viết chữ Hán theo bài HSK 1–4 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
+
+## 2.6.0 — thêm HSK 4, tải lười dữ liệu theo cấp
+- **HSK 4** (Giáo trình chuẩn HSK 4 上+下, 20 bài = id toàn cục 55–74): 697 từ (New Word + từ ngoài đề cương + từ ghép từ chữ đã học, bỏ tên riêng và mục bổ sung không gắn bài), 60 câu, 441 chữ mới (Hán Việt + cấu tạo/mẹo, nét chữ). Từ vựng: [joelypoley/hsk_standard_course_vocab](https://github.com/joelypoley/hsk_standard_course_vocab). Đã sửa OCR: 赢, 内容, 丢; 勺（子）/袋（子）; pinyin 弹钢琴 tán gāngqín. Nghĩa tiếng Việt và câu ví dụ do Miaozi tự soạn. Âm thanh edge-tts (zh-CN-XiaoxiaoNeural).
+- **Tải lười:** dữ liệu đầy đủ HSK 4 nằm ở `public/data/hsk4.json`, chỉ tải khi mở cấp/bài HSK 4 (âm thanh và nét chữ vốn chỉ tải khi dùng). HSK 1–3 vẫn trong bundle.
+- Trang chính: HSK 4 mở được; HSK 5 đến HSK 9 hiện «Sắp có».
+- Kiểm thử: `python3 scripts/test_v24.py` + unit test như bản 2.5.
 
 ## 2.5.0 — Hoàn thành bài rõ trên điện thoại, thêm HSK 3
 - **Hoàn thành bài:** nút «Hoàn thành bài» đặt ở cuối màn Viết (hiện cả trên điện thoại; trước đây nút nằm ở cột danh sách từ, chỉ hiện trên máy tính bảng ngang). Có thể bấm «Bỏ đánh dấu». Danh sách bài vẫn hiện ✓ Đã xong.

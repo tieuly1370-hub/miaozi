@@ -2,6 +2,8 @@ import type { ComponentChildren } from "preact";
 import { useEffect, useRef, useState } from "preact/hooks";
 import HanziWriter from "hanzi-writer";
 import { ALL_WORDS, LESSONS, type Word } from "../data/curriculum";
+import { CATALOG_MAX_ID } from "../data/catalog";
+import { ensureLesson, getLesson } from "../data/lessonsRepo";
 import type { GridKind, SheetItem } from "../pdf";
 import { getState, markPenaltyDone, saveNote, setPenaltyWritten, type Stroke } from "../store";
 import type { Penalty } from "../schedule";
@@ -274,14 +276,24 @@ export function ListenBtn(props: { id?: string; label?: string; testid?: string 
 export function WritePage(props: { n?: number }) {
   const s = getState();
   const ws = s.v2.write;
-  const lesson = Math.min(Math.max(1, props.n || ws.lesson || 1), LESSONS.length);
-  useEffect(() => { if (getState().v2.write.lesson !== lesson) setWrite({ lesson, idx: 0 }); }, [lesson]);
-  const words = LESSONS[lesson - 1].words;
+  const lesson = Math.min(Math.max(1, props.n || ws.lesson || 1), CATALOG_MAX_ID);
+  const [loaded, setLoaded] = useState<boolean>(() => !!getLesson(lesson));
+  useEffect(() => {
+    let ok = true;
+    if (getState().v2.write.lesson !== lesson) setWrite({ lesson, idx: 0 });
+    if (getLesson(lesson)) { setLoaded(true); return; }
+    setLoaded(false);
+    void ensureLesson(lesson).then(() => { if (ok) setLoaded(true); }).catch(() => {});
+    return () => { ok = false; };
+  }, [lesson]);
+  const L0 = getLesson(lesson);
+  const words = L0 ? L0.words : [];
   const i = ws.lesson === lesson ? Math.min(ws.idx || 0, Math.max(0, words.length - 1)) : 0;
   const w = words[i];
   const size = useBoxSize();
   const [infoChar, setInfoChar] = useState<string>("");
   useAutoPlay(w?.id);
+  if (!loaded || !L0) return <Card><p data-testid="write-loading">Đang tải bài…</p></Card>;
   if (!w) return <Card>Chưa có chữ.</Card>;
   const go2 = (idx: number) => setWrite({ lesson, idx });
   const doneN = words.filter((x) => ws.done[x.id]).length;
@@ -290,7 +302,7 @@ export function WritePage(props: { n?: number }) {
   const ch = infoChar && hanChars(w.hanzi).includes(infoChar) ? infoChar : hanChars(w.hanzi)[0];
   const info = HANZI_INFO[ch];
   const m = mnemonicFor(ch);
-  const L = LESSONS[lesson - 1];
+  const L = L0;
   const completed = isLessonCompleted(lesson);
   const charWord = hanChars(w.hanzi).length > 1 ? ALL_WORDS.find((x) => x.hanzi === ch) : undefined;
   return (

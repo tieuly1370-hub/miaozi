@@ -23,7 +23,7 @@ IndexedDB của trình duyệt, đồng bộ tuỳ chọn qua Google Drive (appD
 src/
   app.tsx            khung app: header, thanh dưới 3 tab (Bài học / Kiểm tra / Cài đặt), router, debug window.__miaozi
   pages/
-    slim.tsx         TRANG CHÍNH v2.4: HSK 1 / HSK 2 / HSK 3 dạng xổ (accordion) → bấm bài → màn Viết
+    slim.tsx         TRANG CHÍNH: HSK 1–4 dạng xổ → bấm bài → màn Viết (cấp 4+ tải lười)
     write.tsx        MÀN VIẾT: WriteBox (1 chữ), WriteWord (cả từ), WritePage (danh sách từ + thẻ chữ + Nghe)
     tests.tsx        KIỂM TRA v2.4: chọn cấp, tuần / tháng / từng bài, chỉ từ bài đã xong
     exam.tsx         ExamRunner: chạy một đề (các dạng câu hỏi, gồm WriteView chấm chặt)
@@ -31,12 +31,14 @@ src/
     home*.tsx, lesson*.tsx, practice.tsx, radicals.tsx, skills.tsx, textbook.tsx, week0.tsx
                      các phần CŨ đã ẩn khỏi điều hướng ở v2.4 (giữ code, không xoá — có thể bật lại qua router)
   data/
-    curriculum.ts    LESSONS = [...HSK1_LESSONS, ...HSK2_LESSONS]; kiểu Lesson / Word / Sentence
+    curriculum.ts    kiểu Lesson / Word / Sentence; LESSONS = HSK 1–3 (cấp 4+ không import vào bundle)
+    catalog.ts       siêu dữ liệu bài cấp 4+ (tiêu đề, số từ); LEVEL_DATA_URL
+    lessonsRepo.ts    ensureLevel / ensureLesson — fetch public/data/hskN.json, gộp vào LESSONS / HANZI_INFO
     hsk2.ts          HSK2_LESSONS (TỰ SINH — đừng sửa tay)
     hanziInfo.ts     thông tin từng chữ (Hán Việt, cấu tạo, mẹo nhớ) HSK1 + nạp HANZI_INFO2 (hanziInfo2.ts, tự sinh)
     compGroups.ts    nhóm thành phần của từng nét (tự sinh từ MMAH `matches`) — dùng cho chấm chặt
   v2/
-    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4–6 "Sắp có"), levelOf, lessonLabel
+    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5–9 "Sắp có"), levelOf, lessonLabel
     state2.ts        trạng thái học v2 (write.done, doneLessons, undoneLessons, isLessonCompleted, markLessonDone, markLessonUndone…)
     strictGrade.ts   chấm viết chặt (vùng nét + tỉ lệ thành phần)
     strokeMatch.ts   so loại nét (ngang / sổ / phẩy / mác…) dùng cho chế độ khoan dung
@@ -64,7 +66,8 @@ tests/*.test.ts      unit test chạy bằng `node --experimental-strip-types`
 | HSK 1 | 1–19 | Nhai HSK1 3.0 (15 bài chính + 4 mở rộng, 430 từ) |
 | HSK 2 | 20–34 | HSK Standard Course 2, bài 1–15 (`levelLesson` 1–15) |
 | HSK 3 | 35–54 | HSK Standard Course 3, bài 1–20 (`scripts/hsk3/`) |
-| HSK 4–6 | (dự kiến) | chưa có — `LEVELS` để `coming: true` |
+| HSK 4 | 55–74 | HSK Standard Course 4 上+下, bài 1–20 (`scripts/hsk4/`, `public/data/hsk4.json`, tải lười) |
+| HSK 5–9 | (dự kiến) | chưa có — `LEVELS` để `coming: true` |
 
 ```ts
 interface Lesson { id: number; titleZh: string; titleVi: string; grammarNote: string;
@@ -78,6 +81,10 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 - `hanziInfo` cho mỗi chữ: `{ hv: "ca", parts: [...], note: "mẹo nhớ" }`.
 
 ## 4. Thêm HSK 4+ (làm theo đúng mẫu HSK 2 / HSK 3)
+
+Từ v2.6: **đừng import cấp mới vào `curriculum.ts`**. Xuất `public/data/hskN.json` (lessons + hanziInfo + compGroups), ghi siêu dữ liệu vào `src/data/catalog.ts` / `LEVEL_DATA_URL`, để `lessonsRepo.ensureLevel` tải khi người dùng mở cấp đó. Bump `DATA_CACHE` và thêm `/data/*.json` vào `FRESH` trong `sw.js` (network-first).
+
+HSK 4 đã làm xong theo mẫu này (20 bài, id 55–74). Tiếp theo: HSK 5 (Giáo trình chuẩn 5 上+下, ~36 bài, nguồn joelypoley), rồi HSK 6 (danh sách giáo trình chuẩn ở joelypoley chưa đủ — dùng đề cương chính thức, chia bài ~20–30 từ), rồi HSK 7–9 (đề cương HSK 3.0 2021).
 
 HSK 3 đã có (`scripts/hsk3/`, `src/data/hsk3.ts`, `hanziInfo3.ts`, id 35–54). Làm HSK 4 cùng cách:
 
