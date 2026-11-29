@@ -64,7 +64,17 @@ export function mergeV2(a: O = {}, b: O = {}, newerIsB: boolean): O {
   if (a.legacy || b.legacy) out.legacy = (a.legacy?.count || 0) >= (b.legacy?.count || 0) ? a.legacy : b.legacy;
   out.write = n(a.write || {}, b.write || {}) && { ...n(a.write || {}, b.write || {}), done: { ...(a.write?.done || {}), ...(b.write?.done || {}) } };
   out.retry = {};
-  out.doneLessons = { ...(a.doneLessons || {}), ...(b.doneLessons || {}) }; // v2.4: bài đã xong giữ xong
+  // v2.5: mỗi bài lấy mốc đánh dấu / bỏ tick mới hơn; isLessonCompleted so hai mốc.
+  const dL = { ...(a.doneLessons || {}), ...(b.doneLessons || {}) };
+  const uL = { ...(a.undoneLessons || {}), ...(b.undoneLessons || {}) };
+  for (const k of new Set([...Object.keys(a.doneLessons || {}), ...Object.keys(b.doneLessons || {}), ...Object.keys(a.undoneLessons || {}), ...Object.keys(b.undoneLessons || {})])) {
+    dL[k] = Math.max(a.doneLessons?.[k] || 0, b.doneLessons?.[k] || 0) || undefined;
+    uL[k] = Math.max(a.undoneLessons?.[k] || 0, b.undoneLessons?.[k] || 0) || undefined;
+    if (!dL[k]) delete dL[k];
+    if (!uL[k]) delete uL[k];
+  }
+  out.doneLessons = dL;
+  out.undoneLessons = uL;
   out.penaltiesClearedAt = Math.max(a.penaltiesClearedAt || 0, b.penaltiesClearedAt || 0) || undefined;
   out.resetAt = Math.max(a.resetAt || 0, b.resetAt || 0) || undefined;
   return out;

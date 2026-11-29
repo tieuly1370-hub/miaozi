@@ -15,7 +15,7 @@ model_name = args[args.index("--model") + 1] if "--model" in args else "small"
 ids = set(args[args.index("--ids") + 1].split(",")) if "--ids" in args else set()
 prefixes = [a for a in args if not a.startswith("--") and a not in (model_name,) and "," not in a]
 data = {}
-for f in ["src/data/curriculum.ts", "src/data/hsk2.ts"]:
+for f in ["src/data/curriculum.ts", "src/data/hsk2.ts", "src/data/hsk3.ts"]:
     t = (ROOT / f).read_text()
     for m in re.finditer(r'"id": "([a-z]\d\d-\d\d)",\s*"lesson": \d+,\s*"hanzi": "([^"]+)",\s*"pinyin": "[^"]*",\s*"pinyinNum": "([^"]*)"', t):
         data[m.group(1)] = (m.group(2), m.group(3))

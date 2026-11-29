@@ -18,8 +18,8 @@ export const SSML_PHONEME: Record<string, string> = {
  * TTS_TEXT: id từ → chữ ĐỒNG ÂM CÙNG THANH, không đa âm, để Xiaoxiao đọc đúng (chỉ đổi chữ gửi cho máy đọc, chữ hiển thị giữ nguyên).
  * TTS_CUT: id từ → [cụm ngữ cảnh, chữ cần cắt]: đọc cả cụm rồi cắt đúng âm tiết theo WordBoundary (cho trợ từ thanh nhẹ).
  */
-export const TTS_TEXT: Record<string, string> = {"n02-12": "狠", "n23-01": "常", "n32-09": "掌", "n24-03": "孩"};
-export const TTS_CUT: Record<string, [string, string]> = {"n32-05": ["看着", "着"], "n31-02": ["跑得", "得"]};
+export const TTS_TEXT: Record<string, string> = {"n02-12": "狠", "n23-01": "常", "n32-09": "掌", "n24-03": "孩", "n50-15": "掌", "n46-06": "交", "n39-08": "位", "n37-18": "纸", "n52-15": "之"};
+export const TTS_CUT: Record<string, [string, string]> = {"n32-05": ["看着", "着"], "n31-02": ["跑得", "得"], "n52-03": ["慢慢地", "地"], "n35-01": ["好啊", "啊"], "n45-07": ["请还我", "还"], "n52-15": ["一只", "只"], "n52-16": ["三种", "种"]};
 
 const HAS_OVERRIDE = /哪/;
 

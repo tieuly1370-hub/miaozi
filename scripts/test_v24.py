@@ -1,4 +1,4 @@
-"""Miaozi 2.4 — Playwright cho bản gọn: thanh dưới 3 tab, Bài học HSK 1/2/3, màn Viết (nút sắp lại + Nghe), đánh dấu xong bài,
+"""Miaozi 2.5 — Playwright cho bản gọn: thanh dưới 3 tab, Bài học HSK 1/2/3, màn Viết (nút sắp lại + Nghe), đánh dấu xong bài,
 Kiểm tra chỉ lấy bài đã xong (không có Nói), Cài đặt đã ẩn streak/chế độ/giờ nhắc, chấm viết chặt khi Ẩn mẫu (vẽ nét thật bằng chuột),
 giữ dữ liệu cũ khi nâng cấp. Chạy: npm run build && (npx vite preview --port 4173 &) && python3 scripts/test_v24.py"""
 import json, re, sys
@@ -45,8 +45,15 @@ with sync_playwright() as pw:
     check("thanh dưới chỉ 3 tab: Bài học, Kiểm tra, Cài đặt", len(nav) == 3 and "Bài học" in nav[0] and "Kiểm tra" in nav[1] and "Cài đặt" in nav[2], str(nav))
     check("header không còn chuỗi ngày", "chuỗi" not in p.locator("header.top").inner_text())
     check("trang chính có HSK 1 / HSK 2 / HSK 3", all(p.locator(f"[data-testid=level-hsk{i}]").count() for i in (1, 2, 3)))
-    check("HSK 3 hiện Sắp có", "Sắp có" in p.locator("[data-testid=level-hsk3]").inner_text())
+    check("HSK 4 / 5 / 6 hiện Sắp có", all("Sắp có" in p.locator(f"[data-testid=level-hsk{i}]").inner_text() for i in (4, 5, 6)))
+    if p.locator("[data-testid=level-hsk3]").get_attribute("aria-expanded") != "true": p.click("[data-testid=level-hsk3]")
+    p.wait_for_timeout(200)
+    rows = p.locator("[data-testid=level-hsk3]").locator("xpath=ancestor::div[contains(@class,\"level-card\")]").locator("[data-testid=lesson-row]")
+    # level head is a button; lessons are siblings inside the card
+    n3 = p.evaluate("""() => document.querySelector('[data-testid=level-hsk3]').closest('.level-card').querySelectorAll('[data-testid=lesson-row]').length""")
+    check("HSK 3 mở được, có 20 bài", n3 == 20, str(n3))
     if p.locator("[data-testid=level-hsk1]").get_attribute("aria-expanded") == "true": p.click("[data-testid=level-hsk1]")
+    if p.locator("[data-testid=level-hsk3]").get_attribute("aria-expanded") == "true": p.click("[data-testid=level-hsk3]")
     if p.locator("[data-testid=level-hsk2]").get_attribute("aria-expanded") != "true": p.click("[data-testid=level-hsk2]")
     p.wait_for_timeout(200)
     rows = p.locator("[data-testid=lesson-row]")
@@ -101,7 +108,11 @@ with sync_playwright() as pw:
     check("Có mẫu: cùng nét lệch đó vẫn khoan dung như trước (Đạt)", "ok" in c2.split(), t2)
     # đánh dấu xong bài
     go(p, "#/write/1"); p.click("#mark-lesson-done"); p.wait_for_timeout(300)
-    check("Đánh dấu đã học xong bài 1", p.locator("[data-testid=lesson-done]").count() == 1 and st(p, "!!s.v2.doneLessons[1]"))
+    check("Hoàn thành bài 1", p.locator("[data-testid=lesson-done]").count() == 1 and st(p, "!!s.v2.doneLessons[1]"))
+    p.click("#unmark-lesson-done"); p.wait_for_timeout(300)
+    check("Bỏ đánh dấu bài 1", p.locator("#mark-lesson-done").count() == 1 and st(p, "(s.v2.undoneLessons[1]||0) > (s.v2.doneLessons[1]||0)"))
+    p.click("#mark-lesson-done"); p.wait_for_timeout(300)
+    check("Đánh dấu lại bài 1", p.locator("[data-testid=lesson-done]").count() == 1 and st(p, "(s.v2.doneLessons[1]||0) > (s.v2.undoneLessons[1]||0)"))
     go(p, "#/")
     p.wait_for_timeout(200)
     # Kiểm tra
@@ -131,6 +142,9 @@ with sync_playwright() as pw:
     ph.screenshot(path=str(OUT / "write-phone.png"), full_page=True)
     ov = ph.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth + 1")
     check("điện thoại: màn Viết không tràn ngang", ov)
+    check("điện thoại: hiện nút Hoàn thành bài", ph.locator("#mark-lesson-done").count() == 1 and ph.locator("#mark-lesson-done").is_visible())
+    ph.goto(BASE + "#/write/35", wait_until="networkidle"); ready(ph); ph.wait_for_timeout(700)
+    check("điện thoại: mở được HSK 3 bài 1", "hsk 3" in ph.locator("[data-testid=write-lesson-label]").inner_text().strip().lower() and "啊" in ph.locator("[data-testid=write-pos]").inner_text())
     ph.goto(BASE + "#/", wait_until="networkidle"); ph.wait_for_timeout(500); ph.screenshot(path=str(OUT / "home-phone.png"))
     b.close()
 fails = [n for n, ok in results if not ok]

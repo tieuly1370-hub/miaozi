@@ -40,7 +40,7 @@ export function TestsHub() {
         <div class="segctl" data-testid="test-level">
           {avail.map((l) => <button key={l.id} type="button" class={cls(l.id === lvId && "on")} onClick={() => setLv(l.id)}>{l.title}</button>)}
         </div>
-        <p class="muted small">Đề chỉ lấy từ các bài <b>đã học xong</b> (viết đạt hết từ của bài, hoặc bấm “Đánh dấu đã học xong bài” ở màn Viết). Có chữ na ná, nghe chọn chữ, chọn nghĩa, ghép câu và viết từ trí nhớ (chấm chặt). Đạt khi đúng ngay lần đầu ≥ 80%.</p>
+        <p class="muted small">Đề chỉ lấy từ các bài <b>đã học xong</b> (viết đạt hết từ của bài, hoặc bấm “Hoàn thành bài” ở màn Viết). Có chữ na ná, nghe chọn chữ, chọn nghĩa, ghép câu và viết từ trí nhớ (chấm chặt). Đạt khi đúng ngay lần đầu ≥ 80%.</p>
         {out && <p class={out.pass ? "chip green" : "bad-text"} data-testid="test-result">{out.title}: {out.pass ? "ĐẠT" : "CHƯA ĐẠT"} — {out.first}/{out.total}{out.wrong.length ? ` · sai: ${[...new Set(out.wrong)].join(" ")}` : ""}</p>}
       </Card>
       {!ids.length ? (

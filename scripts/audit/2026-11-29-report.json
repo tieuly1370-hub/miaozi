@@ -1,0 +1,966 @@
+[
+ {
+  "id": "n35-01",
+  "hanzi": "啊",
+  "pinyin": "a5",
+  "heard": "好啊",
+  "heardPy": "hao3 a5",
+  "flag": "",
+  "pass2": [
+   "a5",
+   "a5"
+  ]
+ },
+ {
+  "id": "n35-02",
+  "hanzi": "搬",
+  "pinyin": "ban1",
+  "heard": "搬",
+  "heardPy": "ban1",
+  "flag": ""
+ },
+ {
+  "id": "n35-05",
+  "hanzi": "带",
+  "pinyin": "dai4",
+  "heard": "但",
+  "heardPy": "dan4",
+  "flag": "",
+  "pass2": [
+   "dai4",
+   "dai4"
+  ]
+ },
+ {
+  "id": "n35-08",
+  "hanzi": "跟",
+  "pinyin": "gen1",
+  "heard": "跟",
+  "heardPy": "gen1",
+  "flag": ""
+ },
+ {
+  "id": "n36-01",
+  "hanzi": "把",
+  "pinyin": "ba3",
+  "heard": "8.",
+  "heardPy": "ba1",
+  "flag": "",
+  "pass2": [
+   "ba5",
+   "ba5"
+  ]
+ },
+ {
+  "id": "n36-03",
+  "hanzi": "脚",
+  "pinyin": "jiao3",
+  "heard": "脚",
+  "heardPy": "jiao3",
+  "flag": ""
+ },
+ {
+  "id": "n36-05",
+  "hanzi": "辆",
+  "pinyin": "liang4",
+  "heard": "亮",
+  "heardPy": "liang4",
+  "flag": ""
+ },
+ {
+  "id": "n36-06",
+  "hanzi": "楼",
+  "pinyin": "lou2",
+  "heard": "no",
+  "heardPy": "",
+  "flag": "confirmed-len",
+  "pass2": [
+   "lou3",
+   "nuo4"
+  ]
+ },
+ {
+  "id": "n36-07",
+  "hanzi": "拿",
+  "pinyin": "na2",
+  "heard": "呐?",
+  "heardPy": "na4",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "na4",
+   "na4"
+  ]
+ },
+ {
+  "id": "n36-08",
+  "hanzi": "难",
+  "pinyin": "nan2",
+  "heard": "那?",
+  "heardPy": "na4",
+  "flag": "",
+  "pass2": [
+   "nan2",
+   "nan2"
+  ]
+ },
+ {
+  "id": "n36-09",
+  "hanzi": "胖",
+  "pinyin": "pang4",
+  "heard": "胖",
+  "heardPy": "pang4",
+  "flag": ""
+ },
+ {
+  "id": "n36-12",
+  "hanzi": "伞",
+  "pinyin": "san3",
+  "heard": "3",
+  "heardPy": "san1",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "san1",
+   "san1"
+  ]
+ },
+ {
+  "id": "n36-13",
+  "hanzi": "瘦",
+  "pinyin": "shou4",
+  "heard": "show",
+  "heardPy": "",
+  "flag": "confirmed-len",
+  "pass2": [
+   "xiu4",
+   "xiu4"
+  ]
+ },
+ {
+  "id": "n36-14",
+  "hanzi": "树",
+  "pinyin": "shu4",
+  "heard": "输",
+  "heardPy": "shu1",
+  "flag": "",
+  "pass2": [
+   "shu4",
+   "shu4"
+  ]
+ },
+ {
+  "id": "n36-15",
+  "hanzi": "疼",
+  "pinyin": "teng2",
+  "heard": "疼",
+  "heardPy": "teng2",
+  "flag": ""
+ },
+ {
+  "id": "n36-16",
+  "hanzi": "腿",
+  "pinyin": "tui3",
+  "heard": "腿",
+  "heardPy": "tui3",
+  "flag": ""
+ },
+ {
+  "id": "n36-21",
+  "hanzi": "上",
+  "pinyin": "shang4",
+  "heard": "上。",
+  "heardPy": "shang4",
+  "flag": ""
+ },
+ {
+  "id": "n37-02",
+  "hanzi": "放",
+  "pinyin": "fang4",
+  "heard": "放。",
+  "heardPy": "fang4",
+  "flag": ""
+ },
+ {
+  "id": "n37-04",
+  "hanzi": "花",
+  "pinyin": "hua1",
+  "heard": "花",
+  "heardPy": "hua1",
+  "flag": ""
+ },
+ {
+  "id": "n37-08",
+  "hanzi": "绿",
+  "pinyin": "lü4",
+  "heard": "利",
+  "heardPy": "li4",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "li4",
+   "li4"
+  ]
+ },
+ {
+  "id": "n37-11",
+  "hanzi": "甜",
+  "pinyin": "tian2",
+  "heard": "撇",
+  "heardPy": "pie1",
+  "flag": "",
+  "pass2": [
+   "tian2",
+   "tian2"
+  ]
+ },
+ {
+  "id": "n37-12",
+  "hanzi": "条",
+  "pinyin": "tiao2",
+  "heard": "调",
+  "heardPy": "diao4",
+  "flag": "",
+  "pass2": [
+   "tiao2",
+   "tiao2"
+  ]
+ },
+ {
+  "id": "n37-16",
+  "hanzi": "又",
+  "pinyin": "you4",
+  "heard": "YO",
+  "heardPy": "",
+  "flag": "confirmed-len",
+  "pass2": [
+   "yo1",
+   "yo1"
+  ]
+ },
+ {
+  "id": "n37-17",
+  "hanzi": "元",
+  "pinyin": "yuan2",
+  "heard": "延?",
+  "heardPy": "yan2",
+  "flag": "",
+  "pass2": [
+   "yuan2",
+   "yuan2"
+  ]
+ },
+ {
+  "id": "n37-18",
+  "hanzi": "只",
+  "pinyin": "zhi3",
+  "heard": "只",
+  "heardPy": "zhi3",
+  "flag": ""
+ },
+ {
+  "id": "n38-05",
+  "hanzi": "饿",
+  "pinyin": "e4",
+  "heard": "嗯",
+  "heardPy": "n2",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "n2",
+   "n2"
+  ]
+ },
+ {
+  "id": "n38-06",
+  "hanzi": "分",
+  "pinyin": "fen1",
+  "heard": "分",
+  "heardPy": "fen1",
+  "flag": ""
+ },
+ {
+  "id": "n38-08",
+  "hanzi": "角",
+  "pinyin": "jiao3",
+  "heard": "脚",
+  "heardPy": "jiao3",
+  "flag": ""
+ },
+ {
+  "id": "n38-15",
+  "hanzi": "站",
+  "pinyin": "zhan4",
+  "heard": "站",
+  "heardPy": "zhan4",
+  "flag": ""
+ },
+ {
+  "id": "n38-20",
+  "hanzi": "照",
+  "pinyin": "zhao4",
+  "heard": "照。",
+  "heardPy": "zhao4",
+  "flag": ""
+ },
+ {
+  "id": "n39-01",
+  "hanzi": "草",
+  "pinyin": "cao3",
+  "heard": "草",
+  "heardPy": "cao3",
+  "flag": ""
+ },
+ {
+  "id": "n39-08",
+  "hanzi": "为",
+  "pinyin": "wei4",
+  "heard": "喂",
+  "heardPy": "wei4",
+  "flag": ""
+ },
+ {
+  "id": "n39-10",
+  "hanzi": "用",
+  "pinyin": "yong4",
+  "heard": "4",
+  "heardPy": "si4",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "yo1",
+   "yo1"
+  ]
+ },
+ {
+  "id": "n39-11",
+  "hanzi": "越",
+  "pinyin": "yue4",
+  "heard": "耶",
+  "heardPy": "ye2",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "ye2",
+   "ye2"
+  ]
+ },
+ {
+  "id": "n39-14",
+  "hanzi": "开",
+  "pinyin": "kai1",
+  "heard": "開",
+  "heardPy": "kai1",
+  "flag": ""
+ },
+ {
+  "id": "n40-04",
+  "hanzi": "更",
+  "pinyin": "geng4",
+  "heard": "Go!",
+  "heardPy": "",
+  "flag": "",
+  "pass2": [
+   "geng4",
+   "ku1"
+  ]
+ },
+ {
+  "id": "n40-06",
+  "hanzi": "讲",
+  "pinyin": "jiang3",
+  "heard": "讲。",
+  "heardPy": "jiang3",
+  "flag": ""
+ },
+ {
+  "id": "n40-16",
+  "hanzi": "帮",
+  "pinyin": "bang1",
+  "heard": "8.",
+  "heardPy": "ba1",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "ba5",
+   "ba5"
+  ]
+ },
+ {
+  "id": "n40-17",
+  "hanzi": "刚",
+  "pinyin": "gang1",
+  "heard": "干",
+  "heardPy": "gan4",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "ga1",
+   "ge1"
+  ]
+ },
+ {
+  "id": "n41-01",
+  "hanzi": "半",
+  "pinyin": "ban4",
+  "heard": "半",
+  "heardPy": "ban4",
+  "flag": ""
+ },
+ {
+  "id": "n41-02",
+  "hanzi": "差",
+  "pinyin": "cha4",
+  "heard": "撤",
+  "heardPy": "che4",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "cha1",
+   "cha1"
+  ]
+ },
+ {
+  "id": "n41-06",
+  "hanzi": "接",
+  "pinyin": "jie1",
+  "heard": "接",
+  "heardPy": "jie1",
+  "flag": ""
+ },
+ {
+  "id": "n41-08",
+  "hanzi": "久",
+  "pinyin": "jiu3",
+  "heard": "9.",
+  "heardPy": "jiu3",
+  "flag": ""
+ },
+ {
+  "id": "n41-09",
+  "hanzi": "刻",
+  "pinyin": "ke4",
+  "heard": "客",
+  "heardPy": "ke4",
+  "flag": ""
+ },
+ {
+  "id": "n42-03",
+  "hanzi": "层",
+  "pinyin": "ceng2",
+  "heard": "字幕by索兰娅",
+  "heardPy": "zi4 mu4 suo3 lan2 ya4",
+  "flag": "confirmed-len",
+  "pass2": [
+   "cao1",
+   "san1"
+  ]
+ },
+ {
+  "id": "n42-09",
+  "hanzi": "老",
+  "pinyin": "lao3",
+  "heard": "老",
+  "heardPy": "lao3",
+  "flag": ""
+ },
+ {
+  "id": "n43-01",
+  "hanzi": "班",
+  "pinyin": "ban1",
+  "heard": "班",
+  "heardPy": "ban1",
+  "flag": ""
+ },
+ {
+  "id": "n43-07",
+  "hanzi": "先",
+  "pinyin": "xian1",
+  "heard": "先",
+  "heardPy": "xian1",
+  "flag": ""
+ },
+ {
+  "id": "n43-13",
+  "hanzi": "变",
+  "pinyin": "bian4",
+  "heard": "变",
+  "heardPy": "bian4",
+  "flag": ""
+ },
+ {
+  "id": "n44-01",
+  "hanzi": "矮",
+  "pinyin": "ai3",
+  "heard": "愛",
+  "heardPy": "ai4",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "ai4",
+   "ai1"
+  ]
+ },
+ {
+  "id": "n44-07",
+  "hanzi": "换",
+  "pinyin": "huan4",
+  "heard": "換。",
+  "heardPy": "huan4",
+  "flag": ""
+ },
+ {
+  "id": "n44-08",
+  "hanzi": "旧",
+  "pinyin": "jiu4",
+  "heard": "就",
+  "heardPy": "jiu4",
+  "flag": ""
+ },
+ {
+  "id": "n44-10",
+  "hanzi": "骑",
+  "pinyin": "qi2",
+  "heard": "起",
+  "heardPy": "qi3",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "qi3",
+   "qi3"
+  ]
+ },
+ {
+  "id": "n44-16",
+  "hanzi": "早",
+  "pinyin": "zao3",
+  "heard": "早",
+  "heardPy": "zao3",
+  "flag": ""
+ },
+ {
+  "id": "n45-03",
+  "hanzi": "灯",
+  "pinyin": "deng1",
+  "heard": "登!",
+  "heardPy": "deng1",
+  "flag": ""
+ },
+ {
+  "id": "n45-06",
+  "hanzi": "关",
+  "pinyin": "guan1",
+  "heard": "關",
+  "heardPy": "guan1",
+  "flag": ""
+ },
+ {
+  "id": "n45-07",
+  "hanzi": "还",
+  "pinyin": "huan2",
+  "heard": "黃",
+  "heardPy": "huang2",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "huang2",
+   "huang2"
+  ]
+ },
+ {
+  "id": "n45-10",
+  "hanzi": "借",
+  "pinyin": "jie4",
+  "heard": "谢谢。",
+  "heardPy": "xie4 xie4",
+  "flag": "",
+  "pass2": [
+   "jie4",
+   "jie4"
+  ]
+ },
+ {
+  "id": "n45-12",
+  "hanzi": "口",
+  "pinyin": "kou3",
+  "heard": "口",
+  "heardPy": "kou3",
+  "flag": ""
+ },
+ {
+  "id": "n45-16",
+  "hanzi": "双",
+  "pinyin": "shuang1",
+  "heard": "双",
+  "heardPy": "shuang1",
+  "flag": ""
+ },
+ {
+  "id": "n46-01",
+  "hanzi": "包",
+  "pinyin": "bao1",
+  "heard": "包",
+  "heardPy": "bao1",
+  "flag": ""
+ },
+ {
+  "id": "n46-05",
+  "hanzi": "画",
+  "pinyin": "hua4",
+  "heard": "畫。",
+  "heardPy": "hua4",
+  "flag": ""
+ },
+ {
+  "id": "n46-06",
+  "hanzi": "教",
+  "pinyin": "jiao1",
+  "heard": "焦!",
+  "heardPy": "jiao1",
+  "flag": ""
+ },
+ {
+  "id": "n46-11",
+  "hanzi": "西",
+  "pinyin": "xi1",
+  "heard": "C",
+  "heardPy": "",
+  "flag": "confirmed-len",
+  "pass2": [
+   "",
+   ""
+  ]
+ },
+ {
+  "id": "n47-02",
+  "hanzi": "坏",
+  "pinyin": "huai4",
+  "heard": "坏",
+  "heardPy": "huai4",
+  "flag": ""
+ },
+ {
+  "id": "n48-16",
+  "hanzi": "像",
+  "pinyin": "xiang4",
+  "heard": "向",
+  "heardPy": "xiang4",
+  "flag": ""
+ },
+ {
+  "id": "n49-02",
+  "hanzi": "发",
+  "pinyin": "fa1",
+  "heard": "发",
+  "heardPy": "fa1",
+  "flag": ""
+ },
+ {
+  "id": "n49-03",
+  "hanzi": "花",
+  "pinyin": "hua1",
+  "heard": "花",
+  "heardPy": "hua1",
+  "flag": ""
+ },
+ {
+  "id": "n49-20",
+  "hanzi": "各",
+  "pinyin": "ge4",
+  "heard": "各",
+  "heardPy": "ge4",
+  "flag": ""
+ },
+ {
+  "id": "n50-09",
+  "hanzi": "米",
+  "pinyin": "mi3",
+  "heard": "你",
+  "heardPy": "ni3",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "mi1",
+   "ni3"
+  ]
+ },
+ {
+  "id": "n50-15",
+  "hanzi": "长",
+  "pinyin": "zhang3",
+  "heard": "長",
+  "heardPy": "zhang3",
+  "flag": ""
+ },
+ {
+  "id": "n51-03",
+  "hanzi": "饱",
+  "pinyin": "bao3",
+  "heard": "把",
+  "heardPy": "ba3",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "ba5",
+   "da3"
+  ]
+ },
+ {
+  "id": "n51-09",
+  "hanzi": "渴",
+  "pinyin": "ke3",
+  "heard": "可",
+  "heardPy": "ke3",
+  "flag": ""
+ },
+ {
+  "id": "n51-10",
+  "hanzi": "口",
+  "pinyin": "kou3",
+  "heard": "口",
+  "heardPy": "kou3",
+  "flag": ""
+ },
+ {
+  "id": "n51-17",
+  "hanzi": "句",
+  "pinyin": "ju4",
+  "heard": "七",
+  "heardPy": "qi1",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "qi4",
+   "qi1"
+  ]
+ },
+ {
+  "id": "n52-03",
+  "hanzi": "地",
+  "pinyin": "de5",
+  "heard": "答",
+  "heardPy": "da2",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "da3",
+   "shi4 de5"
+  ]
+ },
+ {
+  "id": "n52-05",
+  "hanzi": "段",
+  "pinyin": "duan4",
+  "heard": "斷。",
+  "heardPy": "duan4",
+  "flag": ""
+ },
+ {
+  "id": "n52-11",
+  "hanzi": "万",
+  "pinyin": "wan4",
+  "heard": "1",
+  "heardPy": "yi1",
+  "flag": "confirmed-sound",
+  "pass2": [
+   "yi1",
+   "wai4"
+  ]
+ },
+ {
+  "id": "n52-13",
+  "hanzi": "向",
+  "pinyin": "xiang4",
+  "heard": "向",
+  "heardPy": "xiang4",
+  "flag": ""
+ },
+ {
+  "id": "n52-15",
+  "hanzi": "只",
+  "pinyin": "zhi1",
+  "heard": "一起",
+  "heardPy": "yi4 qi3",
+  "flag": "confirmed-len",
+  "pass2": [
+   "yi1",
+   "qu4"
+  ]
+ },
+ {
+  "id": "n52-16",
+  "hanzi": "种",
+  "pinyin": "zhong3",
+  "heard": "中",
+  "heardPy": "zhong1",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "zhong1",
+   "zhong1"
+  ]
+ },
+ {
+  "id": "n52-17",
+  "hanzi": "嘴",
+  "pinyin": "zui3",
+  "heard": "嘴",
+  "heardPy": "zui3",
+  "flag": ""
+ },
+ {
+  "id": "n52-19",
+  "hanzi": "打",
+  "pinyin": "da3",
+  "heard": "答",
+  "heardPy": "da2",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "da2",
+   "da2"
+  ]
+ },
+ {
+  "id": "n52-20",
+  "hanzi": "贵",
+  "pinyin": "gui4",
+  "heard": "貴",
+  "heardPy": "gui4",
+  "flag": ""
+ },
+ {
+  "id": "n53-01",
+  "hanzi": "船",
+  "pinyin": "chuan2",
+  "heard": "船",
+  "heardPy": "chuan2",
+  "flag": ""
+ },
+ {
+  "id": "n53-02",
+  "hanzi": "短",
+  "pinyin": "duan3",
+  "heard": "短。",
+  "heardPy": "duan3",
+  "flag": ""
+ },
+ {
+  "id": "n53-04",
+  "hanzi": "过",
+  "pinyin": "guo4",
+  "heard": "過",
+  "heardPy": "guo4",
+  "flag": ""
+ },
+ {
+  "id": "n53-06",
+  "hanzi": "哭",
+  "pinyin": "ku1",
+  "heard": "哭",
+  "heardPy": "ku1",
+  "flag": ""
+ },
+ {
+  "id": "n53-07",
+  "hanzi": "蓝",
+  "pinyin": "lan2",
+  "heard": "籃",
+  "heardPy": "lan2",
+  "flag": ""
+ },
+ {
+  "id": "n53-08",
+  "hanzi": "脸",
+  "pinyin": "lian3",
+  "heard": "連",
+  "heardPy": "lian2",
+  "flag": "",
+  "pass2": [
+   "lian3",
+   "lian3"
+  ]
+ },
+ {
+  "id": "n53-09",
+  "hanzi": "马",
+  "pinyin": "ma3",
+  "heard": "吗?",
+  "heardPy": "ma5",
+  "flag": ""
+ },
+ {
+  "id": "n53-10",
+  "hanzi": "鸟",
+  "pinyin": "niao3",
+  "heard": "鸟",
+  "heardPy": "niao3",
+  "flag": ""
+ },
+ {
+  "id": "n53-12",
+  "hanzi": "位",
+  "pinyin": "wei4",
+  "heard": "喂",
+  "heardPy": "wei4",
+  "flag": ""
+ },
+ {
+  "id": "n53-13",
+  "hanzi": "张",
+  "pinyin": "zhang1",
+  "heard": "張",
+  "heardPy": "zhang1",
+  "flag": ""
+ },
+ {
+  "id": "n54-01",
+  "hanzi": "被",
+  "pinyin": "bei4",
+  "heard": "呸",
+  "heardPy": "pei1",
+  "flag": "",
+  "pass2": [
+   "bei5",
+   "bei5"
+  ]
+ },
+ {
+  "id": "n54-03",
+  "hanzi": "东",
+  "pinyin": "dong1",
+  "heard": "到",
+  "heardPy": "dao4",
+  "flag": "",
+  "pass2": [
+   "dong1",
+   "dong1"
+  ]
+ },
+ {
+  "id": "n54-05",
+  "hanzi": "分",
+  "pinyin": "fen1",
+  "heard": "分",
+  "heardPy": "fen1",
+  "flag": ""
+ },
+ {
+  "id": "n54-09",
+  "hanzi": "试",
+  "pinyin": "shi4",
+  "heard": "是。",
+  "heardPy": "shi4",
+  "flag": ""
+ },
+ {
+  "id": "n54-10",
+  "hanzi": "碗",
+  "pinyin": "wan3",
+  "heard": "完",
+  "heardPy": "wan2",
+  "flag": "confirmed-tone",
+  "pass2": [
+   "wan3 an1",
+   "wan3 an1"
+  ]
+ },
+ {
+  "id": "n54-14",
+  "hanzi": "才",
+  "pinyin": "cai2",
+  "heard": "才",
+  "heardPy": "cai2",
+  "flag": ""
+ },
+ {
+  "id": "n54-16",
+  "hanzi": "认",
+  "pinyin": "ren4",
+  "heard": "任。",
+  "heardPy": "ren4",
+  "flag": ""
+ }
+]

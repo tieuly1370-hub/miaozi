@@ -36,8 +36,8 @@ src/
     hanziInfo.ts     thông tin từng chữ (Hán Việt, cấu tạo, mẹo nhớ) HSK1 + nạp HANZI_INFO2 (hanziInfo2.ts, tự sinh)
     compGroups.ts    nhóm thành phần của từng nét (tự sinh từ MMAH `matches`) — dùng cho chấm chặt
   v2/
-    levels.ts        LEVELS (hsk1 bài 1–19, hsk2 bài 20–34, hsk3 "Sắp có"), levelOf, lessonLabel ("HSK 2 · Bài 1")
-    state2.ts        trạng thái học v2 (write.done, doneLessons, isLessonCompleted, markLessonDone…)
+    levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4–6 "Sắp có"), levelOf, lessonLabel
+    state2.ts        trạng thái học v2 (write.done, doneLessons, undoneLessons, isLessonCompleted, markLessonDone, markLessonUndone…)
     strictGrade.ts   chấm viết chặt (vùng nét + tỉ lệ thành phần)
     strokeMatch.ts   so loại nét (ngang / sổ / phẩy / mác…) dùng cho chế độ khoan dung
   gate.ts            sinh câu hỏi: levelTestItems (Kiểm tra v2.4), v2Items, LOOK_GROUPS (chữ dễ nhầm)
@@ -63,7 +63,8 @@ tests/*.test.ts      unit test chạy bằng `node --experimental-strip-types`
 |---|---|---|
 | HSK 1 | 1–19 | Nhai HSK1 3.0 (15 bài chính + 4 mở rộng, 430 từ) |
 | HSK 2 | 20–34 | HSK Standard Course 2, bài 1–15 (`levelLesson` 1–15) |
-| HSK 3 | (dự kiến 35–54) | chưa có — `LEVELS` để `coming: true` |
+| HSK 3 | 35–54 | HSK Standard Course 3, bài 1–20 (`scripts/hsk3/`) |
+| HSK 4–6 | (dự kiến) | chưa có — `LEVELS` để `coming: true` |
 
 ```ts
 interface Lesson { id: number; titleZh: string; titleVi: string; grammarNote: string;
@@ -76,7 +77,9 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 - Lưu ý: ở HSK 1 có câu mang id `s15-..` nằm trong bài 1 (dữ liệu cũ) — **đừng suy ra bài từ id câu**, hãy dùng `lesson.sentences`.
 - `hanziInfo` cho mỗi chữ: `{ hv: "ca", parts: [...], note: "mẹo nhớ" }`.
 
-## 4. Thêm HSK 3+ (làm theo đúng mẫu HSK 2)
+## 4. Thêm HSK 4+ (làm theo đúng mẫu HSK 2 / HSK 3)
+
+HSK 3 đã có (`scripts/hsk3/`, `src/data/hsk3.ts`, `hanziInfo3.ts`, id 35–54). Làm HSK 4 cùng cách:
 
 1. Tạo `scripts/hsk3/hsk3_src.py` giống `scripts/hsk2/hsk2_src.py`: `LESSONS` = danh sách
    `(titleZh, titleVi, [(hanzi, pinyin dấu, nghĩa Việt)], [(câu Hán, nghĩa Việt)])` và `SENT_PY` (pinyin câu **gõ tay** —
@@ -87,7 +90,7 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 3. `scripts/hsk2/build_hanzi2.py` → thông tin chữ mới (Hán Việt dùng bảng tay, **không** dùng Unihan kVietnamese vì lẫn âm Nôm)
    và chép dữ liệu nét từ `node_modules/hanzi-writer-data` vào `public/hanzi-data/`.
 4. `python3 scripts/build_comp_groups.py` (nhóm thành phần cho chấm chặt).
-5. `src/v2/levels.ts`: thêm `{ id: "hsk3", from: 35, to: 54 }`, bỏ `coming`.
+5. `src/v2/levels.ts`: đổi `{ id: "hsk4", coming: true }` thành `{ id: "hsk4", from: 55, to: … }`.
 6. `gate.ts` → `LOOK_GROUPS`: thêm nhóm chữ dễ nhầm của cấp mới.
 7. Audio (§5) **và audit**. 8. Tăng `DATA_CACHE` trong `sw.js`, tăng phiên bản, chạy test, deploy.
 
@@ -128,8 +131,8 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 
 ## 7. Sinh đề Kiểm tra (`levelTestItems` trong `gate.ts`, `pages/tests.tsx`)
 
-- Chỉ lấy **bài đã học xong** (`isLessonCompleted(n)`: đánh dấu "Đã học xong bài" → `v2.doneLessons[n]`, hoặc viết xong mọi từ
-  của bài, hoặc hoàn thành 6 mục của bản cũ). Chưa có bài nào xong → lời nhắc thân thiện.
+- Chỉ lấy **bài đã học xong** (`isLessonCompleted(n)`: bấm «Hoàn thành bài» → `v2.doneLessons[n]`, hoặc viết xong mọi từ
+  của bài, hoặc hoàn thành 6 mục của bản cũ). Nếu có `undoneLessons[n]` mới hơn thì **chưa xong**. Chưa có bài nào xong → lời nhắc thân thiện.
 - Chọn cấp (HSK 1 / 2), rồi: **tuần** = 3 bài xong gần nhất, **tháng** = mọi bài xong của cấp, hoặc **từng bài**.
 - Mỗi đề (k = 1 tuần / bài, 2 tháng): 5k nghe chọn chữ (gồm chữ dễ nhầm `LOOK_GROUPS`), k nghe xếp câu, 5k chọn nghĩa,
   k đọc xếp câu, 4k viết (chấm chặt). Ưu tiên ⅓ từ đã sai. **Không có câu Nói.**
@@ -138,10 +141,11 @@ interface Sentence { id: "sLL-NN"; lesson: number; hanzi: string; pinyin: string
 ## 8. Đồng bộ — luật gộp (`src/sync/merge.ts`)
 
 - Bản ghi có `updatedAt` / `at`: **bản mới hơn thắng**.
-- Tập hợp (ngày học, sao "Khó", từ đã viết `write.done`, `doneLessons`, lỗi sai…): **hợp (union)**.
-- **Đã xong thì giữ xong** (mục, bài, phạt) — không bao giờ quay lại chưa xong vì thiết bị kia cũ hơn.
+- Tập hợp (ngày học, sao "Khó", từ đã viết `write.done`, lỗi sai…): **hợp (union)**.
+- **Mục / phạt:** đã xong thì giữ xong.
+- **Bài đã học xong (v2.5):** mỗi bài giữ cả `doneLessons[n]` và `undoneLessons[n]` (mốc thời gian); gộp lấy `max` từng mốc. Bài là xong khi mốc done > mốc undone. Máy cũ không có `undoneLessons` coi như 0 — vẫn hợp với máy mới. Bỏ tick trên một máy sẽ thắng lần đánh dấu cũ hơn trên máy kia; đánh dấu lại sau đó thắng lần bỏ tick cũ hơn.
 - `resetAt`: khi người dùng "Đặt lại tiến độ", dữ liệu học cũ hơn `resetAt` của bên kia bị bỏ; lấy `max(resetAt)`.
-- Nâng cấp phiên bản **không được xoá IndexedDB**; trường mới phải tuỳ chọn (`doneLessons?`) và có giá trị mặc định khi đọc.
+- Nâng cấp phiên bản **không được xoá IndexedDB**; trường mới phải tuỳ chọn (`doneLessons?`, `undoneLessons?`) và có giá trị mặc định khi đọc.
 
 ## 9. Build / deploy / test
 

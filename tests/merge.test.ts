@@ -78,4 +78,14 @@ const dB = { app: "miaozi" as const, v: 1 as const, at: 20, data: { v2: { lesson
 const dm = mergeDocs(dA, dB).data as any;
 ok("doneLessons: hợp bài xong của 2 máy", !!dm.v2.doneLessons[1] && !!dm.v2.doneLessons[2] && !!dm.v2.doneLessons[20]);
 
+// v2.5: bỏ tick — mốc mới hơn thắng (không còn "đã xong thì giữ xong" nếu một máy bỏ tick sau)
+const uA = { app: "miaozi" as const, v: 1 as const, at: 10, data: { v2: { doneLessons: { 1: 100, 2: 100 }, undoneLessons: {} } } };
+const uB = { app: "miaozi" as const, v: 1 as const, at: 20, data: { v2: { doneLessons: { 1: 100 }, undoneLessons: { 1: 200 } } } };
+const um = mergeDocs(uA, uB).data as any;
+ok("undone mới hơn: bài 1 bị bỏ tick", (um.v2.undoneLessons[1] || 0) > (um.v2.doneLessons[1] || 0));
+ok("undone: bài 2 vẫn xong (máy kia không bỏ)", !!um.v2.doneLessons[2] && !(um.v2.undoneLessons?.[2]));
+const rA = { app: "miaozi" as const, v: 1 as const, at: 30, data: { v2: { doneLessons: { 1: 300 }, undoneLessons: { 1: 200 } } } };
+const rm = mergeDocs(uB, rA).data as any;
+ok("đánh dấu lại sau khi bỏ tick: bài 1 lại xong", (rm.v2.doneLessons[1] || 0) > (rm.v2.undoneLessons[1] || 0));
+
 if (fail) { console.log(fail + " FAIL"); process.exit(1); } else console.log("ALL PASS");

@@ -7,7 +7,7 @@ import { getState, markPenaltyDone, saveNote, setPenaltyWritten, type Stroke } f
 import type { Penalty } from "../schedule";
 import { Button, Card, Switch, cls, go, useAutoPlay } from "../ui";
 import { playId, stopAudio } from "../audio";
-import { isLessonCompleted, markLessonDone } from "../v2/state2";
+import { isLessonCompleted, markLessonDone, markLessonUndone } from "../v2/state2";
 import { levelOf, levelLessonIds, lessonLabel, lessonNo } from "../v2/levels";
 import { setWrite } from "../v2/state2";
 import { miaoAnswer } from "../v2/miaoBus";
@@ -305,9 +305,9 @@ export function WritePage(props: { n?: number }) {
             </button>
           ))}
         </div>
-        <div class="lesson-done-box">
-          {completed ? <p class="chip green" data-testid="lesson-done">✓ Bài này đã học xong</p>
-            : <Button small kind="green" wide id="mark-lesson-done" onClick={() => markLessonDone(lesson)}>Đánh dấu đã học xong bài</Button>}
+        <div class="lesson-done-box lesson-done-side">
+          {completed ? <p class="chip green">✓ Đã xong</p>
+            : <Button small kind="green" wide onClick={() => markLessonDone(lesson)}>Hoàn thành bài</Button>}
         </div>
       </aside>
       <section class="col-write">
@@ -354,6 +354,16 @@ export function WritePage(props: { n?: number }) {
             {m && m.parts.length > 0 && <div class="compose"><div class="block-label">Cấu tạo</div><PartChips char={ch} /></div>}
             {m && <div class="mnemonic"><div class="block-label">Mẹo nhớ</div><p class="note" data-testid="mnemo-line">{m.line}</p></div>}
           </div>
+        </div>
+        <div class="lesson-done-box lesson-done-main">
+          {completed ? (
+            <div class="lesson-done-row">
+              <p class="chip green" data-testid="lesson-done">✓ Bài này đã học xong</p>
+              <button type="button" class="link-btn" id="unmark-lesson-done" data-testid="unmark-lesson-done" onClick={() => markLessonUndone(lesson)}>Bỏ đánh dấu</button>
+            </div>
+          ) : (
+            <Button small kind="green" wide id="mark-lesson-done" data-testid="mark-lesson-done" onClick={() => markLessonDone(lesson)}>Hoàn thành bài</Button>
+          )}
         </div>
         <div class="write-foot">
           <button type="button" class="link-btn" onClick={() => go("/sheets")}>Xuất giấy luyện viết (PDF)</button>

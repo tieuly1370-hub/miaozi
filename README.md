@@ -1,7 +1,15 @@
 # Miaozi — HSK (luyện viết + kiểm tra)
 
-PWA luyện viết chữ Hán theo bài HSK 1 / HSK 2 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
+PWA luyện viết chữ Hán theo bài HSK 1 / HSK 2 / HSK 3 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
+
+## 2.5.0 — Hoàn thành bài rõ trên điện thoại, thêm HSK 3
+- **Hoàn thành bài:** nút «Hoàn thành bài» đặt ở cuối màn Viết (hiện cả trên điện thoại; trước đây nút nằm ở cột danh sách từ, chỉ hiện trên máy tính bảng ngang). Có thể bấm «Bỏ đánh dấu». Danh sách bài vẫn hiện ✓ Đã xong.
+- Bài tính là xong khi: bấm Hoàn thành bài, hoặc viết đạt hết từ, hoặc đã xong 6 mục bản cũ. Nếu bỏ tick, mốc bỏ tick mới hơn thắng (kể cả khi đã viết hết từ).
+- **Đồng bộ:** `doneLessons` / `undoneLessons` gộp theo từng bài, mốc thời gian mới hơn thắng. Máy cũ không có `undoneLessons` vẫn gộp được. Đánh dấu lại sau khi bỏ tick cũng đồng bộ đúng.
+- **HSK 3** (Giáo trình chuẩn HSK 3, 20 bài = id toàn cục 35–54): 346 từ, 60 câu, 255 chữ mới (Hán Việt soát tay, cấu tạo/mẹo Make Me a Hanzi, nét chữ). Từ vựng: [joelypoley/hsk_standard_course_vocab](https://github.com/joelypoley/hsk_standard_course_vocab) (New Word + từ ngoài đề cương + từ ghép từ chữ đã học, bỏ tên riêng). Đã sửa OCR: 啊, 地, 才, pinyin 还 huán / 西 xī / 教 jiāo. Nghĩa tiếng Việt và câu ví dụ do Miaozi tự soạn. Âm thanh edge-tts (zh-CN-XiaoxiaoNeural).
+- Trang chính: HSK 3 mở được; HSK 4 / 5 / 6 hiện «Sắp có».
+- Kiểm thử: `python3 scripts/test_v24.py` + `node --experimental-strip-types tests/*.test.ts`.
 
 ## 2.4.0 — bản gọn: Bài học · Kiểm tra · Cài đặt, thêm HSK 2, chấm viết chặt
 - **Điều hướng gọn:** trang chính là HSK 1 / HSK 2 / HSK 3 (Sắp có) dạng xổ → bấm bài → màn Viết của bài. Thanh dưới chỉ 3 tab:

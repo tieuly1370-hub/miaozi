@@ -6,7 +6,7 @@ MM = {}
 for l in (ROOT / "scripts/v22/mmah_dictionary.txt").open(encoding="utf8"):
     j = json.loads(l); MM[j["character"]] = j
 chars = set()
-for f in ["src/data/curriculum.ts", "src/data/hsk2.ts"]:
+for f in ["src/data/curriculum.ts", "src/data/hsk2.ts", "src/data/hsk3.ts"]:
     for m in re.finditer(r'"hanzi": "([^"]+)"', (ROOT / f).read_text()):
         chars |= {c for c in m.group(1) if "\u3400" <= c <= "\u9fff"}
 out = {}

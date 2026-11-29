@@ -5,4 +5,6 @@ export const PART_VI: Record<string, string> = {"亻": "người", "人": "ngư�
 export const nhaiHanziUrl = (c: string) => "https://nhaihsk.com/hanzi/" + encodeURIComponent(c);
 // v2.4: chữ mới của HSK 2 (sinh bởi scripts/hsk2/build_hanzi2.py)
 import { HANZI_INFO2 } from "./hanziInfo2.ts";
+import { HANZI_INFO3 } from "./hanziInfo3.ts";
 for (const [k, v] of Object.entries(HANZI_INFO2)) if (!HANZI_INFO[k]) HANZI_INFO[k] = v;
+for (const [k, v] of Object.entries(HANZI_INFO3)) if (!HANZI_INFO[k]) HANZI_INFO[k] = v;
