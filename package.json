@@ -9,12 +9,15 @@
     "preview": "vite preview --host --port 4173"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
     "hanzi-writer": "^3.7.2",
     "jspdf": "^3.0.3",
     "pinyin-pro": "^3.27.0",
     "preact": "^10.27.2"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
     "@preact/preset-vite": "^2.10.2",
     "hanzi-writer-data": "^2.0.1",
     "typescript": "^5.9.3",
