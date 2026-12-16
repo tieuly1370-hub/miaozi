@@ -21,8 +21,9 @@ IndexedDB của trình duyệt, đồng bộ tuỳ chọn qua Google Drive (appD
 
 ```
 src/
-  app.tsx            khung app: header, thanh dưới 3 tab (Bài học / Kiểm tra / Cài đặt), router, debug window.__miaozi
+  app.tsx            khung app: header, điều hướng Gia sư / Bài học / Kiểm tra / Cài đặt, router, debug window.__miaozi
   pages/
+    studyPlan.tsx    Gia sư và lịch học cá nhân 36 tháng; dùng riêng key IndexedDB `studyPlan`
     slim.tsx         TRANG CHÍNH: HSK 1–4 dạng xổ → bấm bài → màn Viết (cấp 4+ tải lười)
     write.tsx        MÀN VIẾT: WriteBox (1 chữ), WriteWord (cả từ), WritePage (danh sách từ + thẻ chữ + Nghe)
     tests.tsx        KIỂM TRA v2.4: chọn cấp, tuần / tháng / từng bài, chỉ từ bài đã xong
@@ -37,6 +38,7 @@ src/
     hsk2.ts          HSK2_LESSONS (TỰ SINH — đừng sửa tay)
     hanziInfo.ts     thông tin từng chữ (Hán Việt, cấu tạo, mẹo nhớ) HSK1 + nạp HANZI_INFO2 (hanziInfo2.ts, tự sinh)
     compGroups.ts    nhóm thành phần của từng nét (tự sinh từ MMAH `matches`) — dùng cho chấm chặt
+  studyPlan.ts      mục tiêu HSK 3.0 có version, lịch tuần, trạng thái/học bù và lưu local; không nằm trong `SYNC_KEYS`
   v2/
     levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5 75–110, hsk6 111–203, hsk7 204–243 «Phần 1», hsk8 244–283 «Phần 2», hsk9 284–323 «Phần 3», hsk10 324–366 «Phần 4»), levelOf, levelNum, lessonLabel
     state2.ts        trạng thái học v2 (write.done, doneLessons, undoneLessons, isLessonCompleted, markLessonDone, markLessonUndone…)

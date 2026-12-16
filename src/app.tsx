@@ -93,7 +93,8 @@ export function App() {
         go(href);
       }}>
         <div class="rail-brand" onClick={() => go("/")}><MiaoTopFace size={48} /><span>Miaozi</span></div>
-        <a class={cls("nav-main", route.tab === "road" && "on")} href="#/" data-nav="lesson"><span class="ico">课</span>Bài học</a>
+        <a class={cls("nav-main", route.tab === "coach" && "on")} href="#/coach" data-nav="coach"><span class="ico">✧</span>Gia sư</a>
+        <a class={route.tab === "road" ? "on" : ""} href="#/lessons" data-nav="lesson"><span class="ico">课</span>Bài học</a>
         <a class={route.tab === "test" ? "on" : ""} href="#/tests" data-nav="tests"><span class="ico">考</span>Kiểm tra</a>
         <a class={route.tab === "more" ? "on" : ""} href="#/settings" data-nav="settings"><span class="ico">⚙</span>Cài đặt</a>
       </nav>
@@ -121,6 +122,7 @@ function OnboardingWrap() {
 /* ---------- v2.1: tải lười từng trang (gói đầu chỉ có Hôm nay / Lộ trình / Streak) ---------- */
 const LOADERS = {
   home: () => import("./pages/home"),
+  studyPlan: () => import("./pages/studyPlan"),
   week0: () => import("./pages/week0"),
   lesson: () => import("./pages/lesson"),
   skills: () => import("./pages/skills"),
@@ -155,13 +157,15 @@ function parse(path: string): { view: ComponentChildren; tab: string; back?: str
   const p = path.replace(/^#/, "") || "/";
   const parts = p.split("/").filter(Boolean);
   const wrap = (view: ComponentChildren, tab: string, back?: string) => ({ view, tab, back });
-  // v2.4 bản gọn: Bài học (HSK 1/2/3 → bài → Viết) · Kiểm tra · Cài đặt. Các trang cũ vẫn còn trong code nhưng không còn đường vào.
-  if (parts[0] === "write") return wrap(<L key={"w" + (parts[1] || "")} m="write" c="WritePage" p={{ n: parts[1] ? Number(parts[1]) : undefined }} />, "road", "/");
+  if (parts[0] === "coach" || parts.length === 0) return wrap(<L m="studyPlan" c="StudyPlanHome" />, "coach");
+  if (parts[0] === "lessons") return wrap(<LevelsHome />, "road");
+  // Bài học, kiểm tra và cài đặt hiện có vẫn giữ nguyên; Gia sư là điểm vào chính.
+  if (parts[0] === "write") return wrap(<L key={"w" + (parts[1] || "")} m="write" c="WritePage" p={{ n: parts[1] ? Number(parts[1]) : undefined }} />, "road", "/lessons");
   if (parts[0] === "notes") return wrap(<L key={p} m="write" c="NotesPage" p={{ lesson: parts[1] ? Number(parts[1]) : undefined }} />, "road", "/write");
   if (parts[0] === "sheets") return wrap(<L m="write" c="SheetsPage" />, "road", "/write");
   if (parts[0] === "tests" || parts[0] === "test") return wrap(<L m="tests" c="TestsHub" />, "test");
   if (parts[0] === "settings") return wrap(<L m="settings" c="SettingsPage" />, "more");
-  return wrap(<LevelsHome />, "road");
+  return wrap(<L m="studyPlan" c="StudyPlanHome" />, "coach");
 }
 
 let lastRemind = "";
