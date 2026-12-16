@@ -4,6 +4,12 @@ Miaozi là PWA luyện **viết chữ Hán theo bài HSK** và **kiểm tra**, d
 Thiết bị chính: máy tính bảng Android (Xiaomi Pad) và điện thoại Android, Chrome. Không có backend: dữ liệu học nằm trong
 IndexedDB của trình duyệt, đồng bộ tuỳ chọn qua Google Drive (appDataFolder).
 
+## Flow buổi học HanziSpace (đề xuất UX)
+
+![Sơ đồ flow một buổi học với Gia sư](HANZISPACE_STUDY_FLOW.svg)
+
+Đây là flow để duyệt trải nghiệm, không phải xác nhận rằng mọi màn hình/audio minh họa đã được triển khai. Nội dung mẫu chỉ mô tả trạng thái mong muốn; audio chuẩn phải có nguồn và xác minh trước khi đưa vào bài.
+
 ## 1. Stack
 
 | Phần | Dùng |

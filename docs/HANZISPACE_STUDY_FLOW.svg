@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1290" viewBox="0 0 1920 1290" role="img" aria-labelledby="title desc">
+  <title id="title">HanziSpace — luồng một buổi học với Gia sư</title>
+  <desc id="desc">Sơ đồ flow 8 màn hình, từ chọn thời lượng đến ghi nhận kỹ năng đã luyện, có nhánh học nhanh, ngày ít sức và thiếu audio xác minh.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#77808f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#25304a" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      text { font-family: Inter, "Aptos", "Segoe UI", Arial, sans-serif; fill: #283143; }
+      .title { font-size: 34px; font-weight: 750; }
+      .subtitle { font-size: 17px; fill: #667085; }
+      .step { font-size: 13px; font-weight: 700; letter-spacing: 1px; fill: #627087; }
+      .screen-title { font-size: 17px; font-weight: 750; }
+      .body { font-size: 13px; fill: #495366; }
+      .small { font-size: 11px; fill: #6d7788; }
+      .tiny { font-size: 10px; fill: #6d7788; }
+      .button { font-size: 12px; font-weight: 700; }
+      .branch-title { font-size: 14px; font-weight: 750; }
+      .branch-body { font-size: 12px; fill: #5e687a; }
+      .connector { fill: none; stroke: #858d99; stroke-width: 2.4; marker-end: url(#arrow); }
+      .branch-line { fill: none; stroke: #9ca3af; stroke-width: 2; stroke-dasharray: 7 7; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1290" fill="#fbfafc"/>
+  <rect x="0" y="0" width="1920" height="142" fill="#f3efff"/>
+  <circle cx="1778" cy="62" r="95" fill="#dcecff" opacity="0.68"/>
+  <circle cx="1850" cy="132" r="52" fill="#ffe5ed" opacity="0.88"/>
+  <text x="64" y="61" class="title">HanziSpace · một buổi học cùng Gia sư</text>
+  <text x="66" y="97" class="subtitle">Lát cắt flow đề xuất · chọn nhịp học → học có mục tiêu → ghi nhận đúng phần đã luyện</text>
+  <rect x="1480" y="38" width="255" height="38" rx="19" fill="#fff" stroke="#ded8f5"/>
+  <text x="1607" y="62" text-anchor="middle" class="small" font-weight="700">Tablet-first · Pinyin bật/tắt tại bài</text>
+
+  <!-- Main-flow connectors: snake through the eight screen mockups. -->
+  <path class="connector" d="M 427 350 H 485"/>
+  <path class="connector" d="M 842 350 H 900"/>
+  <path class="connector" d="M 1257 350 H 1315"/>
+  <path class="connector" d="M 1455 590 V 671 H 1320 V 725"/>
+  <path class="connector" d="M 1315 880 H 1257"/>
+  <path class="connector" d="M 900 880 H 842"/>
+
+  <!-- Screen 1 -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="207" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="70" y="207" width="357" height="49" rx="22" fill="#e6f0ff"/>
+    <path d="M70 234 Q70 256 92 256 H405 Q427 256 427 234" fill="#e6f0ff"/>
+    <circle cx="96" cy="232" r="7" fill="#b4c9e9"/><circle cx="116" cy="232" r="7" fill="#cbdaf2"/>
+    <text x="130" y="238" class="step">01 · GIA SƯ</text>
+    <text x="98" y="294" class="screen-title">Mình có bao nhiêu sức hôm nay?</text>
+    <text x="98" y="320" class="body">Chọn nhịp học phù hợp; ngày nào cũng linh hoạt.</text>
+    <rect x="98" y="346" width="295" height="47" rx="12" fill="#f5f7fb" stroke="#e5e9f2"/>
+    <text x="117" y="375" class="body">Năng lượng hôm nay</text>
+    <circle cx="326" cy="370" r="8" fill="#9bc8ad"/><circle cx="350" cy="370" r="8" fill="#9bc8ad"/><circle cx="374" cy="370" r="8" fill="#dfe4eb"/>
+    <rect x="98" y="408" width="91" height="58" rx="12" fill="#fff1f5" stroke="#f4ccda"/>
+    <rect x="198" y="408" width="91" height="58" rx="12" fill="#eaf3ff" stroke="#cdddf5"/>
+    <rect x="298" y="408" width="95" height="58" rx="12" fill="#f2edff" stroke="#dcd3f4"/>
+    <text x="143" y="433" text-anchor="middle" class="button">10–20</text><text x="143" y="451" text-anchor="middle" class="small">phút</text>
+    <text x="243" y="433" text-anchor="middle" class="button">30</text><text x="243" y="451" text-anchor="middle" class="small">phút</text>
+    <text x="345" y="433" text-anchor="middle" class="button">45</text><text x="345" y="451" text-anchor="middle" class="small">phút</text>
+    <rect x="98" y="491" width="295" height="48" rx="14" fill="#668fc9"/>
+    <text x="245" y="521" text-anchor="middle" class="button" fill="#fff">Bắt đầu với Gia sư</text>
+    <text x="98" y="565" class="small">Có thể giảm buổi, dừng hoặc nghỉ hôm nay.</text>
+  </g>
+
+  <!-- Screen 2 -->
+  <g filter="url(#shadow)">
+    <rect x="485" y="207" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="485" y="207" width="357" height="49" rx="22" fill="#fceaf0"/>
+    <path d="M485 234 Q485 256 507 256 H820 Q842 256 842 234" fill="#fceaf0"/>
+    <circle cx="511" cy="232" r="7" fill="#ecc0cf"/><circle cx="531" cy="232" r="7" fill="#f3d3dd"/>
+    <text x="545" y="238" class="step">02 · MỤC TIÊU</text>
+    <text x="513" y="294" class="screen-title">Hôm nay học gì?</text>
+    <rect x="513" y="315" width="301" height="82" rx="13" fill="#fff6f8"/>
+    <text x="530" y="341" class="body" font-weight="700">Phân biệt thanh 2 và thanh 3</text>
+    <text x="530" y="364" class="small">Kết quả: nghe ra khác biệt trong từ/câu ngắn.</text>
+    <text x="530" y="383" class="small">Tình huống: hỏi đường và xác nhận địa điểm.</text>
+    <text x="513" y="428" class="small" font-weight="700">KỸ NĂNG TRONG BUỔI</text>
+    <rect x="513" y="442" width="69" height="30" rx="15" fill="#e8f2ff"/><text x="547" y="462" text-anchor="middle" class="small">Nghe</text>
+    <rect x="590" y="442" width="69" height="30" rx="15" fill="#fff0f4"/><text x="624" y="462" text-anchor="middle" class="small">Nói</text>
+    <rect x="667" y="442" width="69" height="30" rx="15" fill="#edf6ef"/><text x="701" y="462" text-anchor="middle" class="small">Đọc</text>
+    <rect x="744" y="442" width="70" height="30" rx="15" fill="#fff5dc"/><text x="779" y="462" text-anchor="middle" class="small">Viết</text>
+    <rect x="513" y="495" width="301" height="45" rx="13" fill="#d8e8fb"/>
+    <text x="663" y="523" text-anchor="middle" class="button">Vào bài học</text>
+    <text x="513" y="566" class="small">Buổi ngắn chỉ chọn một mục tiêu phù hợp.</text>
+  </g>
+
+  <!-- Screen 3 -->
+  <g filter="url(#shadow)">
+    <rect x="900" y="207" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="900" y="207" width="357" height="49" rx="22" fill="#e7f1ff"/>
+    <path d="M900 234 Q900 256 922 256 H1235 Q1257 256 1257 234" fill="#e7f1ff"/>
+    <circle cx="926" cy="232" r="7" fill="#b8cbe8"/><circle cx="946" cy="232" r="7" fill="#d2def2"/>
+    <text x="960" y="238" class="step">03 · AUDIO CÓ NGUỒN</text>
+    <text x="928" y="294" class="screen-title">Nghe mẫu đã xác minh</text>
+    <rect x="928" y="318" width="301" height="92" rx="14" fill="#f4f7fc" stroke="#e5eaf3"/>
+    <circle cx="963" cy="364" r="21" fill="#6e96ca"/><path d="M958 352 L958 376 L976 364 Z" fill="#fff"/>
+    <text x="997" y="355" class="body" font-weight="700">Audio mẫu chuẩn</text>
+    <text x="997" y="376" class="small">Nguồn · license · phiên bản · ngày xác minh</text>
+    <rect x="928" y="428" width="301" height="52" rx="11" fill="#edf6ef"/>
+    <text x="946" y="451" class="small" font-weight="700">Chỉ phát khi nội dung đủ hồ sơ xác minh.</text>
+    <text x="946" y="469" class="tiny">Không dùng giọng tổng hợp làm mẫu chuẩn.</text>
+    <rect x="928" y="497" width="301" height="43" rx="13" fill="#668fc9"/>
+    <text x="1078" y="524" text-anchor="middle" class="button" fill="#fff">Nghe mẫu</text>
+    <text x="928" y="566" class="small">Nếu thiếu audio tốt: báo thiếu, không giả vờ có.</text>
+  </g>
+
+  <!-- Screen 4 -->
+  <g filter="url(#shadow)">
+    <rect x="1315" y="207" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="1315" y="207" width="357" height="49" rx="22" fill="#e8f3ff"/>
+    <path d="M1315 234 Q1315 256 1337 256 H1650 Q1672 256 1672 234" fill="#e8f3ff"/>
+    <circle cx="1341" cy="232" r="7" fill="#b8cbe8"/><circle cx="1361" cy="232" r="7" fill="#d2def2"/>
+    <text x="1375" y="238" class="step">04 · NGHE + THANH ĐIỆU</text>
+    <text x="1343" y="294" class="screen-title">Nghe và phân biệt</text>
+    <text x="1343" y="320" class="body">Nghe hai mẫu, chọn mẫu có thanh 3.</text>
+    <rect x="1343" y="341" width="133" height="45" rx="12" fill="#eaf3ff"/><text x="1410" y="369" text-anchor="middle" class="button">▶ Mẫu A</text>
+    <rect x="1486" y="341" width="158" height="45" rx="12" fill="#fff0f4"/><text x="1565" y="369" text-anchor="middle" class="button">▶ Mẫu B</text>
+    <path d="M1350 455 C1380 455 1387 423 1416 423 C1444 423 1450 455 1480 455" fill="none" stroke="#718fca" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1510 423 C1540 423 1547 455 1576 455 C1605 455 1611 423 1640 423" fill="none" stroke="#dc91a9" stroke-width="5" stroke-linecap="round"/>
+    <text x="1416" y="480" text-anchor="middle" class="small">đường thanh · nhìn để hiểu</text>
+    <rect x="1343" y="497" width="301" height="43" rx="13" fill="#d8e8fb"/>
+    <text x="1493" y="524" text-anchor="middle" class="button">Chọn A hoặc B</text>
+    <text x="1343" y="566" class="small">Phản hồi dựa trên đáp án đã kiểm duyệt.</text>
+  </g>
+
+  <!-- Screen 5: second row flows right-to-left -->
+  <g filter="url(#shadow)">
+    <rect x="1315" y="725" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="1315" y="725" width="357" height="49" rx="22" fill="#fceaf0"/>
+    <path d="M1315 752 Q1315 774 1337 774 H1650 Q1672 774 1672 752" fill="#fceaf0"/>
+    <circle cx="1341" cy="750" r="7" fill="#ecc0cf"/><circle cx="1361" cy="750" r="7" fill="#f3d3dd"/>
+    <text x="1375" y="756" class="step">05 · NÓI</text>
+    <text x="1343" y="812" class="screen-title">Nghe rồi tự nói lại</text>
+    <rect x="1343" y="837" width="301" height="62" rx="13" fill="#fff5f8"/>
+    <text x="1493" y="864" text-anchor="middle" font-size="24" font-weight="700">你好</text>
+    <text x="1493" y="886" text-anchor="middle" class="small">Nǐ hǎo · thanh 3 + 3</text>
+    <rect x="1343" y="918" width="301" height="49" rx="13" fill="#fff0f4" stroke="#f1d1dc"/>
+    <text x="1493" y="948" text-anchor="middle" class="button">●  Thu âm trên máy</text>
+    <text x="1343" y="992" class="small">Thu âm ở lại trên thiết bị; không tự tải lên.</text>
+    <rect x="1343" y="1010" width="301" height="42" rx="11" fill="#f5f6f8"/>
+    <text x="1493" y="1036" text-anchor="middle" class="tiny">Không chấm phát âm nếu chưa đủ độ tin cậy.</text>
+    <text x="1343" y="1080" class="small">Người học tự so lại với audio mẫu xác minh.</text>
+  </g>
+
+  <!-- Screen 6 -->
+  <g filter="url(#shadow)">
+    <rect x="900" y="725" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="900" y="725" width="357" height="49" rx="22" fill="#e8f3ff"/>
+    <path d="M900 752 Q900 774 922 774 H1235 Q1257 774 1257 752" fill="#e8f3ff"/>
+    <circle cx="926" cy="750" r="7" fill="#b8cbe8"/><circle cx="946" cy="750" r="7" fill="#d2def2"/>
+    <text x="960" y="756" class="step">06 · ĐỌC</text>
+    <text x="928" y="812" class="screen-title">Đọc trong ngữ cảnh</text>
+    <rect x="928" y="832" width="301" height="83" rx="13" fill="#f5f8fc"/>
+    <text x="949" y="865" font-size="21" font-weight="700">请问，地铁站在哪儿？</text>
+    <text x="949" y="892" font-size="14" fill="#72809a">Qǐngwèn, dìtiězhàn zài nǎr?</text>
+    <rect x="928" y="927" width="301" height="39" rx="12" fill="#f2edff"/>
+    <text x="946" y="952" class="small" font-weight="700">Pinyin</text>
+    <rect x="1180" y="936" width="36" height="21" rx="11" fill="#7195ca"/><circle cx="1204" cy="946.5" r="8" fill="#fff"/>
+    <text x="928" y="990" class="small">Công tắc dùng ngay trong bài này.</text>
+    <rect x="928" y="1005" width="301" height="44" rx="13" fill="#d8e8fb"/>
+    <text x="1078" y="1033" text-anchor="middle" class="button">Chọn nghĩa đúng</text>
+    <text x="928" y="1080" class="small">Ẩn Pinyin để tự thử; bật lại bất cứ lúc nào.</text>
+  </g>
+
+  <!-- Screen 7 -->
+  <g filter="url(#shadow)">
+    <rect x="485" y="725" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="485" y="725" width="357" height="49" rx="22" fill="#fff4d8"/>
+    <path d="M485 752 Q485 774 507 774 H820 Q842 774 842 752" fill="#fff4d8"/>
+    <circle cx="511" cy="750" r="7" fill="#edd79d"/><circle cx="531" cy="750" r="7" fill="#f6e5b9"/>
+    <text x="545" y="756" class="step">07 · VIẾT</text>
+    <text x="513" y="812" class="screen-title">Gọi lại mặt chữ</text>
+    <text x="513" y="839" class="body">Viết một chữ vừa học, không chép cả trang.</text>
+    <rect x="513" y="855" width="301" height="123" rx="14" fill="#fffaf0" stroke="#f0e5c7"/>
+    <path d="M588 855 V978 M663 855 V978 M738 855 V978 M513 916 H814" stroke="#eadfbd" stroke-width="1" stroke-dasharray="4 5"/>
+    <text x="663" y="939" text-anchor="middle" font-size="48" fill="#d6c79e">站</text>
+    <text x="513" y="1004" class="small">Gợi ý theo nội dung đã có nguồn.</text>
+    <rect x="513" y="1017" width="301" height="42" rx="13" fill="#f7e9bf"/>
+    <text x="663" y="1044" text-anchor="middle" class="button">Viết xong</text>
+    <text x="513" y="1083" class="small">Không tuyên bố chấm nét nếu chưa kiểm thử.</text>
+  </g>
+
+  <!-- Screen 8 -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="725" width="357" height="383" rx="22" fill="#fff" stroke="#e6e7ed"/>
+    <rect x="70" y="725" width="357" height="49" rx="22" fill="#e9f4ec"/>
+    <path d="M70 752 Q70 774 92 774 H405 Q427 774 427 752" fill="#e9f4ec"/>
+    <circle cx="96" cy="750" r="7" fill="#b6d7be"/><circle cx="116" cy="750" r="7" fill="#d1e5d5"/>
+    <text x="130" y="756" class="step">08 · ÔN + TIẾN ĐỘ</text>
+    <text x="98" y="812" class="screen-title">Mình đã luyện gì?</text>
+    <rect x="98" y="833" width="295" height="43" rx="11" fill="#e8f3ff"/>
+    <text x="114" y="860" class="body">Nghe</text><text x="374" y="860" text-anchor="end" class="small">đã luyện</text>
+    <rect x="98" y="884" width="295" height="43" rx="11" fill="#fff0f4"/>
+    <text x="114" y="911" class="body">Nói</text><text x="374" y="911" text-anchor="end" class="small">đã luyện · chưa chấm</text>
+    <rect x="98" y="935" width="295" height="43" rx="11" fill="#f5f6f8"/>
+    <text x="114" y="962" class="body">Đọc · Viết</text><text x="374" y="962" text-anchor="end" class="small">chưa làm</text>
+    <text x="98" y="1005" class="small">Ôn lại đúng lỗi đã ghi nhận; không cộng kỹ năng chưa học.</text>
+    <rect x="98" y="1018" width="295" height="42" rx="13" fill="#93bca0"/>
+    <text x="245" y="1045" text-anchor="middle" class="button" fill="#fff">Lưu buổi học</text>
+    <text x="98" y="1083" class="small">Thời gian thực học + kỹ năng đã chọn.</text>
+  </g>
+
+  <!-- Optional branches and edge cases. -->
+  <text x="70" y="1128" class="step">NHÁNH TÙY CHỌN / TRẠNG THÁI BIÊN</text>
+  <g>
+    <rect x="70" y="1141" width="540" height="100" rx="18" fill="#fff1f5" stroke="#f1d8e0"/>
+    <circle cx="105" cy="1177" r="15" fill="#e8a6bc"/><text x="105" y="1182" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">i</text>
+    <text x="133" y="1174" class="branch-title">Ít sức / chỉ có 1–5 phút</text>
+    <text x="133" y="1198" class="branch-body">Chọn một hoạt động hữu ích → ghi đúng kỹ năng đó;</text>
+    <text x="133" y="1217" class="branch-body">không đánh dấu hoàn thành cả bốn kỹ năng.</text>
+  </g>
+  <g>
+    <rect x="635" y="1141" width="540" height="100" rx="18" fill="#eef5ff" stroke="#d7e4f6"/>
+    <circle cx="670" cy="1177" r="15" fill="#8eaedb"/><text x="670" y="1182" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">i</text>
+    <text x="698" y="1174" class="branch-title">Chưa có audio đạt chuẩn</text>
+    <text x="698" y="1198" class="branch-body">Báo thiếu nguồn xác minh; bỏ bài nghe mẫu hoặc</text>
+    <text x="698" y="1217" class="branch-body">chuyển sang nội dung đã duyệt, không bịa audio.</text>
+  </g>
+  <g>
+    <rect x="1200" y="1141" width="620" height="100" rx="18" fill="#f1f5f1" stroke="#d9e6dc"/>
+    <circle cx="1235" cy="1177" r="15" fill="#91b69a"/><text x="1235" y="1182" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">i</text>
+    <text x="1263" y="1174" class="branch-title">Đang học thì mệt / phải dừng</text>
+    <text x="1263" y="1198" class="branch-body">Lưu phần đã làm và phút thực học; phần còn lại có thể</text>
+    <text x="1263" y="1217" class="branch-body">bỏ qua hoặc xếp lại có giới hạn, không dồn nợ vô hạn.</text>
+  </g>
+
+  <text x="70" y="1270" class="tiny">Lưu ý: đây là sơ đồ luồng đề xuất để duyệt UX, chưa khẳng định các màn hình/audio trong hình đã được triển khai hay nội dung minh họa là dữ liệu HSK chính thức.</text>
+</svg>
