@@ -1,14 +1,17 @@
 /** v2.4 — bản gọn: Bài học (HSK 1/2/3 → bài → màn Viết) và Kiểm tra (chỉ bài đã học xong). */
-import { useState } from "preact/hooks";
+import { useEffect, useState } from "preact/hooks";
 import { ensureLevel, getLesson, isLevelLoaded } from "../data/lessonsRepo";
 import { getState } from "../store";
 import { Card, cls, go } from "../ui";
 import { LEVELS, levelLessonIds, levelOpen, setLevelOpen, lessonNo, levelNum } from "../v2/levels";
 import { LEVEL_DATA_URL } from "../data/catalog";
 import { isLessonCompleted } from "../v2/state2";
+import { readGuidedCourse, type GuidedLessonRecord } from "../guidedCourse";
 
 export function LevelsHome() {
   const [, bump] = useState(0);
+  const [guided, setGuided] = useState<Record<string, GuidedLessonRecord>>({});
+  useEffect(() => { let live = true; void readGuidedCourse().then((v) => { if (live) setGuided(v.lessons); }).catch(() => {}); return () => { live = false; }; }, []);
   const s = getState();
   return (
     <div class="stack slim-levels" data-testid="levels-home">
@@ -41,11 +44,16 @@ export function LevelsHome() {
                   if (!L) return null;
                   const wd = L.words.filter((w) => s.v2.write.done[w.id]).length;
                   const c = isLessonCompleted(n);
+                  const guidedRecord = ln === 1 ? guided[String(n)] : undefined;
+                  const rowStatus = guidedRecord?.status === "studied"
+                    ? `Đã học · ${guidedRecord.skillsPending.length} kỹ năng cần ôn`
+                    : guidedRecord?.status === "started" ? "Đang học dở · tiếp tục"
+                    : c ? "✓ Đã luyện viết" : `${wd}/${L.words.length} từ đã viết`;
                   return (
-                    <button key={n} class={cls("lesson-row", c && "is-done")} data-testid="lesson-row" onClick={() => go("/write/" + n)}>
+                    <button key={n} class={cls("lesson-row", ((guidedRecord?.status === "studied") || (!guidedRecord && c)) && "is-done")} data-testid="lesson-row" onClick={() => go(ln === 1 ? "/class/" + n : "/write/" + n)}>
                       <span class="lr-no">{lessonNo(n)}</span>
                       <span class="lr-title"><b>{L.titleVi || L.titleZh}</b>{L.titleZh && !/^第/.test(L.titleZh) && <span class="tiny hanzi">{L.titleZh}</span>}</span>
-                      <span class="lr-meta tiny">{c ? "✓ Đã xong" : `${wd}/${L.words.length} từ`}</span>
+                      <span class="lr-meta tiny">{rowStatus}</span>
                     </button>
                   );
                 })}

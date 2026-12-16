@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HanziSpace</string>
+    <string name="title_activity_main">HanziSpace</string>
+    <string name="package_name">com.tieuly1370.hanzispace</string>
+    <string name="custom_url_scheme">com.tieuly1370.hanzispace</string>
+</resources>

@@ -4,6 +4,16 @@ Miaozi là PWA luyện **viết chữ Hán theo bài HSK** và **kiểm tra**, d
 Thiết bị chính: máy tính bảng Android (Xiaomi Pad) và điện thoại Android, Chrome. Không có backend: dữ liệu học nằm trong
 IndexedDB của trình duyệt, đồng bộ tuỳ chọn qua Google Drive (appDataFolder).
 
+## Flow buổi học HanziSpace (đề xuất UX)
+
+![Sơ đồ flow một buổi học với Gia sư](HANZISPACE_STUDY_FLOW.svg)
+
+Đây là flow để duyệt trải nghiệm, không phải xác nhận rằng mọi màn hình/audio minh họa đã được triển khai. Nội dung mẫu chỉ mô tả trạng thái mong muốn; audio chuẩn phải có nguồn và xác minh trước khi đưa vào bài.
+
+Màn `#/class/:n` là lát cắt đang triển khai cho khóa HSK 1: giải thích, đọc, tự luyện nói và viết tay tự đối chiếu. Nó bỏ qua bước nghe nếu chưa có audio chuẩn. Tiến độ học bài lưu trong `guidedCourse` riêng; trạng thái “đã học” không khẳng định đã thành thạo và không chặn bài sau.
+
+Nguồn và quyền của dữ liệu khóa HSK 1 hiện có được theo dõi trong [`CONTENT_SOURCE_LEDGER.md`](CONTENT_SOURCE_LEDGER.md). Flow lớp học thử vẫn giữ trạng thái pending ở các nội dung chưa xác minh.
+
 ## 1. Stack
 
 | Phần | Dùng |
@@ -21,8 +31,10 @@ IndexedDB của trình duyệt, đồng bộ tuỳ chọn qua Google Drive (appD
 
 ```
 src/
-  app.tsx            khung app: header, thanh dưới 3 tab (Bài học / Kiểm tra / Cài đặt), router, debug window.__miaozi
+  app.tsx            khung app: header, điều hướng Gia sư / Bài học / Kiểm tra / Cài đặt, router, debug window.__miaozi
   pages/
+    studyPlan.tsx    Gia sư và lịch học cá nhân 36 tháng; dùng riêng key IndexedDB `studyPlan`
+    guidedLesson.tsx Bài khóa có hướng dẫn HSK 1; phần nghe chưa dùng audio chưa xác minh
     slim.tsx         TRANG CHÍNH: HSK 1–4 dạng xổ → bấm bài → màn Viết (cấp 4+ tải lười)
     write.tsx        MÀN VIẾT: WriteBox (1 chữ), WriteWord (cả từ), WritePage (danh sách từ + thẻ chữ + Nghe)
     tests.tsx        KIỂM TRA v2.4: chọn cấp, tuần / tháng / từng bài, chỉ từ bài đã xong
@@ -37,6 +49,8 @@ src/
     hsk2.ts          HSK2_LESSONS (TỰ SINH — đừng sửa tay)
     hanziInfo.ts     thông tin từng chữ (Hán Việt, cấu tạo, mẹo nhớ) HSK1 + nạp HANZI_INFO2 (hanziInfo2.ts, tự sinh)
     compGroups.ts    nhóm thành phần của từng nét (tự sinh từ MMAH `matches`) — dùng cho chấm chặt
+  studyPlan.ts      mục tiêu HSK 3.0 có version, lịch tuần, trạng thái/học bù và lưu local; không nằm trong `SYNC_KEYS`
+  guidedCourse.ts   tiến độ từng bước khóa HSK 1 và bản viết tay trong IndexedDB key `guidedCourse`; export/import được, không nằm trong `SYNC_KEYS`
   v2/
     levels.ts        LEVELS (hsk1 1–19, hsk2 20–34, hsk3 35–54, hsk4 55–74, hsk5 75–110, hsk6 111–203, hsk7 204–243 «Phần 1», hsk8 244–283 «Phần 2», hsk9 284–323 «Phần 3», hsk10 324–366 «Phần 4»), levelOf, levelNum, lessonLabel
     state2.ts        trạng thái học v2 (write.done, doneLessons, undoneLessons, isLessonCompleted, markLessonDone, markLessonUndone…)

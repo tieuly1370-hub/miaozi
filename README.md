@@ -3,6 +3,21 @@
 PWA luyện viết chữ Hán theo bài HSK 1–6 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
 
+## 2.14.0 — bài khóa HSK 1 có hướng dẫn (bản thử)
+
+- Bài HSK 1 mở vào flow bài khóa có hướng dẫn: mục tiêu → đọc → tự luyện nói → viết bằng bút cảm ứng → chốt buổi; lỗi riêng không buộc học lại toàn bài.
+- Pinyin bật/tắt ngay trong bài. Bước nghe báo thiếu audio đã xác minh và không tính là đã luyện nghe; bước nói không chấm phát âm.
+- Tiến độ bài khóa và bản vẽ lưu ở IndexedDB key `guidedCourse`, được đưa vào JSON export/import hiện có và không tự đồng bộ Drive.
+- Dữ liệu HSK 1 kế thừa đang chờ xác minh nguồn/giấy phép; xem [`docs/CONTENT_SOURCE_LEDGER.md`](docs/CONTENT_SOURCE_LEDGER.md). Flow này chưa phải bản phát hành nội dung HSK chính thức.
+
+## 2.13.0 — kế hoạch học cá nhân 36 tháng
+
+- Tab **Gia sư** mở lộ trình tham khảo HSK 3.0 cấp 4 trong 36 tháng, lịch tuần 4 giờ mặc định, check-in thời gian/năng lượng và giai đoạn theo tháng.
+- Lịch mặc định: T2/T3/T5/T6 mỗi buổi 30 phút; T7 hai phần 60 phút, nghỉ 15 phút; T4 và CN chỉ dùng làm ngày bù tùy chọn.
+- Phiên học lưu giờ tập trung người học tự ghi, kỹ năng thực sự đã luyện và trạng thái riêng. Học bù nối buổi gốc, tối đa 30 phút, 2 phiên/tuần và không tự sinh bài nợ.
+- Kế hoạch nằm trong IndexedDB ở khóa `studyPlan`; không thêm vào danh sách đồng bộ Drive. Dữ liệu vẫn nằm trong JSON xuất/nhập hiện có.
+- Chưa gắn dataset/audio mới, mốc từ vựng chính thức, bài đánh giá đầu vào hay dự đoán đỗ. Các bài học hiện có mở ở tab **Bài học**.
+
 ## 2.12.0 — HSK 7–9 phần 4 (hết dải)
 
 - Thêm **HSK 7–9 · Phần 4**: 43 bài (id 324–366), 1070 từ mới và 129 câu ví dụ, hết danh sách đã lọc (bắt đầu từ 乡亲, kết thúc ở 领军).
