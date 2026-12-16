@@ -16,6 +16,8 @@ export interface Shift {
 export interface Settings {
   /** v2.2: độ dày bút máy (hệ số, mặc định 1.2). */
   penWidth?: number;
+  /** Hiện Pinyin trong bài học; mặc định bật để hỗ trợ người học mới. */
+  showPinyin?: boolean;
   displayName: string;
   companyMode: boolean;
   weeklyReward: string;
@@ -35,6 +37,7 @@ export const DEFAULT_SETTINGS: Settings = {
   weeklyReward: "trà sữa",
   notify: true,
   autoplay: true,
+  showPinyin: true,
   morning: {
     enabled: true,
     days: [1, 2, 3, 4, 5],

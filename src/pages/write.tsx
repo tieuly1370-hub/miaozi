@@ -5,7 +5,7 @@ import { ALL_WORDS, LESSONS, type Word } from "../data/curriculum";
 import { CATALOG_MAX_ID } from "../data/catalog";
 import { ensureLesson, getLesson } from "../data/lessonsRepo";
 import type { GridKind, SheetItem } from "../pdf";
-import { getState, markPenaltyDone, saveNote, setPenaltyWritten, type Stroke } from "../store";
+import { getState, patchSettings, markPenaltyDone, saveNote, setPenaltyWritten, type Stroke } from "../store";
 import type { Penalty } from "../schedule";
 import { Button, Card, Switch, cls, go, useAutoPlay } from "../ui";
 import { playId, stopAudio } from "../audio";
@@ -276,6 +276,7 @@ export function ListenBtn(props: { id?: string; label?: string; testid?: string 
 export function WritePage(props: { n?: number }) {
   const s = getState();
   const ws = s.v2.write;
+  const showPinyin = s.settings.showPinyin !== false;
   const lesson = Math.min(Math.max(1, props.n || ws.lesson || 1), CATALOG_MAX_ID);
   const [loaded, setLoaded] = useState<boolean>(() => !!getLesson(lesson));
   useEffect(() => {
@@ -313,7 +314,7 @@ export function WritePage(props: { n?: number }) {
           {words.map((x, k) => (
             <button key={x.id} class={cls("word", k === i && "is-now")} onClick={() => go2(k)} data-testid="write-word-item">
               <span class={cls("dot", ws.done[x.id] ? "dot-ok" : hanChars(x.hanzi).some((c) => miss.has(c)) ? "dot-bad" : k === i && "dot-now")} />
-              <span class="hz-w">{x.hanzi}</span><span class="py">{x.pinyin}</span><span class="vi">{x.vi}</span>
+              <span class="hz-w">{x.hanzi}</span>{showPinyin && <span class="py">{x.pinyin}</span>}<span class="vi">{x.vi}</span>
             </button>
           ))}
         </div>
@@ -325,6 +326,7 @@ export function WritePage(props: { n?: number }) {
       <section class="col-write">
         <div class="write-head">
           <div><b class="wh-title">Viết theo nét</b> <span class="tiny" data-testid="write-pos">Từ {i + 1}/{words.length} · {w.hanzi} · {w.vi}</span></div>
+          <Switch on={showPinyin} onChange={(v) => patchSettings({ showPinyin: v })} label="Pinyin" />
           <select data-testid="write-lesson" class="sel" value={lesson} onChange={(e) => go("/write/" + (e.target as HTMLSelectElement).value)}>
             {levelLessonIds(levelOf(lesson)).map((n) => <option value={n} key={n}>Bài {lessonNo(n)}</option>)}
           </select>
@@ -358,7 +360,7 @@ export function WritePage(props: { n?: number }) {
               </div>
             </div>
             <div class="meta">
-              <span class="py-lg" data-testid="char-py">{charPinyin(w, ch)}</span>{hanChars(w.hanzi).length > 1 && <span class="tiny">trong {w.hanzi} · {w.pinyin}</span>}
+              {showPinyin && <span class="py-lg" data-testid="char-py">{charPinyin(w, ch)}</span>}{showPinyin && hanChars(w.hanzi).length > 1 && <span class="tiny">trong {w.hanzi} · {w.pinyin}</span>}
               <span class="vi-lg">{m?.gloss || w.vi}</span>
               {info && <span class="hv">Hán Việt: {info.hv}</span>}
             </div>
