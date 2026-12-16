@@ -134,6 +134,7 @@ const LOADERS = {
   practice: () => import("./pages/practice"),
   radicals: () => import("./pages/radicals"),
   tests: () => import("./pages/tests"),
+  guidedLesson: () => import("./pages/guidedLesson"),
 };
 /** v2.4: chỉ tải sẵn các trang còn dùng trong bản gọn. */
 const PREFETCH: ModKey[] = ["write", "tests", "exam", "settings"];
@@ -159,6 +160,7 @@ function parse(path: string): { view: ComponentChildren; tab: string; back?: str
   const wrap = (view: ComponentChildren, tab: string, back?: string) => ({ view, tab, back });
   if (parts[0] === "coach" || parts.length === 0) return wrap(<L m="studyPlan" c="StudyPlanHome" />, "coach");
   if (parts[0] === "lessons") return wrap(<LevelsHome />, "road");
+  if (parts[0] === "class") return wrap(<L key={p} m="guidedLesson" c="GuidedLessonPage" p={{ n: parts[1] ? Number(parts[1]) : 1 }} />, "road", "/lessons");
   // Bài học, kiểm tra và cài đặt hiện có vẫn giữ nguyên; Gia sư là điểm vào chính.
   if (parts[0] === "write") return wrap(<L key={"w" + (parts[1] || "")} m="write" c="WritePage" p={{ n: parts[1] ? Number(parts[1]) : undefined }} />, "road", "/lessons");
   if (parts[0] === "notes") return wrap(<L key={p} m="write" c="NotesPage" p={{ lesson: parts[1] ? Number(parts[1]) : undefined }} />, "road", "/write");

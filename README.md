@@ -3,6 +3,13 @@
 PWA luyện viết chữ Hán theo bài HSK 1–6 và kiểm tra, giao diện tiếng Việt. Live: https://tieuly1370-hub.github.io/
 **Tài liệu kiến trúc cho người / AI làm tiếp: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).**
 
+## 2.14.0 — bài khóa HSK 1 có hướng dẫn (bản thử)
+
+- Bài HSK 1 mở vào flow bài khóa có hướng dẫn: mục tiêu → đọc → tự luyện nói → viết bằng bút cảm ứng → chốt buổi; lỗi riêng không buộc học lại toàn bài.
+- Pinyin bật/tắt ngay trong bài. Bước nghe báo thiếu audio đã xác minh và không tính là đã luyện nghe; bước nói không chấm phát âm.
+- Tiến độ bài khóa và bản vẽ lưu ở IndexedDB key `guidedCourse`, được đưa vào JSON export/import hiện có và không tự đồng bộ Drive.
+- Dữ liệu HSK 1 kế thừa đang chờ xác minh nguồn/giấy phép; xem [`docs/CONTENT_SOURCE_LEDGER.md`](docs/CONTENT_SOURCE_LEDGER.md). Flow này chưa phải bản phát hành nội dung HSK chính thức.
+
 ## 2.13.0 — kế hoạch học cá nhân 36 tháng
 
 - Tab **Gia sư** mở lộ trình tham khảo HSK 3.0 cấp 4 trong 36 tháng, lịch tuần 4 giờ mặc định, check-in thời gian/năng lượng và giai đoạn theo tháng.
